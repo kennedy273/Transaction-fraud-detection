@@ -1,0 +1,1501 @@
+transaction_id,timestamp,amount_kes,merchant_category,location,payment_method,device_type,transaction_type,account_age_days,transactions_last_24h,failed_attempts_last_24h,is_fraud
+TXN101487,2026-01-01 09:45:00,1633.8,Fuel,Nairobi,Debit Card,Android,Purchase,2496,0,1,0
+TXN101408,2026-01-01 12:09:00,1311.51,Online Services,Mombasa,Mobile Money,Windows,Bill Payment,2682,2,1,0
+TXN101481,2026-01-01 13:09:00,1528.64,Restaurants,Nakuru,Debit Card,Android,Bill Payment,363,9,2,0
+TXN100900,2026-01-02 10:40:00,3075.47,Groceries,Nairobi,Credit Card,Unknown,Purchase,3950,8,2,0
+TXN101293,2026-01-02 11:38:00,919.93,Electronics,Nairobi,Debit Card,Android,Purchase,1291,0,0,0
+TXN101236,2026-01-02 13:19:00,2035.03,Fuel,Nairobi,Mobile Money,Android,Purchase,1847,0,2,0
+TXN100772,2026-01-02 14:44:00,7463.48,Restaurants,Nakuru,Mobile Money,Android,Purchase,2390,2,2,0
+TXN100380,2026-01-02 18:01:00,4056.21,Fuel,Nairobi,Mobile Money,Android,Purchase,376,8,5,1
+TXN100845,2026-01-02 19:00:00,1665.73,Cash Withdrawal,Unknown,Mobile Money,Android,Purchase,1835,3,2,0
+TXN100844,2026-01-02 19:20:00,2643.88,Clothing,Mombasa,Mobile Money,Android,Transfer,3119,1,2,0
+TXN100464,2026-01-03 03:34:00,1350.55,Restaurants,Nairobi,Credit Card,Android,Purchase,1865,0,1,0
+TXN100574,2026-01-03 08:02:00,2286.25,Groceries,Nakuru,Mobile Money,Windows,Bill Payment,602,11,1,0
+TXN101189,2026-01-03 09:55:00,4457.92,Groceries,Nairobi,Mobile Money,Unknown,Purchase,3116,3,0,0
+TXN100103,2026-01-03 10:18:00,2113.17,Cash Withdrawal,Nairobi,Bank Transfer,Windows,Purchase,2875,10,0,0
+TXN100706,2026-01-03 14:12:00,1039.75,Restaurants,Nairobi,Bank Transfer,Android,Transfer,788,0,2,0
+TXN101278,2026-01-03 16:20:00,4263.09,Groceries,Nakuru,Mobile Money,iOS,Purchase,2501,11,1,0
+TXN101174,2026-01-03 19:41:00,675.22,Restaurants,Unknown,Mobile Money,Mac,Purchase,2598,4,0,0
+TXN100302,2026-01-04 06:32:00,2063.84,Online Services,Nairobi,Bank Transfer,Unknown,Bill Payment,3491,8,1,0
+TXN101069,2026-01-04 12:57:00,6378.85,Clothing,Nairobi,Debit Card,iOS,Purchase,2797,6,1,0
+TXN100800,2026-01-04 23:45:00,461.81,Electronics,Nairobi,Bank Transfer,iOS,Withdrawal,3445,4,1,0
+TXN100789,2026-01-05 01:26:00,1246.13,Fuel,Nairobi,Mobile Money,iOS,Transfer,3209,2,1,0
+TXN101120,2026-01-05 14:08:00,1096.25,Groceries,Nairobi,Mobile Money,Unknown,Purchase,2604,8,0,0
+TXN100409,2026-01-05 14:22:00,1678.0,Groceries,Mombasa,Credit Card,Windows,Withdrawal,2389,11,0,0
+TXN100838,2026-01-05 19:24:00,638.68,Restaurants,Thika,Debit Card,Windows,Transfer,3999,1,2,0
+TXN101037,2026-01-05 20:17:00,3515.2,Restaurants,Nairobi,Debit Card,Android,Purchase,2632,5,0,0
+TXN100888,2026-01-06 04:44:00,383.51,Restaurants,Nairobi,Mobile Money,Android,Bill Payment,1055,6,1,0
+TXN101365,2026-01-06 19:56:00,2218.06,Restaurants,Kisumu,Mobile Money,Android,Purchase,1847,0,0,0
+TXN100477,2026-01-06 21:16:00,2177.93,Online Services,Thika,Mobile Money,iOS,Transfer,2687,8,1,0
+TXN100414,2026-01-06 22:15:00,822.76,Fuel,Eldoret,Debit Card,Android,Transfer,2064,8,1,0
+TXN100232,2026-01-07 10:37:00,2205.29,Fuel,Nairobi,Debit Card,Android,Bill Payment,2301,3,2,0
+TXN100539,2026-01-07 23:29:00,2820.49,Clothing,Nairobi,Mobile Money,Android,Purchase,2991,6,2,0
+TXN100299,2026-01-08 03:10:00,563.79,Groceries,Nairobi,Mobile Money,Android,Withdrawal,3397,6,2,0
+TXN101166,2026-01-08 05:45:00,761.64,Clothing,Unknown,Bank Transfer,iOS,Purchase,1712,10,1,0
+TXN100368,2026-01-08 07:08:00,1510.36,Online Services,Mombasa,Mobile Money,Android,Purchase,245,9,2,0
+TXN100169,2026-01-08 11:52:00,2639.72,Online Services,Eldoret,Debit Card,Android,Transfer,510,1,1,0
+TXN100271,2026-01-08 12:36:00,1971.39,Cash Withdrawal,Nairobi,Debit Card,Android,Purchase,829,9,0,0
+TXN100820,2026-01-08 21:48:00,666.6,Clothing,Nairobi,Debit Card,Android,Purchase,3101,6,1,0
+TXN101179,2026-01-09 04:35:00,642.85,Online Services,Nakuru,Debit Card,Windows,Transfer,435,2,2,0
+TXN100453,2026-01-09 04:53:00,801.89,Travel,Kisumu,Credit Card,Android,Purchase,3092,2,1,0
+TXN101398,2026-01-09 06:04:00,731.43,Groceries,Thika,Mobile Money,Android,Bill Payment,839,5,2,0
+TXN100428,2026-01-09 06:48:00,1364.06,Travel,Kisumu,Credit Card,Android,Transfer,1211,5,0,0
+TXN100829,2026-01-10 13:40:00,5523.44,Fuel,Nairobi,Mobile Money,Android,Transfer,909,10,2,0
+TXN101492,2026-01-10 15:38:00,2161.29,Groceries,Thika,Mobile Money,Android,Withdrawal,3729,6,0,0
+TXN101299,2026-01-10 18:29:00,766.0,Groceries,Unknown,Credit Card,Unknown,Bill Payment,1710,11,2,0
+TXN100137,2026-01-11 04:04:00,1454.85,Groceries,Mombasa,Debit Card,Android,Transfer,619,5,2,0
+TXN100384,2026-01-11 12:44:00,14975.89,Clothing,Nairobi,Debit Card,Android,Transfer,260,16,7,1
+TXN100786,2026-01-11 16:26:00,6902.93,Fuel,Nakuru,Mobile Money,Android,Purchase,310,1,1,0
+TXN100146,2026-01-12 10:46:00,1510.37,Groceries,Nairobi,Credit Card,Android,Purchase,3514,4,2,0
+TXN100662,2026-01-12 14:21:00,1194.82,Fuel,Nairobi,Bank Transfer,Android,Purchase,3550,6,0,0
+TXN101445,2026-01-12 19:52:00,1800.44,Fuel,Mombasa,Mobile Money,Android,Transfer,1478,8,1,0
+TXN100969,2026-01-12 21:35:00,838.03,Groceries,Kisumu,Mobile Money,Android,Transfer,450,11,1,0
+TXN100843,2026-01-12 22:24:00,719.26,Fuel,Kisumu,Mobile Money,Android,Purchase,1121,8,2,0
+TXN101265,2026-01-13 04:48:00,1820.67,Electronics,Nairobi,Debit Card,Android,Transfer,3863,11,0,0
+TXN100116,2026-01-13 07:07:00,1550.94,Online Services,Mombasa,Mobile Money,Android,Purchase,3435,8,1,0
+TXN100327,2026-01-13 08:18:00,2805.97,Restaurants,Unknown,Bank Transfer,Android,Transfer,3783,8,2,0
+TXN100869,2026-01-14 05:59:00,2389.98,Groceries,Nairobi,Mobile Money,Windows,Purchase,2546,3,0,0
+TXN101239,2026-01-14 12:17:00,727.39,Fuel,Thika,Debit Card,Android,Purchase,3604,10,0,0
+TXN101451,2026-01-14 13:20:00,1524.11,Fuel,Nairobi,Mobile Money,Android,Purchase,3830,8,0,0
+TXN101098,2026-01-14 14:31:00,1118.4,Online Services,Mombasa,Mobile Money,Android,Purchase,1312,3,0,0
+TXN100249,2026-01-14 17:35:00,1581.17,Fuel,Eldoret,Bank Transfer,Android,Withdrawal,273,7,2,0
+TXN101018,2026-01-14 17:59:00,2088.65,Restaurants,Mombasa,Mobile Money,Windows,Bill Payment,3420,1,0,0
+TXN100901,2026-01-14 23:24:00,1698.53,Restaurants,Nairobi,Bank Transfer,iOS,Purchase,1500,8,0,0
+TXN100816,2026-01-15 06:17:00,3254.36,Groceries,Thika,Bank Transfer,Windows,Transfer,1272,11,1,0
+TXN100561,2026-01-15 08:19:00,4235.36,Electronics,Mombasa,Mobile Money,iOS,Bill Payment,2293,4,1,0
+TXN100055,2026-01-15 10:55:00,1072.54,Groceries,Nairobi,Mobile Money,Android,Transfer,1708,8,0,0
+TXN100810,2026-01-15 13:50:00,82767.83,Electronics,Nairobi,Debit Card,Android,Purchase,378,15,7,1
+TXN101109,2026-01-15 17:37:00,1546.99,Restaurants,Kisumu,Credit Card,Android,Transfer,1182,3,0,0
+TXN100396,2026-01-15 18:41:00,2611.8,Groceries,Nairobi,Mobile Money,iOS,Transfer,3272,2,1,0
+TXN100351,2026-01-15 19:41:00,1503.68,Groceries,Nairobi,Credit Card,Android,Purchase,2494,9,0,0
+TXN101462,2026-01-16 16:18:00,6462.94,Travel,Thika,Mobile Money,Mac,Withdrawal,3192,8,2,0
+TXN101269,2026-01-17 01:41:00,2183.43,Cash Withdrawal,Nairobi,Mobile Money,Android,Transfer,915,0,2,0
+TXN101285,2026-01-17 03:47:00,2336.88,Travel,Nairobi,Bank Transfer,Android,Transfer,2658,9,2,0
+TXN100573,2026-01-17 06:05:00,7843.96,Restaurants,Unknown,Mobile Money,Mac,Purchase,3330,5,2,0
+TXN100698,2026-01-17 13:09:00,690.93,Online Services,Nairobi,Mobile Money,Android,Purchase,3116,5,1,0
+TXN101463,2026-01-17 19:36:00,1901.26,Travel,Nairobi,Mobile Money,Android,Withdrawal,1089,9,0,0
+TXN101452,2026-01-17 21:53:00,1702.13,Restaurants,Nakuru,Debit Card,Android,Purchase,3015,7,2,0
+TXN100847,2026-01-18 01:07:00,4705.12,Fuel,Thika,Mobile Money,Android,Purchase,1015,4,0,0
+TXN100583,2026-01-18 03:32:00,25832.27,Electronics,Unknown,Debit Card,iOS,Purchase,272,15,2,1
+TXN100886,2026-01-18 11:57:00,2514.94,Travel,Nakuru,Mobile Money,Android,Purchase,1945,4,2,0
+TXN100545,2026-01-18 14:47:00,1598.93,Clothing,Nairobi,Debit Card,Android,Purchase,856,5,0,0
+TXN100897,2026-01-18 23:38:00,2166.27,Restaurants,Nairobi,Mobile Money,Android,Transfer,1536,1,2,0
+TXN101266,2026-01-19 04:01:00,1155.11,Clothing,Nairobi,Mobile Money,Android,Bill Payment,473,6,0,0
+TXN100541,2026-01-19 06:43:00,795.33,Online Services,Nairobi,Mobile Money,Windows,Purchase,501,11,0,0
+TXN101025,2026-01-19 08:05:00,4272.95,Online Services,Mombasa,Credit Card,Android,Bill Payment,364,3,0,0
+TXN101020,2026-01-19 11:06:00,158.58,Clothing,Nairobi,Debit Card,Mac,Purchase,1633,0,1,0
+TXN100857,2026-01-19 21:16:00,2423.64,Online Services,Nairobi,Mobile Money,Windows,Bill Payment,990,11,2,0
+TXN101135,2026-01-20 04:13:00,876.53,Electronics,Nairobi,Credit Card,Android,Withdrawal,2584,4,1,0
+TXN100149,2026-01-20 05:45:00,821.18,Clothing,Mombasa,Mobile Money,iOS,Purchase,1848,11,2,0
+TXN101350,2026-01-20 21:30:00,2336.29,Groceries,Thika,Mobile Money,Android,Purchase,428,4,2,0
+TXN101469,2026-01-20 23:23:00,10905.45,Clothing,Kisumu,Mobile Money,Android,Purchase,1504,2,2,0
+TXN101410,2026-01-21 00:09:00,1394.38,Cash Withdrawal,Nairobi,Debit Card,iOS,Bill Payment,3809,6,0,0
+TXN100618,2026-01-21 04:10:00,731.04,Online Services,Nairobi,Credit Card,iOS,Purchase,2106,7,1,0
+TXN100035,2026-01-22 01:25:00,1119.6,Clothing,Nairobi,Mobile Money,Android,Withdrawal,2581,2,0,0
+TXN100278,2026-01-22 10:27:00,3080.0,Cash Withdrawal,Nairobi,Bank Transfer,Windows,Bill Payment,780,3,2,0
+TXN101455,2026-01-22 15:00:00,777.21,Fuel,Nairobi,Mobile Money,Android,Purchase,2515,5,1,0
+TXN101034,2026-01-22 23:00:00,1176.05,Restaurants,Nakuru,Mobile Money,Android,Bill Payment,1547,8,0,0
+TXN100517,2026-01-22 23:08:00,11449.8,Electronics,Unknown,Debit Card,Android,Transfer,312,24,7,1
+TXN101361,2026-01-23 03:57:00,3234.17,Cash Withdrawal,Nairobi,Credit Card,Mac,Withdrawal,3801,3,1,0
+TXN100386,2026-01-23 07:43:00,816.05,Restaurants,Nakuru,Mobile Money,Android,Purchase,3494,11,2,0
+TXN100044,2026-01-23 09:55:00,17672.1,Electronics,Mombasa,Mobile Money,Mac,Withdrawal,1779,10,2,0
+TXN100898,2026-01-24 03:59:00,4462.43,Groceries,Nairobi,Debit Card,Android,Transfer,1341,3,2,0
+TXN101021,2026-01-24 18:42:00,757.1,Cash Withdrawal,Mombasa,Mobile Money,iOS,Purchase,1351,7,1,0
+TXN100658,2026-01-24 21:56:00,1118.02,Fuel,Nakuru,Credit Card,iOS,Purchase,3796,3,2,0
+TXN101252,2026-01-25 10:19:00,56770.96,Travel,Unknown,Mobile Money,Android,Bill Payment,279,21,4,1
+TXN101214,2026-01-25 11:29:00,4524.64,Travel,Eldoret,Mobile Money,Windows,Transfer,1651,6,0,0
+TXN100068,2026-01-26 04:38:00,3599.01,Restaurants,Nairobi,Debit Card,Mac,Purchase,2413,11,0,0
+TXN101054,2026-01-26 06:45:00,7459.22,Restaurants,Unknown,Mobile Money,Windows,Purchase,1922,9,0,0
+TXN101026,2026-01-26 14:56:00,1244.76,Cash Withdrawal,Eldoret,Debit Card,Android,Purchase,1403,6,2,0
+TXN100126,2026-01-27 03:14:00,3381.6,Restaurants,Unknown,Mobile Money,Unknown,Bill Payment,1228,0,1,0
+TXN100216,2026-01-27 03:41:00,5061.99,Restaurants,Nairobi,Bank Transfer,Android,Purchase,339,8,7,1
+TXN101095,2026-01-27 09:59:00,773.86,Fuel,Kisumu,Mobile Money,Android,Purchase,1618,3,1,0
+TXN100438,2026-01-27 16:29:00,693.83,Cash Withdrawal,Nairobi,Debit Card,Android,Purchase,1172,0,2,0
+TXN101360,2026-01-28 04:46:00,671.05,Fuel,Thika,Mobile Money,Android,Purchase,3203,9,2,0
+TXN100279,2026-01-28 07:13:00,3161.95,Restaurants,Nairobi,Debit Card,iOS,Purchase,2605,3,0,0
+TXN101121,2026-01-28 18:11:00,923.83,Clothing,Thika,Debit Card,Unknown,Transfer,1939,11,2,0
+TXN100430,2026-01-28 20:21:00,3883.92,Clothing,Nairobi,Mobile Money,Android,Transfer,3715,11,1,0
+TXN100245,2026-01-28 20:47:00,1567.13,Groceries,Kisumu,Debit Card,Android,Withdrawal,1407,1,0,0
+TXN100677,2026-01-28 21:11:00,1461.92,Restaurants,Nairobi,Mobile Money,Android,Purchase,436,8,2,0
+TXN101327,2026-01-28 23:42:00,1415.73,Clothing,Mombasa,Mobile Money,Android,Purchase,2551,1,0,0
+TXN101255,2026-01-28 23:46:00,9464.19,Online Services,Nairobi,Debit Card,iOS,Purchase,3500,3,1,0
+TXN100006,2026-01-29 08:41:00,1405.59,Travel,Kisumu,Debit Card,Android,Bill Payment,3976,9,0,0
+TXN100880,2026-01-29 09:18:00,1211.81,Clothing,Mombasa,Credit Card,Android,Transfer,2302,5,1,0
+TXN100752,2026-01-29 11:10:00,521.86,Fuel,Nairobi,Debit Card,Android,Bill Payment,765,6,1,0
+TXN100195,2026-01-29 22:11:00,420.43,Restaurants,Unknown,Debit Card,Android,Purchase,856,4,0,0
+TXN100727,2026-01-29 22:39:00,12697.21,Online Services,Unknown,Bank Transfer,Mac,Purchase,39,27,7,1
+TXN100000,2026-01-30 10:52:00,1567.28,Groceries,Mombasa,Mobile Money,Android,Purchase,3480,5,1,0
+TXN100171,2026-01-30 17:10:00,683.73,Cash Withdrawal,Nakuru,Mobile Money,Android,Purchase,2451,1,0,0
+TXN100694,2026-01-30 17:38:00,609.35,Cash Withdrawal,Nairobi,Credit Card,Unknown,Purchase,1794,7,0,0
+TXN100825,2026-01-30 20:17:00,596.32,Online Services,Eldoret,Mobile Money,iOS,Purchase,3993,7,1,0
+TXN100132,2026-01-30 21:17:00,1406.48,Clothing,Mombasa,Credit Card,Android,Purchase,1274,7,2,0
+TXN100358,2026-01-31 00:09:00,36008.33,Restaurants,Mombasa,Bank Transfer,Android,Bill Payment,478,10,6,1
+TXN100909,2026-01-31 06:25:00,1133.09,Fuel,Eldoret,Mobile Money,Android,Bill Payment,3020,3,2,0
+TXN100032,2026-01-31 09:42:00,18370.48,Fuel,Nairobi,Mobile Money,iOS,Bill Payment,2373,1,2,0
+TXN100580,2026-01-31 19:06:00,5416.37,Cash Withdrawal,Nairobi,Mobile Money,Android,Transfer,2431,2,2,0
+TXN100950,2026-01-31 19:48:00,732.94,Travel,Nairobi,Mobile Money,Android,Purchase,3174,9,0,0
+TXN100009,2026-02-01 01:53:00,1291.4,Fuel,Nairobi,Mobile Money,Windows,Purchase,1143,1,0,0
+TXN100375,2026-02-01 04:10:00,811.65,Online Services,Nairobi,Mobile Money,iOS,Purchase,1119,5,0,0
+TXN100242,2026-02-01 05:58:00,802.6,Groceries,Unknown,Mobile Money,Unknown,Transfer,1347,10,1,0
+TXN100699,2026-02-01 08:47:00,557.46,Online Services,Nairobi,Debit Card,Mac,Transfer,2679,6,2,0
+TXN100673,2026-02-01 09:09:00,7374.5,Online Services,Kisumu,Bank Transfer,iOS,Withdrawal,85,8,1,0
+TXN100976,2026-02-01 10:19:00,2263.68,Restaurants,Eldoret,Mobile Money,Android,Purchase,2293,5,2,0
+TXN100790,2026-02-01 13:45:00,7299.89,Online Services,Eldoret,Credit Card,Android,Purchase,3295,7,2,0
+TXN100217,2026-02-01 19:24:00,940.49,Restaurants,Nairobi,Mobile Money,iOS,Purchase,2897,7,1,0
+TXN100086,2026-02-02 02:02:00,1236.47,Online Services,Mombasa,Debit Card,iOS,Purchase,1809,8,0,0
+TXN100587,2026-02-02 16:58:00,917.76,Restaurants,Nairobi,Debit Card,Android,Bill Payment,567,3,0,0
+TXN100890,2026-02-02 23:50:00,3365.19,Groceries,Nairobi,Debit Card,Android,Purchase,3076,7,0,0
+TXN100579,2026-02-03 13:14:00,724.38,Restaurants,Mombasa,Bank Transfer,Android,Purchase,654,8,2,0
+TXN101435,2026-02-03 15:00:00,1242.91,Groceries,Nairobi,Credit Card,Android,Withdrawal,2405,11,2,0
+TXN101288,2026-02-03 15:02:00,1074.5,Groceries,Nakuru,Mobile Money,Android,Transfer,3921,7,0,0
+TXN101449,2026-02-03 23:46:00,540.01,Restaurants,Nairobi,Credit Card,Android,Purchase,2256,10,0,0
+TXN101358,2026-02-03 23:54:00,1740.52,Online Services,Nairobi,Mobile Money,Windows,Purchase,203,7,0,0
+TXN100257,2026-02-04 02:57:00,3773.48,Fuel,Eldoret,Debit Card,Android,Purchase,2100,9,1,0
+TXN101165,2026-02-04 15:26:00,1760.82,Electronics,Mombasa,Mobile Money,iOS,Purchase,3410,9,2,0
+TXN100515,2026-02-04 17:48:00,5286.21,Fuel,Mombasa,Mobile Money,Windows,Bill Payment,1726,0,0,0
+TXN100459,2026-02-04 22:42:00,2410.55,Electronics,Thika,Debit Card,Android,Transfer,2386,2,0,0
+TXN100170,2026-02-05 00:38:00,1660.55,Electronics,Eldoret,Debit Card,Android,Purchase,3751,9,0,0
+TXN100817,2026-02-05 02:50:00,1428.43,Groceries,Nairobi,Mobile Money,Windows,Withdrawal,2815,1,0,0
+TXN100582,2026-02-05 05:23:00,3223.36,Clothing,Mombasa,Credit Card,iOS,Withdrawal,1440,8,0,0
+TXN101226,2026-02-05 09:26:00,4521.44,Electronics,Nakuru,Mobile Money,Android,Purchase,3256,10,1,0
+TXN100321,2026-02-05 13:18:00,2225.06,Restaurants,Nairobi,Debit Card,Android,Transfer,3237,10,2,0
+TXN100309,2026-02-05 19:55:00,4408.74,Groceries,Nairobi,Mobile Money,Android,Purchase,3623,9,2,0
+TXN100479,2026-02-06 00:25:00,838.97,Restaurants,Mombasa,Credit Card,Windows,Transfer,2079,4,2,0
+TXN101271,2026-02-06 01:30:00,492.02,Electronics,Nairobi,Mobile Money,Android,Bill Payment,3182,11,2,0
+TXN100807,2026-02-06 11:51:00,694.48,Travel,Thika,Mobile Money,Unknown,Purchase,3888,1,2,0
+TXN101488,2026-02-06 15:51:00,1796.6,Groceries,Nairobi,Mobile Money,Android,Purchase,2510,9,2,0
+TXN101465,2026-02-06 19:52:00,903.4,Fuel,Nakuru,Mobile Money,Windows,Transfer,3951,0,2,0
+TXN101483,2026-02-06 23:35:00,6611.32,Fuel,Nairobi,Bank Transfer,Android,Bill Payment,211,29,2,1
+TXN100500,2026-02-07 12:43:00,822.43,Groceries,Nairobi,Credit Card,Android,Purchase,3166,10,1,0
+TXN100872,2026-02-07 12:44:00,2131.68,Groceries,Eldoret,Mobile Money,iOS,Purchase,1292,9,2,0
+TXN101215,2026-02-07 15:42:00,1784.63,Cash Withdrawal,Nairobi,Bank Transfer,Unknown,Purchase,2297,0,2,0
+TXN100119,2026-02-07 19:04:00,1267.42,Cash Withdrawal,Nairobi,Credit Card,Android,Purchase,3014,6,1,0
+TXN101320,2026-02-07 19:15:00,845.36,Groceries,Mombasa,Mobile Money,iOS,Bill Payment,1892,11,1,0
+TXN100537,2026-02-08 02:40:00,1982.65,Clothing,Thika,Credit Card,Android,Withdrawal,2455,1,1,0
+TXN101019,2026-02-08 05:35:00,1866.04,Electronics,Nairobi,Debit Card,Android,Withdrawal,2836,9,2,0
+TXN100364,2026-02-08 06:34:00,27452.48,Cash Withdrawal,Unknown,Debit Card,Android,Transfer,112,18,4,1
+TXN100725,2026-02-08 15:27:00,3036.33,Fuel,Thika,Mobile Money,Mac,Purchase,1328,6,1,0
+TXN100197,2026-02-08 22:36:00,7497.04,Fuel,Nairobi,Bank Transfer,Android,Bill Payment,807,10,1,0
+TXN100777,2026-02-09 02:21:00,1054.55,Online Services,Mombasa,Mobile Money,Mac,Purchase,1950,0,2,0
+TXN100312,2026-02-09 05:29:00,2933.38,Travel,Nairobi,Mobile Money,iOS,Transfer,1270,8,1,0
+TXN100496,2026-02-09 05:38:00,2081.4,Online Services,Nairobi,Mobile Money,Android,Purchase,168,3,1,0
+TXN100945,2026-02-09 08:12:00,804.26,Restaurants,Nairobi,Mobile Money,Android,Bill Payment,3749,4,2,0
+TXN101342,2026-02-09 09:11:00,2252.2,Restaurants,Unknown,Bank Transfer,Mac,Transfer,2725,4,2,0
+TXN101049,2026-02-09 11:48:00,370.09,Electronics,Mombasa,Debit Card,Unknown,Purchase,2130,7,2,0
+TXN100723,2026-02-09 12:17:00,905.67,Electronics,Nairobi,Bank Transfer,Android,Transfer,3412,4,2,0
+TXN101156,2026-02-09 15:42:00,470.59,Restaurants,Thika,Mobile Money,Android,Transfer,3672,9,1,0
+TXN100862,2026-02-09 16:13:00,2144.6,Electronics,Kisumu,Debit Card,Mac,Purchase,1672,5,2,0
+TXN100417,2026-02-10 04:54:00,3746.06,Online Services,Nakuru,Mobile Money,Android,Bill Payment,71,9,0,0
+TXN100783,2026-02-10 05:37:00,1988.19,Fuel,Nairobi,Credit Card,Mac,Purchase,1705,10,1,0
+TXN100782,2026-02-10 12:06:00,2359.95,Groceries,Nairobi,Mobile Money,Mac,Purchase,3027,7,1,0
+TXN100385,2026-02-10 12:14:00,1608.74,Online Services,Mombasa,Debit Card,Android,Transfer,1527,1,2,0
+TXN100435,2026-02-10 20:07:00,974.83,Groceries,Thika,Debit Card,Windows,Purchase,1071,8,1,0
+TXN101237,2026-02-10 21:02:00,395.28,Groceries,Mombasa,Mobile Money,Android,Withdrawal,3581,9,0,0
+TXN100873,2026-02-11 05:23:00,2373.27,Restaurants,Nairobi,Mobile Money,Mac,Transfer,1808,7,0,0
+TXN100156,2026-02-11 16:08:00,615.98,Groceries,Unknown,Mobile Money,Android,Transfer,364,11,2,0
+TXN100220,2026-02-12 02:24:00,2153.01,Electronics,Unknown,Debit Card,Android,Transfer,3893,6,2,0
+TXN100758,2026-02-12 05:08:00,1002.85,Groceries,Eldoret,Mobile Money,Android,Transfer,3328,8,1,0
+TXN100017,2026-02-12 06:39:00,2387.97,Online Services,Nakuru,Debit Card,Android,Purchase,2568,9,2,0
+TXN101004,2026-02-12 07:52:00,3030.63,Electronics,Nairobi,Debit Card,Android,Transfer,2131,2,2,0
+TXN100944,2026-02-12 16:20:00,1578.2,Groceries,Nakuru,Credit Card,Windows,Purchase,2938,11,2,0
+TXN100704,2026-02-12 16:22:00,1525.42,Groceries,Nairobi,Mobile Money,Android,Purchase,2211,4,2,0
+TXN100073,2026-02-12 20:58:00,2602.36,Clothing,Mombasa,Bank Transfer,iOS,Purchase,1962,4,1,0
+TXN100433,2026-02-13 05:58:00,1539.76,Electronics,Nakuru,Mobile Money,Android,Purchase,3450,1,1,0
+TXN100413,2026-02-13 12:01:00,2604.65,Cash Withdrawal,Mombasa,Credit Card,Android,Purchase,3943,1,2,0
+TXN100669,2026-02-13 14:15:00,16564.52,Restaurants,Nairobi,Bank Transfer,Mac,Purchase,18,12,7,1
+TXN100442,2026-02-13 15:09:00,2084.65,Clothing,Kisumu,Bank Transfer,Android,Withdrawal,1035,6,1,0
+TXN100947,2026-02-14 06:01:00,853.78,Restaurants,Nairobi,Bank Transfer,Android,Purchase,1737,8,1,0
+TXN101357,2026-02-14 08:11:00,14310.89,Restaurants,Unknown,Mobile Money,iOS,Purchase,116,29,6,1
+TXN100603,2026-02-14 09:39:00,986.81,Online Services,Mombasa,Mobile Money,Android,Transfer,712,11,2,0
+TXN100822,2026-02-15 01:16:00,1455.06,Fuel,Nairobi,Mobile Money,Windows,Withdrawal,1922,3,0,0
+TXN101341,2026-02-15 03:37:00,811.87,Online Services,Kisumu,Bank Transfer,Android,Purchase,2451,2,0,0
+TXN100681,2026-02-15 08:16:00,2133.8,Clothing,Unknown,Mobile Money,iOS,Purchase,2523,1,1,0
+TXN100720,2026-02-15 21:57:00,4371.63,Fuel,Nairobi,Mobile Money,Windows,Transfer,1772,1,1,0
+TXN101444,2026-02-16 02:10:00,391.69,Fuel,Nairobi,Mobile Money,Android,Purchase,710,0,0,0
+TXN100099,2026-02-16 02:50:00,7513.77,Cash Withdrawal,Mombasa,Mobile Money,Android,Purchase,181,10,7,1
+TXN100619,2026-02-16 02:57:00,21380.07,Groceries,Nairobi,Credit Card,Android,Purchase,2029,1,1,0
+TXN100117,2026-02-16 03:11:00,1911.88,Online Services,Mombasa,Mobile Money,Windows,Purchase,425,6,0,0
+TXN100768,2026-02-16 04:13:00,12870.17,Clothing,Eldoret,Mobile Money,Android,Purchase,3745,10,0,0
+TXN100240,2026-02-16 06:34:00,1804.26,Electronics,Eldoret,Mobile Money,Mac,Purchase,549,9,2,0
+TXN100305,2026-02-16 06:46:00,1259.67,Fuel,Nairobi,Debit Card,Mac,Transfer,2692,8,0,0
+TXN100461,2026-02-16 07:29:00,529.14,Online Services,Eldoret,Debit Card,Mac,Transfer,117,8,2,0
+TXN100328,2026-02-16 14:47:00,1417.16,Fuel,Mombasa,Mobile Money,Android,Transfer,136,1,2,0
+TXN101089,2026-02-16 17:26:00,2676.81,Restaurants,Thika,Credit Card,Mac,Transfer,1114,3,2,0
+TXN101186,2026-02-16 23:51:00,1982.57,Groceries,Nakuru,Mobile Money,Windows,Purchase,990,3,0,0
+TXN100833,2026-02-17 04:43:00,457.57,Groceries,Nairobi,Mobile Money,Android,Purchase,32,0,0,0
+TXN100527,2026-02-17 11:27:00,8583.68,Groceries,Unknown,Mobile Money,Android,Purchase,2038,10,1,0
+TXN100407,2026-02-17 11:40:00,4841.6,Clothing,Nairobi,Mobile Money,Android,Bill Payment,669,10,1,0
+TXN101062,2026-02-17 12:56:00,2113.19,Groceries,Nairobi,Credit Card,Windows,Transfer,1117,11,2,0
+TXN100255,2026-02-17 16:37:00,298.15,Clothing,Eldoret,Debit Card,Android,Purchase,408,7,0,0
+TXN100923,2026-02-17 21:25:00,3358.35,Clothing,Nairobi,Debit Card,Android,Transfer,3650,6,2,0
+TXN100521,2026-02-18 05:41:00,2594.47,Cash Withdrawal,Nairobi,Credit Card,Android,Withdrawal,3161,0,1,0
+TXN100751,2026-02-18 18:26:00,19523.53,Clothing,Nairobi,Bank Transfer,Windows,Purchase,414,34,2,1
+TXN100974,2026-02-18 19:33:00,2067.62,Cash Withdrawal,Nairobi,Mobile Money,Windows,Purchase,1594,0,0,0
+TXN100456,2026-02-18 21:48:00,2223.9,Cash Withdrawal,Nairobi,Mobile Money,Windows,Transfer,133,8,2,0
+TXN100937,2026-02-18 23:38:00,673.63,Groceries,Nairobi,Debit Card,Android,Purchase,3455,6,0,0
+TXN101103,2026-02-19 17:19:00,3743.95,Restaurants,Nairobi,Debit Card,Mac,Bill Payment,1348,5,0,0
+TXN101480,2026-02-19 23:45:00,926.41,Online Services,Nairobi,Credit Card,Android,Purchase,1792,5,1,0
+TXN100272,2026-02-19 23:51:00,13292.72,Fuel,Nairobi,Bank Transfer,Unknown,Purchase,454,28,3,1
+TXN100356,2026-02-20 00:11:00,3415.04,Fuel,Nairobi,Debit Card,iOS,Purchase,3147,10,2,0
+TXN100181,2026-02-20 06:18:00,5407.94,Groceries,Eldoret,Debit Card,Android,Purchase,1237,2,0,0
+TXN100389,2026-02-20 14:00:00,3107.11,Groceries,Eldoret,Mobile Money,iOS,Withdrawal,1425,1,0,0
+TXN100960,2026-02-20 15:16:00,411.85,Restaurants,Unknown,Mobile Money,Windows,Purchase,756,4,0,0
+TXN101045,2026-02-20 16:36:00,2027.55,Cash Withdrawal,Nairobi,Credit Card,Android,Bill Payment,1064,4,1,0
+TXN100535,2026-02-20 16:37:00,2723.43,Clothing,Nairobi,Mobile Money,Windows,Bill Payment,2889,6,0,0
+TXN101228,2026-02-20 19:46:00,5833.37,Groceries,Nakuru,Mobile Money,Android,Purchase,3670,2,0,0
+TXN100057,2026-02-20 21:58:00,554.98,Online Services,Nairobi,Mobile Money,iOS,Purchase,914,0,0,0
+TXN100883,2026-02-21 05:17:00,4889.55,Groceries,Nairobi,Mobile Money,iOS,Purchase,1529,6,2,0
+TXN101405,2026-02-21 07:05:00,817.24,Online Services,Nairobi,Mobile Money,Android,Bill Payment,721,11,1,0
+TXN100532,2026-02-21 10:25:00,722.81,Restaurants,Nairobi,Bank Transfer,iOS,Transfer,3606,0,0,0
+TXN100846,2026-02-21 14:05:00,165.69,Fuel,Nairobi,Debit Card,Windows,Withdrawal,195,5,1,0
+TXN100749,2026-02-22 00:17:00,1645.38,Online Services,Nairobi,Debit Card,Windows,Transfer,1800,3,0,0
+TXN100936,2026-02-22 02:44:00,113.06,Groceries,Unknown,Mobile Money,iOS,Purchase,2167,4,1,0
+TXN100082,2026-02-23 00:39:00,732.55,Groceries,Eldoret,Debit Card,Windows,Purchase,3264,0,1,0
+TXN100286,2026-02-23 03:16:00,629.31,Travel,Mombasa,Debit Card,Android,Transfer,892,6,0,0
+TXN100177,2026-02-23 05:16:00,2146.56,Groceries,Mombasa,Mobile Money,Android,Purchase,1666,4,1,0
+TXN101486,2026-02-23 15:32:00,2762.89,Electronics,Nairobi,Mobile Money,iOS,Transfer,3970,8,2,0
+TXN101075,2026-02-24 00:54:00,3004.17,Groceries,Nairobi,Debit Card,Android,Transfer,1998,6,0,0
+TXN100349,2026-02-24 07:41:00,1723.07,Restaurants,Nairobi,Mobile Money,Android,Purchase,2319,1,1,0
+TXN100622,2026-02-24 11:45:00,458.83,Clothing,Nairobi,Debit Card,Android,Purchase,2284,0,1,0
+TXN100040,2026-02-24 12:36:00,424.38,Cash Withdrawal,Nairobi,Bank Transfer,Android,Bill Payment,3293,2,1,0
+TXN100531,2026-02-24 15:00:00,2977.83,Restaurants,Nakuru,Credit Card,Android,Purchase,479,2,0,0
+TXN101077,2026-02-24 17:58:00,539.11,Groceries,Unknown,Debit Card,Android,Transfer,904,0,2,0
+TXN100466,2026-02-24 18:29:00,622.07,Clothing,Nairobi,Credit Card,Windows,Transfer,311,7,1,0
+TXN100186,2026-02-24 20:24:00,2326.39,Restaurants,Nairobi,Bank Transfer,Android,Bill Payment,447,24,7,1
+TXN100167,2026-02-25 02:25:00,6731.8,Electronics,Thika,Mobile Money,Android,Purchase,2444,7,1,0
+TXN100702,2026-02-25 08:20:00,913.45,Groceries,Nakuru,Credit Card,iOS,Purchase,3824,1,1,0
+TXN100684,2026-02-25 21:36:00,3022.78,Online Services,Mombasa,Mobile Money,Windows,Purchase,1207,9,2,0
+TXN101192,2026-02-26 04:37:00,641.1,Clothing,Nakuru,Mobile Money,Android,Purchase,676,9,1,0
+TXN100261,2026-02-26 07:05:00,5111.34,Restaurants,Nakuru,Mobile Money,iOS,Withdrawal,3099,8,1,0
+TXN101432,2026-02-26 11:52:00,1654.24,Cash Withdrawal,Nairobi,Debit Card,Android,Purchase,1981,4,2,0
+TXN100703,2026-02-26 12:37:00,6103.47,Cash Withdrawal,Unknown,Mobile Money,Android,Purchase,250,22,5,1
+TXN101031,2026-02-27 02:06:00,1276.65,Fuel,Nairobi,Bank Transfer,iOS,Bill Payment,1993,6,0,0
+TXN100907,2026-02-27 03:10:00,4927.06,Online Services,Nairobi,Debit Card,iOS,Purchase,2932,6,1,0
+TXN100410,2026-02-27 12:17:00,2630.57,Cash Withdrawal,Nakuru,Mobile Money,Android,Bill Payment,951,10,1,0
+TXN100543,2026-02-27 15:09:00,863.31,Groceries,Thika,Mobile Money,Android,Purchase,3052,5,0,0
+TXN100258,2026-02-27 19:27:00,958.53,Travel,Nairobi,Mobile Money,Unknown,Purchase,3172,3,2,0
+TXN100760,2026-02-28 01:54:00,2262.98,Online Services,Nairobi,Mobile Money,iOS,Withdrawal,1460,9,2,0
+TXN100660,2026-02-28 07:36:00,2207.45,Fuel,Eldoret,Debit Card,iOS,Purchase,396,9,0,0
+TXN100229,2026-02-28 08:02:00,860.74,Clothing,Nairobi,Credit Card,Windows,Transfer,1282,2,2,0
+TXN101404,2026-02-28 12:54:00,1687.62,Restaurants,Kisumu,Bank Transfer,Windows,Transfer,2416,2,1,0
+TXN101173,2026-02-28 13:51:00,590.42,Fuel,Nairobi,Bank Transfer,Android,Purchase,2508,7,1,0
+TXN100391,2026-03-01 03:48:00,1723.94,Online Services,Nakuru,Mobile Money,iOS,Purchase,3806,3,2,0
+TXN100250,2026-03-01 05:17:00,881.88,Groceries,Nairobi,Debit Card,Windows,Purchase,239,3,2,0
+TXN100348,2026-03-01 15:09:00,1407.46,Restaurants,Kisumu,Mobile Money,Android,Withdrawal,2802,8,1,0
+TXN101105,2026-03-01 16:56:00,15746.33,Fuel,Unknown,Mobile Money,Android,Purchase,371,19,3,1
+TXN100468,2026-03-01 21:13:00,1510.2,Groceries,Nairobi,Debit Card,Android,Purchase,1500,1,0,0
+TXN100563,2026-03-01 21:28:00,3420.73,Online Services,Nairobi,Credit Card,Android,Withdrawal,3654,0,0,0
+TXN100022,2026-03-02 05:47:00,3622.22,Travel,Nairobi,Mobile Money,Android,Purchase,1745,10,0,0
+TXN100634,2026-03-02 08:41:00,15428.03,Electronics,Unknown,Bank Transfer,iOS,Purchase,426,18,7,1
+TXN100911,2026-03-02 13:34:00,8886.95,Fuel,Nakuru,Mobile Money,Android,Transfer,1582,11,2,0
+TXN101431,2026-03-03 02:37:00,28898.37,Online Services,Mombasa,Bank Transfer,Android,Purchase,55,17,7,1
+TXN101344,2026-03-03 14:35:00,268.26,Online Services,Nairobi,Credit Card,Windows,Bill Payment,426,0,0,0
+TXN101325,2026-03-03 21:44:00,175.82,Clothing,Mombasa,Credit Card,Android,Purchase,2354,11,1,0
+TXN100252,2026-03-04 02:44:00,1546.48,Clothing,Unknown,Mobile Money,Android,Purchase,1079,11,1,0
+TXN100071,2026-03-04 12:36:00,522.01,Electronics,Thika,Debit Card,iOS,Withdrawal,3682,2,1,0
+TXN101177,2026-03-05 05:29:00,2674.82,Restaurants,Nairobi,Debit Card,Mac,Purchase,2815,7,0,0
+TXN100522,2026-03-05 11:01:00,26380.28,Groceries,Nairobi,Debit Card,Android,Purchase,3837,2,2,0
+TXN101112,2026-03-05 13:05:00,8461.17,Electronics,Nairobi,Debit Card,iOS,Purchase,174,14,2,1
+TXN100887,2026-03-05 16:53:00,5862.68,Fuel,Nairobi,Mobile Money,Android,Transfer,1487,2,1,0
+TXN101114,2026-03-06 03:32:00,1898.08,Restaurants,Kisumu,Mobile Money,Mac,Purchase,956,4,2,0
+TXN100051,2026-03-06 05:32:00,956.19,Electronics,Nairobi,Debit Card,Windows,Bill Payment,2483,7,0,0
+TXN100542,2026-03-06 06:59:00,670.95,Travel,Nakuru,Mobile Money,Android,Withdrawal,1566,1,2,0
+TXN100397,2026-03-06 19:45:00,3278.22,Groceries,Mombasa,Debit Card,iOS,Transfer,2105,8,0,0
+TXN100992,2026-03-07 00:01:00,2049.85,Travel,Kisumu,Mobile Money,iOS,Transfer,262,9,2,0
+TXN100837,2026-03-07 09:46:00,2112.46,Fuel,Kisumu,Debit Card,Unknown,Purchase,1470,4,2,0
+TXN100425,2026-03-07 22:13:00,1517.76,Groceries,Mombasa,Debit Card,Windows,Withdrawal,967,1,0,0
+TXN100101,2026-03-07 23:16:00,865.72,Cash Withdrawal,Nairobi,Credit Card,iOS,Withdrawal,2469,6,2,0
+TXN101084,2026-03-08 03:48:00,1733.29,Groceries,Nairobi,Debit Card,Mac,Transfer,2176,9,0,0
+TXN100008,2026-03-08 11:38:00,1449.92,Groceries,Unknown,Debit Card,iOS,Purchase,1924,8,1,0
+TXN100871,2026-03-08 14:06:00,6606.69,Online Services,Nairobi,Debit Card,Android,Purchase,3580,1,0,0
+TXN101363,2026-03-08 15:40:00,1359.0,Restaurants,Kisumu,Mobile Money,Android,Purchase,39,3,1,0
+TXN100652,2026-03-08 18:39:00,33915.33,Fuel,Unknown,Bank Transfer,Android,Purchase,179,25,4,1
+TXN100223,2026-03-08 18:43:00,2881.19,Clothing,Mombasa,Debit Card,Unknown,Purchase,2063,0,2,0
+TXN100663,2026-03-08 19:02:00,155372.09,Cash Withdrawal,Nairobi,Bank Transfer,Unknown,Bill Payment,208,34,2,1
+TXN100338,2026-03-08 21:41:00,907.59,Groceries,Eldoret,Bank Transfer,Android,Purchase,3402,5,2,0
+TXN101473,2026-03-10 07:36:00,725.59,Restaurants,Nairobi,Mobile Money,iOS,Transfer,737,7,0,0
+TXN100734,2026-03-10 17:27:00,8281.31,Cash Withdrawal,Thika,Credit Card,Windows,Purchase,2264,1,1,0
+TXN101071,2026-03-10 23:44:00,171.97,Online Services,Mombasa,Debit Card,Android,Purchase,3876,1,1,0
+TXN100141,2026-03-12 19:30:00,8340.98,Online Services,Mombasa,Bank Transfer,Android,Purchase,295,11,6,1
+TXN101394,2026-03-13 03:46:00,2522.13,Restaurants,Eldoret,Mobile Money,Windows,Purchase,2248,10,1,0
+TXN100963,2026-03-13 19:37:00,906.45,Fuel,Mombasa,Mobile Money,Android,Bill Payment,2084,10,2,0
+TXN100902,2026-03-14 07:33:00,1562.49,Electronics,Nairobi,Credit Card,iOS,Purchase,1134,3,0,0
+TXN101354,2026-03-14 10:22:00,1679.92,Restaurants,Nairobi,Mobile Money,iOS,Transfer,3943,1,0,0
+TXN101256,2026-03-15 05:40:00,1751.22,Clothing,Kisumu,Mobile Money,iOS,Purchase,1854,2,1,0
+TXN100362,2026-03-15 17:28:00,939.87,Groceries,Nairobi,Mobile Money,Android,Purchase,3433,5,1,0
+TXN100975,2026-03-16 10:41:00,5027.98,Groceries,Nairobi,Credit Card,Android,Purchase,3022,7,2,0
+TXN100077,2026-03-16 21:07:00,2418.53,Fuel,Nakuru,Debit Card,iOS,Purchase,2792,10,1,0
+TXN100031,2026-03-16 23:43:00,2969.5,Restaurants,Nairobi,Debit Card,iOS,Purchase,197,3,2,0
+TXN100566,2026-03-17 06:18:00,829.29,Restaurants,Nairobi,Debit Card,Mac,Purchase,1176,11,1,0
+TXN100411,2026-03-17 18:52:00,2630.0,Clothing,Nairobi,Debit Card,Windows,Withdrawal,1617,9,1,0
+TXN100325,2026-03-17 23:17:00,720.52,Cash Withdrawal,Mombasa,Mobile Money,Android,Purchase,1503,7,2,0
+TXN101478,2026-03-18 01:57:00,372.53,Fuel,Nairobi,Debit Card,Windows,Purchase,3684,11,0,0
+TXN100625,2026-03-18 17:57:00,1123.16,Fuel,Nairobi,Mobile Money,Android,Withdrawal,3602,2,2,0
+TXN100485,2026-03-18 18:30:00,2268.07,Restaurants,Nairobi,Credit Card,Android,Bill Payment,3358,0,0,0
+TXN101111,2026-03-18 20:11:00,17727.15,Restaurants,Unknown,Bank Transfer,Windows,Purchase,130,5,7,1
+TXN101290,2026-03-19 02:32:00,434.28,Groceries,Thika,Mobile Money,Android,Withdrawal,1469,0,2,0
+TXN100147,2026-03-19 04:48:00,16790.67,Cash Withdrawal,Nairobi,Mobile Money,Unknown,Purchase,418,3,2,0
+TXN101287,2026-03-19 09:31:00,2067.9,Restaurants,Unknown,Debit Card,Android,Purchase,2947,5,0,0
+TXN101385,2026-03-19 13:58:00,4959.31,Groceries,Nairobi,Credit Card,iOS,Transfer,3383,10,0,0
+TXN100636,2026-03-19 16:44:00,1860.97,Groceries,Mombasa,Mobile Money,iOS,Purchase,2526,10,2,0
+TXN100718,2026-03-19 18:48:00,2235.0,Cash Withdrawal,Unknown,Debit Card,Windows,Purchase,2271,7,0,0
+TXN100326,2026-03-20 00:43:00,946.48,Restaurants,Nakuru,Bank Transfer,Mac,Transfer,1460,4,2,0
+TXN100509,2026-03-20 02:21:00,8937.23,Restaurants,Nairobi,Mobile Money,Android,Purchase,496,13,1,1
+TXN100565,2026-03-20 03:01:00,1090.11,Cash Withdrawal,Nairobi,Credit Card,iOS,Purchase,1286,3,2,0
+TXN101307,2026-03-20 10:15:00,2347.21,Cash Withdrawal,Eldoret,Mobile Money,Android,Bill Payment,3106,11,2,0
+TXN101264,2026-03-20 15:58:00,941.84,Restaurants,Nairobi,Mobile Money,iOS,Withdrawal,579,0,1,0
+TXN100853,2026-03-20 17:20:00,2218.53,Fuel,Thika,Credit Card,Android,Purchase,2853,11,0,0
+TXN100188,2026-03-20 19:01:00,1309.25,Fuel,Nakuru,Bank Transfer,Android,Purchase,202,3,2,0
+TXN101046,2026-03-21 00:13:00,3103.33,Groceries,Nairobi,Mobile Money,Android,Purchase,3103,0,1,0
+TXN100096,2026-03-21 01:17:00,399.15,Restaurants,Eldoret,Credit Card,Android,Purchase,1058,3,1,0
+TXN100592,2026-03-21 03:50:00,783.8,Online Services,Thika,Mobile Money,Android,Transfer,1599,5,2,0
+TXN100831,2026-03-21 11:21:00,2093.54,Restaurants,Eldoret,Mobile Money,iOS,Withdrawal,2910,8,1,0
+TXN100383,2026-03-21 12:29:00,1193.9,Groceries,Nairobi,Mobile Money,Android,Purchase,2658,4,0,0
+TXN101401,2026-03-21 15:40:00,6407.79,Groceries,Nakuru,Mobile Money,Android,Bill Payment,2876,10,1,0
+TXN101250,2026-03-21 19:56:00,4274.72,Clothing,Mombasa,Debit Card,Android,Purchase,2296,4,0,0
+TXN101123,2026-03-22 09:50:00,19949.25,Clothing,Mombasa,Debit Card,Android,Withdrawal,124,21,2,1
+TXN100314,2026-03-22 11:28:00,1891.85,Restaurants,Nairobi,Mobile Money,Android,Bill Payment,1590,2,0,0
+TXN101106,2026-03-22 13:08:00,8781.73,Restaurants,Mombasa,Mobile Money,Windows,Withdrawal,1373,9,1,0
+TXN100856,2026-03-22 19:28:00,6650.7,Restaurants,Mombasa,Mobile Money,Windows,Withdrawal,1,24,3,1
+TXN100118,2026-03-23 00:12:00,6162.87,Travel,Mombasa,Mobile Money,Android,Purchase,1847,7,2,0
+TXN100830,2026-03-23 03:39:00,3541.48,Groceries,Nakuru,Bank Transfer,Android,Purchase,447,4,1,0
+TXN101012,2026-03-23 03:42:00,4200.72,Fuel,Nakuru,Debit Card,iOS,Purchase,1055,2,1,0
+TXN101453,2026-03-23 04:50:00,5172.73,Fuel,Thika,Debit Card,Android,Purchase,2638,6,1,0
+TXN100988,2026-03-23 06:34:00,1386.1,Groceries,Nairobi,Debit Card,iOS,Purchase,2251,4,1,0
+TXN100507,2026-03-23 18:53:00,3479.17,Fuel,Nairobi,Mobile Money,Android,Transfer,1666,6,2,0
+TXN100924,2026-03-23 22:27:00,7813.25,Fuel,Eldoret,Credit Card,Android,Purchase,3146,8,0,0
+TXN100567,2026-03-24 07:08:00,2189.11,Restaurants,Nairobi,Credit Card,Android,Transfer,2047,8,0,0
+TXN100616,2026-03-24 10:24:00,2754.77,Restaurants,Eldoret,Mobile Money,Android,Purchase,2773,0,0,0
+TXN100482,2026-03-24 16:03:00,490.56,Online Services,Nakuru,Credit Card,Android,Purchase,3026,5,0,0
+TXN101412,2026-03-24 16:45:00,1650.76,Restaurants,Mombasa,Mobile Money,Windows,Bill Payment,785,2,1,0
+TXN100695,2026-03-25 14:47:00,2023.84,Cash Withdrawal,Nairobi,Mobile Money,Mac,Purchase,1736,6,2,0
+TXN100918,2026-03-25 23:29:00,16673.82,Online Services,Thika,Mobile Money,Windows,Withdrawal,2973,10,1,0
+TXN101306,2026-03-26 00:49:00,8407.61,Groceries,Mombasa,Bank Transfer,Android,Transfer,260,11,1,1
+TXN101424,2026-03-26 08:50:00,1060.09,Clothing,Nairobi,Mobile Money,Android,Purchase,1451,4,1,0
+TXN100345,2026-03-26 11:14:00,1440.96,Clothing,Mombasa,Mobile Money,Android,Purchase,1785,3,2,0
+TXN100932,2026-03-26 23:20:00,763.58,Groceries,Nairobi,Bank Transfer,Android,Purchase,2063,5,2,0
+TXN101178,2026-03-27 12:36:00,2551.78,Online Services,Nairobi,Mobile Money,Unknown,Bill Payment,3600,1,2,0
+TXN100210,2026-03-28 04:13:00,5165.23,Travel,Kisumu,Mobile Money,Mac,Purchase,470,3,0,0
+TXN100379,2026-03-28 14:41:00,34033.76,Restaurants,Nairobi,Bank Transfer,iOS,Purchase,116,21,4,1
+TXN101296,2026-03-28 18:46:00,1221.99,Electronics,Mombasa,Debit Card,Android,Withdrawal,953,11,1,0
+TXN100208,2026-03-28 23:07:00,675.52,Fuel,Nairobi,Bank Transfer,Android,Transfer,3315,2,2,0
+TXN101458,2026-03-29 01:39:00,962.46,Groceries,Mombasa,Mobile Money,Android,Purchase,1502,10,0,0
+TXN100205,2026-03-29 17:41:00,13086.94,Fuel,Nairobi,Debit Card,Android,Transfer,1343,0,1,0
+TXN101260,2026-03-29 19:29:00,930.9,Electronics,Eldoret,Credit Card,Unknown,Purchase,806,11,1,0
+TXN100617,2026-03-29 22:23:00,1031.98,Groceries,Nakuru,Mobile Money,Unknown,Purchase,1427,9,0,0
+TXN100291,2026-03-30 02:26:00,679.26,Restaurants,Nairobi,Debit Card,Mac,Purchase,2114,2,0,0
+TXN101428,2026-03-30 02:42:00,2046.55,Cash Withdrawal,Eldoret,Mobile Money,Android,Purchase,839,4,0,0
+TXN100508,2026-03-30 16:02:00,4246.32,Clothing,Kisumu,Debit Card,Android,Purchase,346,11,2,0
+TXN101010,2026-03-30 16:36:00,2350.73,Fuel,Nairobi,Credit Card,Android,Purchase,2299,11,0,0
+TXN101122,2026-03-30 17:28:00,11486.92,Restaurants,Unknown,Mobile Money,Windows,Transfer,303,5,1,1
+TXN100743,2026-03-31 06:38:00,687.3,Electronics,Thika,Debit Card,Android,Purchase,3237,6,2,0
+TXN100889,2026-03-31 08:24:00,1108.05,Electronics,Nairobi,Mobile Money,iOS,Purchase,3287,9,1,0
+TXN100778,2026-03-31 10:03:00,3116.42,Online Services,Mombasa,Debit Card,Windows,Transfer,2465,2,2,0
+TXN100215,2026-03-31 20:09:00,1329.43,Cash Withdrawal,Kisumu,Mobile Money,Android,Withdrawal,140,9,1,0
+TXN100504,2026-04-01 10:41:00,5330.11,Online Services,Nairobi,Bank Transfer,Mac,Purchase,2675,9,1,0
+TXN101321,2026-04-01 16:36:00,4144.36,Groceries,Nairobi,Mobile Money,Android,Purchase,1799,9,0,0
+TXN101490,2026-04-01 16:43:00,1790.97,Groceries,Mombasa,Mobile Money,Android,Purchase,770,1,2,0
+TXN100280,2026-04-02 00:42:00,2160.94,Restaurants,Nairobi,Mobile Money,Android,Purchase,1101,5,1,0
+TXN100142,2026-04-02 06:15:00,2104.07,Groceries,Nairobi,Debit Card,iOS,Purchase,3669,1,1,0
+TXN100038,2026-04-02 07:56:00,923.32,Cash Withdrawal,Nairobi,Mobile Money,Mac,Purchase,2295,6,1,0
+TXN100110,2026-04-02 10:48:00,2053.72,Groceries,Nakuru,Credit Card,Android,Transfer,3920,4,2,0
+TXN101191,2026-04-02 17:56:00,470.05,Travel,Nakuru,Credit Card,Android,Purchase,3355,9,2,0
+TXN100949,2026-04-02 18:21:00,1338.34,Groceries,Kisumu,Debit Card,Android,Transfer,217,8,0,0
+TXN100412,2026-04-03 04:02:00,947.32,Clothing,Kisumu,Mobile Money,Android,Withdrawal,1049,9,0,0
+TXN100398,2026-04-03 13:37:00,2370.46,Cash Withdrawal,Nairobi,Credit Card,iOS,Purchase,2960,11,1,0
+TXN101027,2026-04-03 14:26:00,665.8,Online Services,Mombasa,Mobile Money,iOS,Purchase,2003,1,1,0
+TXN100313,2026-04-03 19:22:00,7075.58,Groceries,Nakuru,Debit Card,Android,Bill Payment,1702,10,1,0
+TXN100151,2026-04-03 20:33:00,870.69,Groceries,Eldoret,Credit Card,iOS,Purchase,3194,0,0,0
+TXN100572,2026-04-04 03:38:00,2287.95,Online Services,Nairobi,Mobile Money,Android,Purchase,780,9,1,0
+TXN101409,2026-04-04 11:18:00,2744.82,Groceries,Thika,Mobile Money,Windows,Withdrawal,1729,4,0,0
+TXN100813,2026-04-04 16:33:00,865.77,Groceries,Mombasa,Mobile Money,Android,Withdrawal,1091,2,0,0
+TXN101381,2026-04-04 21:33:00,950.71,Groceries,Nairobi,Credit Card,Android,Purchase,2494,3,1,0
+TXN100298,2026-04-04 21:42:00,941.84,Clothing,Thika,Debit Card,Android,Transfer,424,5,2,0
+TXN100533,2026-04-04 22:58:00,5413.2,Restaurants,Nairobi,Mobile Money,iOS,Transfer,2404,11,1,0
+TXN101208,2026-04-04 23:04:00,1057.81,Groceries,Nairobi,Mobile Money,Android,Purchase,1847,10,2,0
+TXN100449,2026-04-05 12:39:00,374.91,Electronics,Nakuru,Debit Card,Android,Purchase,2435,11,1,0
+TXN100854,2026-04-05 23:22:00,7434.47,Fuel,Unknown,Mobile Money,Android,Purchase,1266,5,0,0
+TXN100480,2026-04-06 00:25:00,4554.32,Travel,Nairobi,Debit Card,iOS,Transfer,3184,9,2,0
+TXN100659,2026-04-06 02:11:00,8616.97,Clothing,Nairobi,Debit Card,Android,Purchase,244,6,0,0
+TXN101229,2026-04-06 02:46:00,4016.31,Groceries,Thika,Mobile Money,Android,Bill Payment,3347,11,0,0
+TXN100095,2026-04-06 03:33:00,1414.39,Fuel,Nakuru,Mobile Money,Android,Transfer,3149,1,2,0
+TXN100840,2026-04-06 08:09:00,4020.49,Clothing,Nairobi,Mobile Money,iOS,Purchase,2941,11,2,0
+TXN100494,2026-04-06 15:39:00,4845.96,Fuel,Nairobi,Credit Card,Android,Purchase,2722,5,2,0
+TXN101482,2026-04-06 16:44:00,1554.23,Cash Withdrawal,Kisumu,Mobile Money,Mac,Bill Payment,1169,5,0,0
+TXN100341,2026-04-07 00:04:00,1438.72,Electronics,Nakuru,Mobile Money,Mac,Transfer,3505,11,1,0
+TXN101113,2026-04-07 09:06:00,1581.62,Online Services,Nairobi,Debit Card,Android,Transfer,3831,6,0,0
+TXN100153,2026-04-07 21:15:00,1216.69,Restaurants,Nakuru,Mobile Money,Android,Withdrawal,1085,11,2,0
+TXN101450,2026-04-07 21:42:00,6523.37,Fuel,Nairobi,Mobile Money,Android,Purchase,2011,7,0,0
+TXN100270,2026-04-08 06:26:00,433.05,Clothing,Nairobi,Credit Card,iOS,Purchase,2999,4,1,0
+TXN100795,2026-04-08 11:14:00,509.23,Groceries,Nairobi,Debit Card,Android,Purchase,125,7,2,0
+TXN101337,2026-04-08 19:11:00,849.38,Groceries,Nairobi,Mobile Money,Android,Transfer,970,7,1,0
+TXN100418,2026-04-08 20:33:00,897.47,Cash Withdrawal,Eldoret,Debit Card,Android,Purchase,1077,4,1,0
+TXN100637,2026-04-08 23:15:00,1096.32,Restaurants,Nairobi,Debit Card,Android,Withdrawal,1931,6,0,0
+TXN101238,2026-04-09 06:23:00,7664.17,Cash Withdrawal,Mombasa,Mobile Money,Android,Bill Payment,59,12,5,1
+TXN100970,2026-04-09 13:28:00,185.56,Online Services,Nakuru,Mobile Money,Android,Withdrawal,1557,7,2,0
+TXN100352,2026-04-09 14:28:00,2296.72,Restaurants,Unknown,Debit Card,iOS,Bill Payment,2117,9,1,0
+TXN101315,2026-04-09 15:38:00,1145.56,Groceries,Nairobi,Debit Card,Android,Transfer,3188,2,2,0
+TXN101399,2026-04-09 19:06:00,686.24,Fuel,Nairobi,Debit Card,Android,Purchase,1631,5,0,0
+TXN101402,2026-04-09 21:35:00,3967.94,Electronics,Nairobi,Mobile Money,iOS,Transfer,3403,2,1,0
+TXN100262,2026-04-09 23:56:00,2538.79,Electronics,Nairobi,Mobile Money,Windows,Purchase,1499,3,1,0
+TXN100441,2026-04-10 07:30:00,30820.63,Fuel,Nairobi,Credit Card,Android,Transfer,2556,2,1,0
+TXN100927,2026-04-10 10:38:00,3193.98,Fuel,Thika,Debit Card,iOS,Withdrawal,3385,7,0,0
+TXN100189,2026-04-10 11:58:00,882.73,Groceries,Nairobi,Mobile Money,Mac,Purchase,2853,8,1,0
+TXN101366,2026-04-10 14:21:00,270.09,Groceries,Eldoret,Mobile Money,Android,Transfer,2778,3,2,0
+TXN100801,2026-04-10 15:15:00,4116.54,Electronics,Unknown,Mobile Money,Android,Purchase,3279,6,0,0
+TXN101475,2026-04-10 16:24:00,1393.49,Fuel,Nakuru,Mobile Money,Android,Bill Payment,3242,3,0,0
+TXN100306,2026-04-10 17:15:00,1248.47,Groceries,Kisumu,Debit Card,Android,Purchase,3101,11,1,0
+TXN100135,2026-04-11 07:17:00,2078.78,Clothing,Nairobi,Bank Transfer,Android,Purchase,1643,0,1,0
+TXN100951,2026-04-11 13:15:00,4367.31,Groceries,Nairobi,Mobile Money,Mac,Bill Payment,328,6,2,1
+TXN101154,2026-04-11 15:26:00,1340.13,Fuel,Nairobi,Debit Card,Android,Purchase,1205,7,1,0
+TXN100225,2026-04-11 23:10:00,3481.1,Electronics,Unknown,Debit Card,Android,Purchase,1314,9,0,0
+TXN101390,2026-04-11 23:36:00,2119.57,Online Services,Nairobi,Mobile Money,Android,Purchase,2727,7,0,0
+TXN101104,2026-04-12 02:14:00,1104.73,Groceries,Nakuru,Credit Card,Android,Purchase,197,9,2,0
+TXN101185,2026-04-12 11:40:00,1216.27,Online Services,Unknown,Debit Card,Android,Purchase,3026,11,0,0
+TXN100238,2026-04-12 20:38:00,1733.48,Groceries,Nairobi,Mobile Money,Android,Purchase,3912,6,2,0
+TXN100332,2026-04-13 06:50:00,2695.04,Online Services,Unknown,Mobile Money,Windows,Transfer,2567,10,1,0
+TXN100399,2026-04-13 09:45:00,1357.35,Online Services,Kisumu,Debit Card,iOS,Purchase,3508,7,1,0
+TXN100525,2026-04-13 09:51:00,2335.49,Cash Withdrawal,Nairobi,Mobile Money,Android,Purchase,1506,2,1,0
+TXN101059,2026-04-13 14:48:00,1028.26,Groceries,Nairobi,Mobile Money,Mac,Transfer,3456,6,0,0
+TXN100087,2026-04-14 01:56:00,76855.89,Fuel,Mombasa,Bank Transfer,Mac,Withdrawal,77,32,3,1
+TXN101461,2026-04-14 03:33:00,464.9,Restaurants,Nairobi,Mobile Money,Unknown,Transfer,1901,9,2,0
+TXN100748,2026-04-14 07:05:00,5379.29,Groceries,Nairobi,Debit Card,Android,Purchase,3403,4,0,0
+TXN100446,2026-04-14 12:48:00,1772.55,Online Services,Thika,Bank Transfer,Windows,Purchase,2543,7,0,0
+TXN101033,2026-04-14 14:02:00,243.57,Restaurants,Eldoret,Debit Card,iOS,Bill Payment,2309,0,2,0
+TXN100747,2026-04-14 18:21:00,1663.08,Groceries,Nairobi,Debit Card,Android,Purchase,3792,11,0,0
+TXN101013,2026-04-14 18:26:00,772.45,Groceries,Nakuru,Debit Card,Android,Transfer,458,2,1,0
+TXN100798,2026-04-15 01:53:00,2006.92,Fuel,Nairobi,Mobile Money,Android,Bill Payment,3546,2,0,0
+TXN100308,2026-04-15 04:16:00,802.46,Groceries,Nairobi,Debit Card,Windows,Purchase,362,4,1,0
+TXN100367,2026-04-15 06:09:00,1535.26,Restaurants,Mombasa,Mobile Money,Android,Purchase,794,2,1,0
+TXN100987,2026-04-15 08:24:00,456.98,Cash Withdrawal,Nakuru,Mobile Money,Android,Purchase,2593,4,0,0
+TXN101176,2026-04-15 10:25:00,3627.95,Fuel,Thika,Debit Card,Android,Purchase,2142,2,0,0
+TXN100967,2026-04-15 14:57:00,3216.2,Cash Withdrawal,Nairobi,Debit Card,Android,Purchase,518,0,1,0
+TXN100337,2026-04-15 15:44:00,1611.7,Restaurants,Mombasa,Bank Transfer,Android,Purchase,2860,11,1,0
+TXN100553,2026-04-15 22:29:00,343.42,Travel,Nairobi,Mobile Money,Android,Purchase,1964,6,1,0
+TXN100524,2026-04-16 04:17:00,910.56,Online Services,Nairobi,Bank Transfer,Windows,Purchase,2919,6,0,0
+TXN101438,2026-04-16 06:04:00,998.13,Clothing,Thika,Mobile Money,Android,Transfer,1692,10,2,0
+TXN101434,2026-04-16 10:02:00,1034.22,Electronics,Mombasa,Mobile Money,Android,Purchase,1575,8,1,0
+TXN100402,2026-04-16 17:42:00,844.37,Fuel,Nairobi,Mobile Money,Android,Transfer,1021,3,0,0
+TXN100320,2026-04-16 19:46:00,1931.54,Electronics,Nakuru,Mobile Money,Mac,Purchase,389,2,1,0
+TXN100594,2026-04-16 19:54:00,26644.38,Electronics,Nairobi,Mobile Money,iOS,Purchase,88,6,4,1
+TXN100166,2026-04-17 00:01:00,2332.66,Clothing,Nairobi,Bank Transfer,Android,Purchase,3853,2,2,0
+TXN101403,2026-04-17 10:08:00,1457.97,Travel,Unknown,Debit Card,iOS,Purchase,2761,0,2,0
+TXN100606,2026-04-17 14:49:00,2039.93,Electronics,Kisumu,Mobile Money,iOS,Transfer,671,2,2,0
+TXN101248,2026-04-18 08:03:00,1601.19,Clothing,Nairobi,Debit Card,Android,Purchase,874,1,0,0
+TXN101387,2026-04-18 08:42:00,876.68,Electronics,Kisumu,Credit Card,Android,Transfer,2535,5,2,0
+TXN100065,2026-04-18 12:32:00,4421.72,Restaurants,Kisumu,Debit Card,Android,Purchase,3877,2,0,0
+TXN100631,2026-04-19 01:45:00,594.01,Restaurants,Nakuru,Debit Card,Android,Withdrawal,3678,5,0,0
+TXN100645,2026-04-19 08:37:00,2218.73,Fuel,Nairobi,Credit Card,Android,Withdrawal,1397,3,2,0
+TXN101094,2026-04-19 10:27:00,4315.96,Clothing,Nairobi,Bank Transfer,Android,Purchase,1079,3,0,0
+TXN100253,2026-04-19 20:30:00,1156.82,Online Services,Nairobi,Debit Card,iOS,Transfer,1243,4,0,0
+TXN100076,2026-04-19 23:09:00,757.13,Groceries,Mombasa,Mobile Money,Android,Transfer,1192,7,1,0
+TXN101144,2026-04-20 06:22:00,1576.99,Online Services,Nairobi,Mobile Money,Android,Purchase,1112,3,0,0
+TXN100293,2026-04-20 10:01:00,909.8,Clothing,Nairobi,Mobile Money,Android,Purchase,972,7,1,0
+TXN101493,2026-04-20 22:06:00,2656.25,Groceries,Nairobi,Mobile Money,iOS,Purchase,2767,3,2,0
+TXN101068,2026-04-21 02:20:00,457.88,Groceries,Nairobi,Mobile Money,Android,Purchase,639,3,1,0
+TXN100737,2026-04-21 02:24:00,3279.22,Groceries,Nairobi,Mobile Money,Windows,Transfer,851,3,2,0
+TXN101029,2026-04-21 06:18:00,1239.38,Electronics,Nairobi,Debit Card,Mac,Purchase,778,9,2,0
+TXN100486,2026-04-21 07:12:00,2297.54,Groceries,Nairobi,Bank Transfer,Android,Purchase,3495,9,2,0
+TXN100168,2026-04-21 07:35:00,2138.34,Fuel,Mombasa,Credit Card,Android,Purchase,1614,2,0,0
+TXN100370,2026-04-21 17:49:00,1357.43,Electronics,Unknown,Mobile Money,Mac,Withdrawal,2528,3,2,0
+TXN100626,2026-04-22 14:50:00,3977.09,Restaurants,Nairobi,Debit Card,Mac,Purchase,1416,6,2,0
+TXN101141,2026-04-22 16:34:00,697.59,Electronics,Mombasa,Mobile Money,Android,Purchase,3354,1,2,0
+TXN101175,2026-04-22 19:44:00,1121.4,Cash Withdrawal,Mombasa,Debit Card,Windows,Transfer,3395,10,1,0
+TXN100198,2026-04-22 20:26:00,952.39,Clothing,Mombasa,Mobile Money,Unknown,Purchase,1228,10,2,0
+TXN101159,2026-04-23 09:28:00,1353.17,Cash Withdrawal,Nakuru,Debit Card,iOS,Transfer,1633,0,2,0
+TXN101329,2026-04-23 20:03:00,329.19,Restaurants,Kisumu,Credit Card,Android,Purchase,68,5,0,0
+TXN100196,2026-04-24 01:19:00,511.37,Electronics,Unknown,Mobile Money,Android,Purchase,666,5,0,0
+TXN100990,2026-04-24 02:11:00,4192.64,Restaurants,Nairobi,Bank Transfer,Android,Purchase,1863,8,1,0
+TXN101371,2026-04-24 06:52:00,1569.45,Fuel,Kisumu,Mobile Money,Android,Transfer,2176,3,1,0
+TXN101356,2026-04-24 13:00:00,1297.45,Cash Withdrawal,Nakuru,Mobile Money,Android,Purchase,2242,1,2,0
+TXN101235,2026-04-25 08:13:00,927.02,Restaurants,Kisumu,Debit Card,Android,Purchase,2890,5,0,0
+TXN101382,2026-04-25 09:55:00,10621.18,Restaurants,Nairobi,Debit Card,iOS,Purchase,149,28,4,1
+TXN100267,2026-04-25 11:12:00,673.34,Restaurants,Eldoret,Credit Card,Android,Bill Payment,3776,3,1,0
+TXN101406,2026-04-25 12:21:00,3486.04,Restaurants,Nairobi,Mobile Money,Unknown,Purchase,3984,1,2,0
+TXN100138,2026-04-25 16:11:00,1247.79,Travel,Nairobi,Credit Card,Unknown,Purchase,262,5,0,0
+TXN101311,2026-04-25 20:24:00,555.4,Groceries,Mombasa,Debit Card,Windows,Purchase,3686,5,0,0
+TXN101362,2026-04-26 18:52:00,713.42,Cash Withdrawal,Nairobi,Credit Card,Android,Purchase,3238,6,0,0
+TXN100978,2026-04-26 18:52:00,736.1,Groceries,Mombasa,Debit Card,Android,Purchase,2267,6,0,0
+TXN100043,2026-04-27 23:50:00,2799.05,Online Services,Kisumu,Mobile Money,Android,Transfer,1316,8,0,0
+TXN100520,2026-04-29 02:15:00,11592.69,Cash Withdrawal,Nairobi,Debit Card,Windows,Purchase,98,18,7,1
+TXN100997,2026-04-30 00:24:00,1510.49,Online Services,Nairobi,Mobile Money,Android,Purchase,2280,9,0,0
+TXN100764,2026-04-30 01:24:00,3782.91,Travel,Nairobi,Mobile Money,Android,Transfer,925,5,2,0
+TXN100193,2026-04-30 09:33:00,666.54,Groceries,Nairobi,Debit Card,Android,Purchase,3703,8,2,0
+TXN100300,2026-05-01 00:19:00,2028.85,Clothing,Unknown,Mobile Money,Android,Purchase,860,3,1,0
+TXN100052,2026-05-01 02:08:00,1406.33,Travel,Nairobi,Credit Card,Windows,Purchase,765,2,2,0
+TXN100745,2026-05-01 04:24:00,654.53,Cash Withdrawal,Kisumu,Mobile Money,Android,Transfer,121,5,1,0
+TXN101051,2026-05-01 10:09:00,2023.89,Electronics,Kisumu,Bank Transfer,Android,Purchase,397,3,0,0
+TXN101359,2026-05-01 13:47:00,1684.54,Electronics,Nairobi,Mobile Money,Android,Purchase,3634,5,2,0
+TXN100200,2026-05-01 20:48:00,2824.17,Cash Withdrawal,Mombasa,Credit Card,Android,Withdrawal,3476,10,0,0
+TXN100629,2026-05-01 21:49:00,363.03,Fuel,Unknown,Mobile Money,Android,Withdrawal,640,1,2,0
+TXN101137,2026-05-01 23:32:00,688.63,Travel,Nakuru,Mobile Money,Unknown,Purchase,3175,0,0,0
+TXN100062,2026-05-01 23:48:00,11208.02,Groceries,Unknown,Bank Transfer,Windows,Transfer,122,20,7,1
+TXN100392,2026-05-02 04:17:00,853.59,Cash Withdrawal,Nakuru,Mobile Money,Android,Transfer,3638,5,1,0
+TXN100627,2026-05-02 06:41:00,2443.55,Restaurants,Nairobi,Mobile Money,Windows,Purchase,2792,7,0,0
+TXN101270,2026-05-02 18:18:00,1406.15,Fuel,Eldoret,Mobile Money,Windows,Withdrawal,962,7,1,0
+TXN101150,2026-05-03 01:21:00,1244.96,Groceries,Thika,Bank Transfer,Android,Transfer,2256,9,2,0
+TXN100067,2026-05-03 06:02:00,2390.41,Cash Withdrawal,Nairobi,Mobile Money,Android,Transfer,1599,5,0,0
+TXN100021,2026-05-03 08:43:00,2957.06,Travel,Nairobi,Debit Card,Windows,Transfer,3864,9,0,0
+TXN100331,2026-05-03 09:42:00,1105.0,Cash Withdrawal,Eldoret,Mobile Money,Android,Purchase,2188,7,2,0
+TXN100908,2026-05-03 11:33:00,620.7,Electronics,Nairobi,Bank Transfer,Unknown,Purchase,90,5,1,0
+TXN101043,2026-05-03 20:18:00,1530.55,Restaurants,Mombasa,Credit Card,iOS,Transfer,3180,0,0,0
+TXN101267,2026-05-03 23:48:00,637.24,Fuel,Nairobi,Bank Transfer,iOS,Withdrawal,224,3,2,0
+TXN100575,2026-05-04 07:01:00,1177.49,Online Services,Mombasa,Mobile Money,Mac,Purchase,1802,8,0,0
+TXN100373,2026-05-04 07:22:00,5450.85,Online Services,Nakuru,Mobile Money,iOS,Withdrawal,2092,11,2,0
+TXN100497,2026-05-04 11:32:00,406.07,Travel,Nairobi,Debit Card,Android,Withdrawal,3389,0,2,0
+TXN100769,2026-05-05 04:46:00,816.92,Cash Withdrawal,Kisumu,Mobile Money,Windows,Purchase,653,5,0,0
+TXN100912,2026-05-05 04:54:00,1142.21,Clothing,Nairobi,Debit Card,Android,Purchase,1419,1,1,0
+TXN100633,2026-05-06 05:21:00,4039.51,Clothing,Mombasa,Debit Card,Android,Withdrawal,4,26,3,1
+TXN100378,2026-05-06 09:31:00,1168.77,Travel,Unknown,Mobile Money,Android,Purchase,1195,5,2,0
+TXN100187,2026-05-06 17:41:00,1151.06,Restaurants,Nairobi,Debit Card,Android,Transfer,2511,1,1,0
+TXN101284,2026-05-07 00:00:00,481.56,Groceries,Mombasa,Mobile Money,Android,Withdrawal,476,1,0,0
+TXN100757,2026-05-07 11:53:00,1302.93,Restaurants,Nairobi,Mobile Money,Android,Purchase,3338,1,2,0
+TXN101016,2026-05-07 16:41:00,3025.31,Cash Withdrawal,Mombasa,Bank Transfer,iOS,Bill Payment,148,7,6,1
+TXN101158,2026-05-07 19:00:00,1043.48,Travel,Unknown,Debit Card,Android,Withdrawal,3745,11,1,0
+TXN101467,2026-05-07 21:16:00,642.56,Travel,Nairobi,Mobile Money,Android,Purchase,1709,0,2,0
+TXN100613,2026-05-08 01:54:00,2016.37,Clothing,Nairobi,Mobile Money,Mac,Purchase,804,3,0,0
+TXN101384,2026-05-08 11:40:00,2992.11,Groceries,Unknown,Debit Card,Android,Purchase,967,5,0,0
+TXN100093,2026-05-08 20:49:00,3022.6,Groceries,Nairobi,Mobile Money,Android,Withdrawal,2223,6,1,0
+TXN101065,2026-05-08 23:42:00,2236.82,Groceries,Mombasa,Debit Card,Android,Purchase,912,6,0,0
+TXN100808,2026-05-10 00:08:00,750.31,Electronics,Mombasa,Debit Card,iOS,Withdrawal,1270,7,2,0
+TXN101172,2026-05-10 04:42:00,518.52,Restaurants,Nairobi,Mobile Money,Windows,Purchase,2054,1,0,0
+TXN101351,2026-05-10 11:33:00,1855.65,Fuel,Kisumu,Debit Card,Android,Purchase,2963,0,1,0
+TXN101093,2026-05-10 13:10:00,16294.1,Online Services,Mombasa,Bank Transfer,Windows,Transfer,256,33,5,1
+TXN101282,2026-05-10 20:01:00,381.91,Electronics,Eldoret,Debit Card,Android,Bill Payment,2249,1,2,0
+TXN100551,2026-05-10 21:33:00,1131.83,Clothing,Nairobi,Credit Card,Android,Withdrawal,1983,1,2,0
+TXN101477,2026-05-11 01:28:00,5348.07,Restaurants,Nairobi,Debit Card,Unknown,Purchase,1946,11,2,0
+TXN101319,2026-05-11 23:45:00,3466.5,Clothing,Mombasa,Credit Card,Android,Purchase,812,10,1,0
+TXN100439,2026-05-12 04:49:00,2120.76,Restaurants,Mombasa,Mobile Money,Android,Bill Payment,1017,10,2,0
+TXN101167,2026-05-12 12:32:00,1233.11,Online Services,Nairobi,Credit Card,Android,Purchase,2965,8,2,0
+TXN100956,2026-05-13 06:12:00,782.54,Electronics,Nairobi,Bank Transfer,iOS,Bill Payment,2200,10,0,0
+TXN101301,2026-05-13 10:44:00,1268.31,Clothing,Nairobi,Mobile Money,Android,Transfer,3893,2,0,0
+TXN100026,2026-05-13 19:07:00,1986.62,Travel,Nairobi,Credit Card,iOS,Purchase,3726,1,0,0
+TXN100941,2026-05-14 07:57:00,971.16,Groceries,Nakuru,Mobile Money,Android,Purchase,1127,2,2,0
+TXN100584,2026-05-14 08:24:00,13992.71,Groceries,Unknown,Bank Transfer,Android,Transfer,60,23,1,1
+TXN100163,2026-05-15 02:35:00,15249.48,Fuel,Unknown,Mobile Money,Android,Purchase,382,14,4,1
+TXN100686,2026-05-15 05:11:00,1285.83,Travel,Mombasa,Debit Card,Windows,Purchase,2212,2,1,0
+TXN101130,2026-05-15 05:54:00,534.69,Travel,Kisumu,Mobile Money,Unknown,Bill Payment,1411,1,2,0
+TXN101339,2026-05-15 14:54:00,629.22,Electronics,Nairobi,Mobile Money,Windows,Purchase,1335,0,2,0
+TXN100143,2026-05-15 19:32:00,7886.39,Restaurants,Mombasa,Debit Card,Android,Withdrawal,2504,11,2,0
+TXN100961,2026-05-15 21:33:00,1206.14,Restaurants,Nakuru,Credit Card,iOS,Transfer,254,6,0,0
+TXN100162,2026-05-16 00:45:00,598.13,Groceries,Nairobi,Mobile Money,Windows,Bill Payment,2373,0,0,0
+TXN101494,2026-05-16 08:15:00,5435.55,Cash Withdrawal,Nairobi,Credit Card,Android,Transfer,3016,5,2,0
+TXN100372,2026-05-16 08:56:00,1427.6,Cash Withdrawal,Thika,Mobile Money,iOS,Transfer,868,2,1,0
+TXN100064,2026-05-16 13:56:00,1547.99,Cash Withdrawal,Kisumu,Debit Card,Mac,Purchase,2699,11,1,0
+TXN100906,2026-05-16 19:34:00,665.68,Restaurants,Nairobi,Credit Card,Android,Bill Payment,2087,4,0,0
+TXN101251,2026-05-16 19:40:00,808.07,Restaurants,Nairobi,Mobile Money,Android,Purchase,2168,10,2,0
+TXN100959,2026-05-16 21:32:00,732.75,Online Services,Nairobi,Mobile Money,Unknown,Transfer,1605,8,1,0
+TXN100495,2026-05-17 03:34:00,798.98,Clothing,Nairobi,Mobile Money,Windows,Withdrawal,1237,3,2,0
+TXN101484,2026-05-17 21:02:00,654.82,Online Services,Unknown,Credit Card,Android,Purchase,1367,3,0,0
+TXN101308,2026-05-17 22:48:00,818.12,Restaurants,Eldoret,Mobile Money,Unknown,Purchase,792,1,1,0
+TXN101042,2026-05-18 00:27:00,1496.57,Groceries,Nairobi,Credit Card,Android,Purchase,1181,9,2,0
+TXN101190,2026-05-18 02:55:00,2631.91,Restaurants,Nairobi,Bank Transfer,Android,Withdrawal,934,2,1,0
+TXN100247,2026-05-18 05:11:00,306.58,Restaurants,Nairobi,Credit Card,Android,Purchase,995,1,2,0
+TXN100571,2026-05-18 08:47:00,651.77,Groceries,Nairobi,Mobile Money,Android,Purchase,1826,10,2,0
+TXN101479,2026-05-18 11:32:00,928.84,Cash Withdrawal,Nakuru,Mobile Money,Windows,Transfer,3820,1,1,0
+TXN101224,2026-05-18 13:24:00,491.33,Electronics,Nakuru,Mobile Money,Android,Purchase,828,9,2,0
+TXN100623,2026-05-18 13:45:00,1806.23,Fuel,Nairobi,Mobile Money,Android,Transfer,3964,2,2,0
+TXN100424,2026-05-18 14:55:00,3086.58,Cash Withdrawal,Mombasa,Debit Card,Mac,Withdrawal,2322,1,0,0
+TXN101078,2026-05-18 20:36:00,1539.59,Restaurants,Kisumu,Mobile Money,Android,Purchase,474,11,2,0
+TXN100164,2026-05-18 22:13:00,96636.73,Travel,Unknown,Debit Card,Android,Transfer,314,29,1,1
+TXN100274,2026-05-18 23:47:00,926.96,Restaurants,Nairobi,Mobile Money,Android,Purchase,1437,9,2,0
+TXN100928,2026-05-19 01:28:00,903.69,Fuel,Eldoret,Credit Card,Android,Purchase,1508,10,2,0
+TXN100971,2026-05-19 01:43:00,1119.67,Online Services,Nairobi,Mobile Money,Android,Bill Payment,637,0,2,0
+TXN100731,2026-05-19 03:22:00,400.59,Groceries,Nairobi,Debit Card,Android,Purchase,3083,3,2,0
+TXN100463,2026-05-19 07:23:00,521.31,Online Services,Mombasa,Mobile Money,Android,Withdrawal,172,4,1,0
+TXN101184,2026-05-19 16:31:00,2380.71,Restaurants,Mombasa,Mobile Money,Mac,Transfer,2423,6,2,0
+TXN101373,2026-05-19 17:25:00,1292.41,Travel,Nairobi,Mobile Money,Android,Withdrawal,2457,11,0,0
+TXN100776,2026-05-20 20:31:00,2036.61,Groceries,Unknown,Debit Card,Windows,Purchase,1514,2,1,0
+TXN101058,2026-05-21 01:48:00,707.03,Travel,Nakuru,Bank Transfer,Windows,Purchase,2034,7,2,0
+TXN101332,2026-05-21 05:06:00,4742.11,Cash Withdrawal,Nairobi,Mobile Money,Mac,Transfer,838,10,0,0
+TXN100499,2026-05-21 12:59:00,2144.26,Fuel,Nakuru,Credit Card,Android,Transfer,408,11,0,0
+TXN101436,2026-05-21 22:59:00,2324.96,Restaurants,Nairobi,Mobile Money,Mac,Transfer,1124,1,0,0
+TXN100953,2026-05-22 04:59:00,1117.83,Travel,Nairobi,Mobile Money,Windows,Transfer,3349,4,0,0
+TXN100546,2026-05-22 15:44:00,1964.6,Electronics,Eldoret,Credit Card,Android,Transfer,1424,3,2,0
+TXN101152,2026-05-23 04:26:00,9242.42,Fuel,Unknown,Credit Card,Android,Transfer,1787,2,1,0
+TXN100794,2026-05-23 07:54:00,2153.71,Groceries,Eldoret,Credit Card,Windows,Purchase,1269,7,0,0
+TXN101495,2026-05-23 08:06:00,3627.94,Clothing,Nairobi,Credit Card,Android,Purchase,3457,6,2,0
+TXN100993,2026-05-23 08:49:00,3420.24,Restaurants,Nairobi,Bank Transfer,Android,Purchase,12,22,5,1
+TXN100472,2026-05-23 14:04:00,1741.68,Cash Withdrawal,Nairobi,Debit Card,Android,Purchase,2829,9,0,0
+TXN100237,2026-05-23 14:10:00,2438.82,Groceries,Nairobi,Credit Card,Windows,Purchase,899,3,0,0
+TXN101443,2026-05-23 21:08:00,4093.44,Online Services,Nakuru,Debit Card,Android,Transfer,571,0,1,0
+TXN100004,2026-05-23 21:28:00,2550.4,Fuel,Nakuru,Mobile Money,Android,Bill Payment,222,8,2,0
+TXN100620,2026-05-24 02:15:00,890.27,Electronics,Kisumu,Debit Card,Android,Transfer,75,8,2,0
+TXN100406,2026-05-24 02:53:00,209.39,Cash Withdrawal,Nairobi,Debit Card,Windows,Purchase,1223,8,1,0
+TXN101099,2026-05-24 03:31:00,1138.91,Groceries,Eldoret,Debit Card,Android,Purchase,2574,0,0,0
+TXN100434,2026-05-24 03:58:00,668.57,Groceries,Nairobi,Mobile Money,Mac,Transfer,2719,6,0,0
+TXN100632,2026-05-24 04:27:00,5998.57,Groceries,Eldoret,Debit Card,Android,Purchase,2237,3,2,0
+TXN100154,2026-05-24 07:47:00,3406.14,Cash Withdrawal,Unknown,Bank Transfer,Android,Withdrawal,245,29,6,1
+TXN100353,2026-05-24 13:58:00,1032.4,Travel,Thika,Credit Card,Android,Purchase,2107,1,1,0
+TXN100090,2026-05-24 14:54:00,1090.78,Restaurants,Thika,Credit Card,Android,Withdrawal,1342,3,0,0
+TXN101038,2026-05-25 02:27:00,3265.83,Groceries,Mombasa,Debit Card,Android,Transfer,2232,8,0,0
+TXN100139,2026-05-25 02:48:00,1416.37,Groceries,Nairobi,Debit Card,Android,Bill Payment,943,4,1,0
+TXN100081,2026-05-25 06:14:00,338.81,Fuel,Nakuru,Mobile Money,Android,Transfer,545,6,2,0
+TXN100755,2026-05-25 12:11:00,13343.93,Groceries,Nairobi,Mobile Money,Windows,Bill Payment,3605,10,2,0
+TXN101417,2026-05-25 16:01:00,1380.39,Groceries,Unknown,Debit Card,Android,Purchase,2800,2,0,0
+TXN100003,2026-05-25 19:55:00,842.17,Fuel,Kisumu,Credit Card,Android,Withdrawal,1662,6,0,0
+TXN100297,2026-05-25 20:10:00,1327.61,Clothing,Unknown,Mobile Money,Android,Purchase,2998,6,0,0
+TXN100120,2026-05-26 01:44:00,3695.92,Electronics,Nakuru,Mobile Money,Android,Purchase,1973,2,0,0
+TXN101219,2026-05-26 05:30:00,3740.12,Electronics,Thika,Debit Card,iOS,Purchase,3686,1,1,0
+TXN100284,2026-05-26 14:03:00,824.66,Travel,Nairobi,Mobile Money,Android,Purchase,3686,3,2,0
+TXN100799,2026-05-26 23:07:00,1069.36,Groceries,Nairobi,Credit Card,Android,Bill Payment,704,6,2,0
+TXN100934,2026-05-27 02:00:00,2135.06,Electronics,Mombasa,Mobile Money,Mac,Withdrawal,3002,7,1,0
+TXN100029,2026-05-27 07:50:00,2018.19,Cash Withdrawal,Nairobi,Debit Card,Android,Purchase,2087,6,1,0
+TXN101292,2026-05-27 10:30:00,1013.04,Online Services,Nairobi,Mobile Money,Android,Purchase,2156,5,1,0
+TXN101262,2026-05-27 16:13:00,2031.18,Cash Withdrawal,Nairobi,Debit Card,iOS,Purchase,3320,4,0,0
+TXN100688,2026-05-27 21:52:00,409.67,Clothing,Nakuru,Mobile Money,Android,Purchase,36,1,0,0
+TXN100046,2026-05-28 01:50:00,396.73,Cash Withdrawal,Mombasa,Debit Card,Windows,Purchase,1773,7,1,0
+TXN100185,2026-05-28 05:33:00,1715.95,Groceries,Nairobi,Mobile Money,iOS,Purchase,3710,7,1,0
+TXN100922,2026-05-28 08:35:00,1732.53,Cash Withdrawal,Kisumu,Mobile Money,Windows,Transfer,2680,7,0,0
+TXN100868,2026-05-28 08:40:00,64153.9,Restaurants,Nairobi,Mobile Money,Android,Purchase,336,6,3,1
+TXN100218,2026-05-28 12:25:00,1974.69,Restaurants,Nairobi,Bank Transfer,iOS,Withdrawal,653,4,0,0
+TXN100266,2026-05-28 12:32:00,702.36,Online Services,Mombasa,Mobile Money,Android,Purchase,3805,6,1,0
+TXN101183,2026-05-28 21:48:00,1291.28,Restaurants,Eldoret,Debit Card,Android,Withdrawal,2223,8,0,0
+TXN101091,2026-05-28 22:06:00,116.29,Restaurants,Thika,Mobile Money,Android,Bill Payment,1920,10,1,0
+TXN100882,2026-05-29 02:20:00,1856.45,Electronics,Nairobi,Mobile Money,Android,Purchase,3655,3,2,0
+TXN101318,2026-05-29 03:51:00,594.67,Fuel,Nairobi,Mobile Money,Android,Purchase,1163,11,2,0
+TXN101472,2026-05-29 06:16:00,1133.24,Groceries,Nairobi,Mobile Money,Mac,Purchase,2799,0,2,0
+TXN100213,2026-05-29 06:56:00,532.53,Fuel,Thika,Mobile Money,Android,Withdrawal,621,9,1,0
+TXN101056,2026-05-29 08:39:00,1887.44,Online Services,Nairobi,Mobile Money,Windows,Purchase,2396,11,2,0
+TXN101372,2026-05-29 09:42:00,8322.5,Groceries,Nairobi,Mobile Money,Android,Withdrawal,1137,3,1,0
+TXN101330,2026-05-29 10:47:00,4392.2,Fuel,Unknown,Credit Card,Android,Purchase,1418,7,0,0
+TXN100019,2026-05-29 15:03:00,2077.1,Electronics,Mombasa,Credit Card,Android,Transfer,2104,3,2,0
+TXN100030,2026-05-29 15:38:00,875.34,Cash Withdrawal,Nairobi,Credit Card,Android,Purchase,3184,5,2,0
+TXN101367,2026-05-30 13:58:00,3488.66,Cash Withdrawal,Nairobi,Debit Card,iOS,Bill Payment,1672,8,1,0
+TXN100832,2026-05-30 14:04:00,7518.31,Groceries,Nakuru,Mobile Money,Windows,Transfer,1346,8,2,0
+TXN100505,2026-05-30 18:51:00,1314.59,Clothing,Nairobi,Mobile Money,Android,Purchase,2644,1,0,0
+TXN100791,2026-05-30 22:11:00,759.03,Fuel,Nairobi,Mobile Money,Android,Purchase,3285,2,2,0
+TXN101457,2026-05-31 04:31:00,2491.63,Clothing,Nairobi,Debit Card,Android,Transfer,1134,11,1,0
+TXN100536,2026-05-31 08:48:00,1946.32,Groceries,Nakuru,Mobile Money,Android,Bill Payment,30,8,1,0
+TXN100221,2026-05-31 09:44:00,1250.49,Cash Withdrawal,Nairobi,Debit Card,iOS,Transfer,699,5,2,0
+TXN100870,2026-05-31 13:03:00,1499.37,Fuel,Mombasa,Mobile Money,Android,Purchase,694,11,0,0
+TXN100204,2026-05-31 22:44:00,4539.87,Online Services,Nairobi,Mobile Money,iOS,Transfer,285,19,7,1
+TXN100797,2026-06-01 07:42:00,262.56,Clothing,Nairobi,Credit Card,Mac,Purchase,1741,10,0,0
+TXN100915,2026-06-01 07:48:00,6701.34,Clothing,Mombasa,Mobile Money,Mac,Transfer,977,1,1,0
+TXN100113,2026-06-01 10:36:00,1327.86,Cash Withdrawal,Nairobi,Bank Transfer,Windows,Withdrawal,3421,0,0,0
+TXN100904,2026-06-01 10:43:00,9286.86,Fuel,Mombasa,Debit Card,Mac,Transfer,408,15,7,1
+TXN100334,2026-06-01 19:28:00,8455.13,Travel,Unknown,Mobile Money,Windows,Bill Payment,227,19,3,1
+TXN100646,2026-06-01 23:08:00,765.33,Groceries,Eldoret,Mobile Money,Android,Purchase,3234,9,0,0
+TXN101212,2026-06-02 01:02:00,2215.81,Restaurants,Mombasa,Mobile Money,Android,Transfer,3003,0,1,0
+TXN100938,2026-06-02 08:20:00,1095.45,Travel,Nairobi,Credit Card,Windows,Purchase,3933,10,0,0
+TXN100175,2026-06-02 10:04:00,2301.89,Groceries,Nakuru,Mobile Money,iOS,Purchase,3729,8,0,0
+TXN100611,2026-06-02 17:22:00,1689.52,Electronics,Nairobi,Mobile Money,Android,Bill Payment,2787,3,0,0
+TXN100072,2026-06-02 18:29:00,2338.6,Fuel,Nairobi,Credit Card,Windows,Transfer,915,9,0,0
+TXN100484,2026-06-02 19:01:00,1596.23,Travel,Nairobi,Credit Card,Android,Withdrawal,1986,3,1,0
+TXN100230,2026-06-02 20:35:00,2514.98,Online Services,Unknown,Bank Transfer,Android,Purchase,129,12,6,1
+TXN101247,2026-06-03 10:35:00,2211.24,Clothing,Nairobi,Mobile Money,Mac,Transfer,3747,7,1,0
+TXN100709,2026-06-03 18:36:00,386.46,Cash Withdrawal,Nairobi,Mobile Money,Android,Purchase,2363,9,0,0
+TXN100053,2026-06-04 00:25:00,3115.39,Groceries,Kisumu,Mobile Money,Android,Transfer,239,4,0,0
+TXN101074,2026-06-04 00:28:00,1337.46,Online Services,Nairobi,Debit Card,Android,Transfer,2030,1,1,0
+TXN100276,2026-06-04 03:29:00,1590.08,Groceries,Unknown,Mobile Money,Windows,Purchase,88,17,5,1
+TXN101498,2026-06-04 04:27:00,982.4,Groceries,Thika,Mobile Money,Windows,Transfer,3880,7,2,0
+TXN100473,2026-06-04 05:39:00,867.6,Clothing,Thika,Mobile Money,iOS,Purchase,2821,10,2,0
+TXN101101,2026-06-04 21:04:00,2594.83,Groceries,Nairobi,Mobile Money,Android,Transfer,3762,6,2,0
+TXN100366,2026-06-04 22:47:00,812.01,Groceries,Nairobi,Mobile Money,Android,Withdrawal,3118,3,2,0
+TXN100069,2026-06-04 22:52:00,3095.98,Fuel,Nairobi,Mobile Money,Android,Bill Payment,1216,10,2,0
+TXN101430,2026-06-05 04:35:00,737.96,Groceries,Nairobi,Mobile Money,Android,Withdrawal,1689,0,2,0
+TXN100123,2026-06-05 11:04:00,1367.7,Restaurants,Nakuru,Mobile Money,iOS,Transfer,56,0,2,0
+TXN100108,2026-06-05 14:48:00,1504.12,Fuel,Nakuru,Debit Card,Android,Withdrawal,2144,0,0,0
+TXN100289,2026-06-06 06:02:00,756.08,Clothing,Eldoret,Mobile Money,Android,Withdrawal,381,6,1,0
+TXN100973,2026-06-06 11:07:00,1860.85,Electronics,Nairobi,Debit Card,Mac,Purchase,847,10,0,0
+TXN100943,2026-06-06 11:24:00,1609.8,Groceries,Unknown,Bank Transfer,Windows,Purchase,3971,6,0,0
+TXN100518,2026-06-06 21:20:00,7053.24,Restaurants,Nairobi,Debit Card,Unknown,Transfer,1427,0,1,0
+TXN100075,2026-06-06 23:34:00,738.14,Clothing,Nairobi,Debit Card,Android,Withdrawal,2468,11,0,0
+TXN100708,2026-06-07 01:21:00,3363.69,Groceries,Nairobi,Mobile Money,iOS,Purchase,490,30,1,1
+TXN101419,2026-06-07 03:57:00,2852.32,Groceries,Unknown,Credit Card,Windows,Withdrawal,2143,5,2,0
+TXN100972,2026-06-07 12:01:00,2629.33,Clothing,Thika,Bank Transfer,Android,Purchase,3720,4,2,0
+TXN101201,2026-06-07 13:50:00,1737.15,Electronics,Nairobi,Debit Card,Android,Transfer,1974,1,1,0
+TXN100621,2026-06-07 16:47:00,12952.27,Groceries,Unknown,Mobile Money,Windows,Purchase,465,24,5,1
+TXN100784,2026-06-07 19:07:00,1720.26,Clothing,Thika,Mobile Money,Windows,Purchase,1965,2,2,0
+TXN100767,2026-06-08 04:36:00,5359.08,Clothing,Nairobi,Mobile Money,iOS,Purchase,268,20,5,1
+TXN101100,2026-06-08 07:22:00,1671.49,Groceries,Nairobi,Credit Card,Android,Purchase,1985,7,0,0
+TXN100643,2026-06-08 16:48:00,1083.47,Clothing,Nakuru,Bank Transfer,Android,Purchase,1572,9,2,0
+TXN100275,2026-06-09 03:50:00,2104.19,Restaurants,Nairobi,Debit Card,Unknown,Withdrawal,3920,7,1,0
+TXN101145,2026-06-09 05:58:00,3421.9,Fuel,Kisumu,Debit Card,Android,Transfer,3657,9,1,0
+TXN100281,2026-06-10 14:20:00,1316.47,Groceries,Kisumu,Mobile Money,Android,Transfer,634,5,0,0
+TXN101030,2026-06-10 21:28:00,1432.74,Restaurants,Eldoret,Mobile Money,Android,Purchase,1272,0,0,0
+TXN100728,2026-06-11 02:29:00,1393.49,Electronics,Nairobi,Credit Card,Android,Purchase,3653,11,1,0
+TXN100443,2026-06-11 05:35:00,4183.26,Fuel,Unknown,Bank Transfer,Windows,Purchase,312,20,4,1
+TXN100650,2026-06-11 10:53:00,1380.65,Electronics,Mombasa,Mobile Money,Android,Purchase,2595,7,0,0
+TXN101491,2026-06-11 12:51:00,2526.75,Clothing,Thika,Mobile Money,Android,Bill Payment,2325,9,0,0
+TXN101243,2026-06-11 14:25:00,859.74,Clothing,Nairobi,Mobile Money,Android,Bill Payment,785,11,1,0
+TXN101115,2026-06-11 18:21:00,220.55,Restaurants,Nairobi,Debit Card,iOS,Withdrawal,3394,1,2,0
+TXN101476,2026-06-11 20:51:00,9880.17,Clothing,Nairobi,Debit Card,Unknown,Transfer,845,10,2,0
+TXN100283,2026-06-11 22:23:00,511.53,Fuel,Nairobi,Mobile Money,Windows,Purchase,2576,5,1,0
+TXN100717,2026-06-12 09:51:00,2131.75,Online Services,Kisumu,Mobile Money,Android,Bill Payment,1925,9,1,0
+TXN100234,2026-06-12 14:40:00,2291.62,Groceries,Nairobi,Credit Card,Unknown,Transfer,591,9,2,0
+TXN100562,2026-06-12 17:13:00,1100.18,Groceries,Nairobi,Debit Card,iOS,Purchase,580,11,0,0
+TXN101119,2026-06-12 18:51:00,507.05,Electronics,Mombasa,Debit Card,Mac,Purchase,2896,9,0,0
+TXN100251,2026-06-13 00:24:00,12410.3,Cash Withdrawal,Nairobi,Mobile Money,Android,Purchase,3486,1,1,0
+TXN101017,2026-06-13 01:36:00,1206.76,Cash Withdrawal,Nairobi,Credit Card,Android,Purchase,1523,1,2,0
+TXN100202,2026-06-13 08:55:00,448.56,Groceries,Nairobi,Debit Card,Android,Transfer,2722,11,0,0
+TXN100184,2026-06-13 13:21:00,860.66,Restaurants,Mombasa,Credit Card,Android,Purchase,2110,0,1,0
+TXN101352,2026-06-13 14:44:00,4150.07,Cash Withdrawal,Mombasa,Debit Card,iOS,Transfer,253,2,0,0
+TXN101355,2026-06-13 23:34:00,1611.35,Clothing,Nairobi,Debit Card,Android,Bill Payment,2842,5,2,0
+TXN100182,2026-06-14 02:51:00,2154.17,Fuel,Nairobi,Mobile Money,Unknown,Purchase,3058,2,1,0
+TXN100054,2026-06-14 06:30:00,1348.42,Online Services,Nairobi,Mobile Money,Android,Purchase,3870,5,2,0
+TXN101161,2026-06-14 14:37:00,2713.5,Electronics,Unknown,Debit Card,Android,Purchase,3127,7,1,0
+TXN100452,2026-06-14 17:23:00,2252.19,Restaurants,Kisumu,Credit Card,Android,Purchase,2884,8,2,0
+TXN100404,2026-06-14 18:30:00,1213.27,Electronics,Unknown,Mobile Money,Android,Purchase,2313,1,2,0
+TXN100020,2026-06-15 02:47:00,1701.51,Groceries,Nairobi,Debit Card,Android,Purchase,3788,4,2,0
+TXN100405,2026-06-15 05:52:00,3163.36,Electronics,Nairobi,Mobile Money,Android,Withdrawal,3375,9,1,0
+TXN100179,2026-06-15 08:16:00,2104.69,Online Services,Thika,Debit Card,Android,Bill Payment,3134,6,2,0
+TXN101052,2026-06-15 13:49:00,2513.62,Online Services,Nakuru,Mobile Money,Android,Bill Payment,1939,7,0,0
+TXN101090,2026-06-15 22:59:00,377.36,Groceries,Unknown,Debit Card,Unknown,Bill Payment,3601,3,2,0
+TXN101378,2026-06-16 00:38:00,3363.29,Groceries,Mombasa,Mobile Money,Android,Transfer,1630,6,1,0
+TXN100666,2026-06-16 02:10:00,2394.82,Clothing,Unknown,Mobile Money,Android,Purchase,3988,1,2,0
+TXN101007,2026-06-16 04:46:00,13205.71,Restaurants,Mombasa,Bank Transfer,Android,Transfer,34,18,2,1
+TXN100555,2026-06-16 11:50:00,3766.54,Electronics,Nairobi,Debit Card,iOS,Transfer,1097,10,0,0
+TXN100875,2026-06-16 11:53:00,2226.54,Restaurants,Nairobi,Mobile Money,Windows,Withdrawal,3155,11,2,0
+TXN101151,2026-06-16 13:56:00,1378.83,Online Services,Eldoret,Debit Card,Android,Transfer,1113,7,2,0
+TXN100158,2026-06-16 15:43:00,1156.38,Fuel,Nakuru,Debit Card,iOS,Transfer,3122,6,2,0
+TXN100628,2026-06-16 16:01:00,2652.21,Groceries,Mombasa,Bank Transfer,Android,Bill Payment,3609,2,0,0
+TXN100114,2026-06-16 20:24:00,4343.48,Groceries,Nairobi,Mobile Money,iOS,Withdrawal,1158,5,0,0
+TXN100419,2026-06-17 02:07:00,876.96,Clothing,Nairobi,Debit Card,Android,Purchase,3362,2,1,0
+TXN101216,2026-06-17 08:21:00,376.26,Electronics,Nairobi,Bank Transfer,Android,Transfer,3256,0,2,0
+TXN101489,2026-06-17 16:41:00,673.11,Restaurants,Nairobi,Bank Transfer,Android,Purchase,2133,8,2,0
+TXN101240,2026-06-17 16:46:00,2241.76,Clothing,Nairobi,Debit Card,Android,Purchase,1025,7,0,0
+TXN101050,2026-06-17 17:49:00,3416.73,Groceries,Nairobi,Mobile Money,Android,Purchase,3869,4,0,0
+TXN100939,2026-06-17 18:09:00,977.86,Restaurants,Kisumu,Mobile Money,iOS,Transfer,3265,9,2,0
+TXN100444,2026-06-17 18:18:00,5469.94,Travel,Nairobi,Mobile Money,Android,Purchase,3079,9,0,0
+TXN100896,2026-06-18 01:45:00,1205.06,Groceries,Thika,Mobile Money,Android,Purchase,3573,1,1,0
+TXN101441,2026-06-19 04:50:00,142.71,Online Services,Thika,Mobile Money,Android,Purchase,3538,8,2,0
+TXN100999,2026-06-19 04:53:00,1647.13,Restaurants,Unknown,Mobile Money,Android,Purchase,1862,6,1,0
+TXN100016,2026-06-19 08:45:00,3145.65,Groceries,Unknown,Debit Card,Android,Purchase,915,4,0,0
+TXN100607,2026-06-19 16:38:00,9680.98,Electronics,Nakuru,Mobile Money,Android,Purchase,3129,4,0,0
+TXN101295,2026-06-19 19:51:00,4088.19,Online Services,Nairobi,Mobile Money,Mac,Transfer,3412,10,0,0
+TXN100343,2026-06-19 23:15:00,479.66,Clothing,Mombasa,Debit Card,Mac,Purchase,3443,9,0,0
+TXN101206,2026-06-19 23:25:00,3188.49,Cash Withdrawal,Nairobi,Debit Card,Android,Transfer,3571,5,2,0
+TXN100802,2026-06-20 03:11:00,538.34,Groceries,Thika,Debit Card,Android,Transfer,658,1,2,0
+TXN100548,2026-06-20 06:41:00,959.85,Groceries,Eldoret,Credit Card,Android,Purchase,1272,8,1,0
+TXN101459,2026-06-20 07:24:00,270.52,Clothing,Nairobi,Debit Card,Windows,Transfer,3726,8,2,0
+TXN101164,2026-06-20 14:35:00,780.69,Cash Withdrawal,Eldoret,Bank Transfer,Mac,Purchase,2735,2,0,0
+TXN100716,2026-06-20 20:13:00,4677.87,Groceries,Nairobi,Mobile Money,Android,Withdrawal,3542,8,0,0
+TXN100365,2026-06-21 05:21:00,2328.52,Restaurants,Mombasa,Debit Card,Mac,Purchase,1720,2,1,0
+TXN101014,2026-06-21 08:47:00,996.26,Travel,Nairobi,Mobile Money,iOS,Transfer,2771,5,1,0
+TXN101009,2026-06-21 16:34:00,2614.87,Travel,Mombasa,Debit Card,Android,Purchase,2330,5,0,0
+TXN100700,2026-06-21 18:44:00,1569.93,Online Services,Nairobi,Debit Card,Android,Transfer,77,9,2,0
+TXN100295,2026-06-21 19:43:00,918.76,Restaurants,Nairobi,Bank Transfer,Android,Withdrawal,2736,8,1,0
+TXN100448,2026-06-21 22:30:00,1482.12,Restaurants,Nairobi,Credit Card,Android,Transfer,1278,1,0,0
+TXN100892,2026-06-22 10:37:00,2006.33,Clothing,Eldoret,Bank Transfer,Windows,Purchase,359,6,2,0
+TXN100711,2026-06-22 11:14:00,1458.44,Cash Withdrawal,Mombasa,Bank Transfer,iOS,Purchase,3397,9,2,0
+TXN100678,2026-06-22 15:57:00,1094.91,Groceries,Nairobi,Mobile Money,iOS,Bill Payment,3758,5,2,0
+TXN100577,2026-06-22 20:07:00,1334.65,Groceries,Nairobi,Credit Card,Android,Purchase,1777,10,0,0
+TXN101310,2026-06-22 23:36:00,15672.1,Electronics,Unknown,Debit Card,Mac,Transfer,196,13,5,1
+TXN101073,2026-06-23 06:41:00,2852.23,Restaurants,Unknown,Credit Card,Android,Purchase,1773,4,2,0
+TXN101194,2026-06-23 12:32:00,791.07,Electronics,Kisumu,Mobile Money,iOS,Purchase,3430,10,1,0
+TXN100996,2026-06-23 16:54:00,3007.21,Fuel,Mombasa,Mobile Money,Android,Purchase,166,7,1,0
+TXN100010,2026-06-23 17:42:00,2440.32,Online Services,Nairobi,Debit Card,Android,Purchase,723,9,0,0
+TXN101391,2026-06-24 17:58:00,2459.79,Travel,Eldoret,Mobile Money,Mac,Transfer,3658,11,0,0
+TXN100994,2026-06-24 18:56:00,1476.05,Clothing,Nairobi,Mobile Money,Android,Withdrawal,3021,10,1,0
+TXN101298,2026-06-25 02:26:00,1706.64,Fuel,Nairobi,Debit Card,Android,Transfer,177,4,0,0
+TXN100487,2026-06-25 03:41:00,1196.96,Clothing,Nairobi,Debit Card,Android,Bill Payment,1072,5,2,0
+TXN100506,2026-06-25 05:39:00,1648.33,Electronics,Thika,Debit Card,Windows,Purchase,1468,3,0,0
+TXN101146,2026-06-25 08:16:00,3522.8,Clothing,Nairobi,Mobile Money,Mac,Purchase,3129,3,0,0
+TXN101163,2026-06-25 08:46:00,2520.26,Groceries,Kisumu,Bank Transfer,Android,Bill Payment,2982,2,1,0
+TXN100746,2026-06-25 14:59:00,2346.34,Groceries,Unknown,Mobile Money,Android,Purchase,3537,4,0,0
+TXN100655,2026-06-25 19:09:00,864.29,Restaurants,Mombasa,Debit Card,Unknown,Purchase,2601,1,1,0
+TXN100350,2026-06-25 22:36:00,3484.23,Cash Withdrawal,Nairobi,Debit Card,iOS,Purchase,3555,2,1,0
+TXN101334,2026-06-26 01:57:00,3873.11,Fuel,Nairobi,Mobile Money,Android,Purchase,2381,7,1,0
+TXN101340,2026-06-26 06:36:00,1643.69,Travel,Kisumu,Debit Card,iOS,Purchase,1283,7,2,0
+TXN100647,2026-06-26 16:38:00,240.59,Restaurants,Nairobi,Credit Card,Windows,Bill Payment,1581,11,2,0
+TXN100605,2026-06-26 21:39:00,1636.36,Cash Withdrawal,Eldoret,Debit Card,Android,Withdrawal,1108,0,0,0
+TXN100560,2026-06-27 01:11:00,2096.53,Groceries,Nakuru,Mobile Money,Android,Purchase,74,9,2,0
+TXN100930,2026-06-27 09:22:00,366.53,Cash Withdrawal,Thika,Mobile Money,Android,Bill Payment,471,6,1,0
+TXN101139,2026-06-28 01:03:00,2305.49,Restaurants,Nairobi,Bank Transfer,Android,Withdrawal,2287,10,2,0
+TXN100876,2026-06-28 03:31:00,762.56,Restaurants,Mombasa,Bank Transfer,Android,Withdrawal,2934,10,0,0
+TXN100538,2026-06-28 07:03:00,1530.08,Travel,Eldoret,Debit Card,iOS,Withdrawal,2044,11,2,0
+TXN101258,2026-06-28 08:03:00,2745.06,Groceries,Mombasa,Credit Card,iOS,Withdrawal,767,9,0,0
+TXN101379,2026-06-28 11:35:00,913.51,Restaurants,Nairobi,Mobile Money,Android,Purchase,2778,4,2,0
+TXN100926,2026-06-28 14:46:00,1033.99,Groceries,Nairobi,Mobile Money,Android,Purchase,703,0,2,0
+TXN100288,2026-06-28 22:34:00,4523.92,Clothing,Mombasa,Mobile Money,Windows,Withdrawal,597,7,0,0
+TXN100304,2026-06-29 03:11:00,5515.51,Electronics,Nairobi,Credit Card,Android,Transfer,3148,8,2,0
+TXN100916,2026-06-29 04:39:00,149.83,Groceries,Nairobi,Mobile Money,Windows,Purchase,3540,10,0,0
+TXN100788,2026-06-29 16:31:00,2353.1,Cash Withdrawal,Nairobi,Mobile Money,Android,Purchase,975,2,0,0
+TXN100806,2026-06-29 19:37:00,3093.68,Clothing,Nakuru,Debit Card,Android,Purchase,3146,5,0,0
+TXN100294,2026-06-29 20:26:00,2728.78,Groceries,Kisumu,Debit Card,Android,Purchase,817,8,2,0
+TXN100028,2026-06-29 23:47:00,2079.28,Clothing,Nairobi,Mobile Money,Android,Purchase,828,1,2,0
+TXN100056,2026-06-30 08:49:00,1381.59,Clothing,Kisumu,Debit Card,Android,Purchase,830,6,2,0
+TXN100330,2026-06-30 10:40:00,577.87,Groceries,Nakuru,Mobile Money,Android,Transfer,3956,7,2,0
+TXN100228,2026-06-30 11:30:00,483.43,Groceries,Nairobi,Debit Card,Android,Purchase,537,11,2,0
+TXN100982,2026-06-30 12:31:00,963.19,Online Services,Nairobi,Bank Transfer,Android,Withdrawal,1480,6,1,0
+TXN100878,2026-06-30 22:16:00,1090.56,Groceries,Kisumu,Mobile Money,iOS,Bill Payment,2860,8,0,0
+TXN100991,2026-07-01 05:13:00,2098.79,Restaurants,Mombasa,Credit Card,Windows,Withdrawal,2885,3,2,0
+TXN101322,2026-07-01 09:20:00,1163.82,Groceries,Nairobi,Debit Card,Android,Purchase,2180,9,2,0
+TXN101496,2026-07-01 21:10:00,1738.19,Cash Withdrawal,Mombasa,Bank Transfer,Android,Purchase,1568,2,2,0
+TXN100761,2026-07-02 11:42:00,1563.42,Restaurants,Nairobi,Mobile Money,iOS,Transfer,2527,11,0,0
+TXN100654,2026-07-02 12:03:00,683.25,Clothing,Thika,Debit Card,Mac,Bill Payment,2253,0,0,0
+TXN101221,2026-07-02 12:34:00,8921.31,Groceries,Unknown,Debit Card,Mac,Withdrawal,249,5,5,1
+TXN100131,2026-07-02 16:20:00,10116.57,Groceries,Nairobi,Bank Transfer,Windows,Purchase,548,6,1,0
+TXN100307,2026-07-02 19:57:00,2438.75,Fuel,Nairobi,Mobile Money,Android,Purchase,103,1,2,0
+TXN100033,2026-07-03 00:18:00,1189.66,Fuel,Nairobi,Credit Card,Android,Purchase,2640,7,2,0
+TXN101364,2026-07-03 02:05:00,1272.85,Restaurants,Eldoret,Mobile Money,Android,Transfer,3228,6,1,0
+TXN100329,2026-07-03 02:25:00,1933.21,Electronics,Eldoret,Mobile Money,Android,Purchase,2547,3,2,0
+TXN100754,2026-07-03 03:42:00,2700.99,Online Services,Nairobi,Mobile Money,Android,Purchase,3862,1,2,0
+TXN100455,2026-07-03 05:10:00,1016.64,Cash Withdrawal,Nakuru,Debit Card,iOS,Purchase,484,9,0,0
+TXN101257,2026-07-03 07:15:00,268.74,Travel,Nairobi,Mobile Money,Android,Transfer,2918,9,0,0
+TXN100112,2026-07-03 08:43:00,1045.42,Groceries,Mombasa,Credit Card,Android,Purchase,1038,8,0,0
+TXN101083,2026-07-03 11:16:00,2134.93,Clothing,Mombasa,Debit Card,Windows,Transfer,3438,11,1,0
+TXN101128,2026-07-03 12:53:00,4872.04,Electronics,Nairobi,Debit Card,Windows,Transfer,3408,1,2,0
+TXN100157,2026-07-03 19:41:00,1650.42,Fuel,Nairobi,Credit Card,Unknown,Purchase,1545,2,1,0
+TXN101002,2026-07-04 05:52:00,350.48,Restaurants,Nairobi,Mobile Money,Android,Purchase,3976,6,2,0
+TXN100133,2026-07-04 12:55:00,846.78,Groceries,Nairobi,Debit Card,Android,Bill Payment,2964,11,1,0
+TXN101386,2026-07-04 22:55:00,713.75,Online Services,Unknown,Mobile Money,Windows,Purchase,1364,11,0,0
+TXN101411,2026-07-05 06:59:00,1339.8,Groceries,Thika,Mobile Money,Android,Purchase,1819,0,0,0
+TXN101433,2026-07-05 12:23:00,511.81,Fuel,Nakuru,Mobile Money,Android,Purchase,1679,10,0,0
+TXN100078,2026-07-06 06:50:00,1539.95,Groceries,Nairobi,Credit Card,Android,Purchase,3926,6,2,0
+TXN100705,2026-07-06 10:24:00,4815.22,Fuel,Nairobi,Mobile Money,iOS,Purchase,1318,8,0,0
+TXN100125,2026-07-06 12:40:00,1316.26,Groceries,Mombasa,Bank Transfer,Android,Withdrawal,1064,2,2,0
+TXN101028,2026-07-06 13:08:00,2156.25,Fuel,Mombasa,Debit Card,iOS,Transfer,1192,8,1,0
+TXN100130,2026-07-06 13:45:00,718.84,Restaurants,Nairobi,Mobile Money,Android,Purchase,360,7,2,0
+TXN100979,2026-07-06 16:54:00,644.78,Travel,Nairobi,Mobile Money,Android,Transfer,1764,6,2,0
+TXN101188,2026-07-06 22:52:00,1413.64,Travel,Nairobi,Credit Card,Android,Transfer,3098,10,1,0
+TXN100436,2026-07-07 04:52:00,5299.89,Cash Withdrawal,Eldoret,Mobile Money,Unknown,Purchase,1146,0,2,0
+TXN100115,2026-07-07 16:25:00,878.13,Groceries,Nakuru,Credit Card,Mac,Purchase,3773,9,0,0
+TXN100569,2026-07-08 12:09:00,1398.99,Groceries,Eldoret,Mobile Money,iOS,Purchase,3451,3,2,0
+TXN100287,2026-07-08 16:05:00,2377.81,Electronics,Kisumu,Debit Card,Android,Purchase,2464,0,1,0
+TXN101454,2026-07-08 19:21:00,2870.54,Travel,Nairobi,Credit Card,Android,Withdrawal,1363,3,0,0
+TXN100921,2026-07-08 21:30:00,1578.72,Cash Withdrawal,Mombasa,Mobile Money,Android,Transfer,2755,1,2,0
+TXN100707,2026-07-08 21:38:00,2014.37,Groceries,Nairobi,Mobile Money,Android,Withdrawal,2830,0,0,0
+TXN100977,2026-07-08 21:52:00,3226.25,Restaurants,Nairobi,Mobile Money,iOS,Bill Payment,1545,11,1,0
+TXN100128,2026-07-09 14:50:00,1998.19,Groceries,Kisumu,Bank Transfer,Android,Purchase,2049,4,0,0
+TXN101343,2026-07-09 16:59:00,351.78,Groceries,Nairobi,Bank Transfer,iOS,Purchase,2348,6,0,0
+TXN100534,2026-07-10 13:07:00,4651.41,Electronics,Kisumu,Mobile Money,iOS,Transfer,216,9,2,0
+TXN100929,2026-07-10 17:53:00,679.71,Cash Withdrawal,Nairobi,Credit Card,iOS,Purchase,1265,11,2,0
+TXN100227,2026-07-11 03:25:00,488.58,Fuel,Nairobi,Credit Card,iOS,Transfer,1590,2,1,0
+TXN100596,2026-07-11 04:34:00,1310.01,Groceries,Nairobi,Debit Card,Android,Transfer,2615,7,1,0
+TXN100676,2026-07-11 15:51:00,451.83,Groceries,Nakuru,Mobile Money,Android,Purchase,1486,4,0,0
+TXN100265,2026-07-11 18:00:00,825.9,Fuel,Nairobi,Debit Card,iOS,Purchase,1874,10,1,0
+TXN100423,2026-07-11 18:26:00,2215.44,Cash Withdrawal,Nakuru,Credit Card,Android,Purchase,2257,11,1,0
+TXN101160,2026-07-12 08:42:00,421.34,Cash Withdrawal,Nairobi,Mobile Money,Android,Transfer,3205,4,0,0
+TXN100241,2026-07-12 18:03:00,1263.08,Clothing,Nakuru,Credit Card,Android,Purchase,1345,9,1,0
+TXN101414,2026-07-13 01:19:00,6631.05,Fuel,Nairobi,Debit Card,Android,Transfer,2802,0,0,0
+TXN101117,2026-07-13 12:38:00,1443.47,Online Services,Kisumu,Debit Card,Android,Purchase,2292,10,0,0
+TXN101155,2026-07-13 18:01:00,4582.44,Travel,Nairobi,Bank Transfer,Android,Bill Payment,3641,10,1,0
+TXN100984,2026-07-13 18:13:00,942.23,Travel,Nairobi,Debit Card,Mac,Purchase,1868,9,0,0
+TXN100259,2026-07-13 22:08:00,808.72,Travel,Kisumu,Credit Card,iOS,Bill Payment,519,2,1,0
+TXN100785,2026-07-14 03:00:00,948.74,Groceries,Nakuru,Bank Transfer,Android,Purchase,2795,0,1,0
+TXN100965,2026-07-14 03:23:00,3473.2,Travel,Nakuru,Mobile Money,Mac,Transfer,1524,2,2,0
+TXN101422,2026-07-14 09:02:00,1237.86,Restaurants,Nairobi,Credit Card,Android,Purchase,1629,4,2,0
+TXN100980,2026-07-14 14:32:00,4071.03,Groceries,Unknown,Debit Card,iOS,Purchase,4,17,4,1
+TXN100697,2026-07-14 17:24:00,1102.41,Groceries,Nairobi,Bank Transfer,Android,Purchase,3983,0,2,0
+TXN101317,2026-07-14 19:20:00,9376.08,Groceries,Unknown,Mobile Money,iOS,Purchase,74,24,2,1
+TXN101395,2026-07-14 22:41:00,1319.7,Fuel,Nairobi,Debit Card,Android,Purchase,3533,8,1,0
+TXN100269,2026-07-15 00:03:00,678.91,Restaurants,Kisumu,Mobile Money,Windows,Purchase,661,9,1,0
+TXN100547,2026-07-15 01:51:00,2504.12,Groceries,Mombasa,Mobile Money,Android,Transfer,3511,5,0,0
+TXN100914,2026-07-15 08:20:00,1024.34,Restaurants,Nairobi,Bank Transfer,Android,Withdrawal,982,1,2,0
+TXN100687,2026-07-15 21:57:00,2749.99,Groceries,Nairobi,Credit Card,Android,Bill Payment,1345,3,0,0
+TXN100519,2026-07-16 03:54:00,1177.94,Restaurants,Nairobi,Credit Card,Android,Purchase,2959,2,2,0
+TXN101349,2026-07-16 10:05:00,3891.62,Clothing,Nairobi,Mobile Money,iOS,Purchase,1814,4,2,0
+TXN100467,2026-07-16 16:39:00,684.97,Groceries,Eldoret,Mobile Money,Windows,Transfer,2448,7,1,0
+TXN100454,2026-07-16 23:44:00,913.74,Groceries,Nakuru,Mobile Money,Unknown,Bill Payment,1431,7,2,0
+TXN100664,2026-07-17 03:45:00,255.07,Restaurants,Nairobi,Mobile Money,iOS,Transfer,2176,8,2,0
+TXN101187,2026-07-17 11:56:00,6334.84,Groceries,Kisumu,Mobile Money,iOS,Purchase,2187,2,2,0
+TXN100530,2026-07-17 12:35:00,4394.43,Online Services,Nairobi,Mobile Money,iOS,Purchase,3480,0,1,0
+TXN100393,2026-07-17 19:06:00,597.52,Groceries,Nairobi,Debit Card,Android,Transfer,1599,9,2,0
+TXN100719,2026-07-17 20:46:00,5189.83,Restaurants,Mombasa,Mobile Money,Android,Purchase,3057,2,1,0
+TXN101047,2026-07-18 06:39:00,574.95,Cash Withdrawal,Nairobi,Debit Card,Windows,Purchase,3702,8,2,0
+TXN100966,2026-07-18 12:27:00,4957.62,Cash Withdrawal,Mombasa,Credit Card,Windows,Transfer,986,2,2,0
+TXN100136,2026-07-18 22:28:00,2674.27,Groceries,Nairobi,Debit Card,Android,Purchase,1806,2,0,0
+TXN100493,2026-07-19 00:36:00,697.28,Fuel,Nairobi,Credit Card,Unknown,Purchase,3643,7,2,0
+TXN100624,2026-07-19 09:05:00,9979.18,Clothing,Unknown,Debit Card,Android,Purchase,188,22,6,1
+TXN100849,2026-07-19 22:55:00,815.49,Fuel,Nairobi,Bank Transfer,Mac,Bill Payment,1881,1,1,0
+TXN100489,2026-07-19 23:38:00,9931.07,Restaurants,Nairobi,Bank Transfer,iOS,Purchase,3231,1,1,0
+TXN100192,2026-07-20 08:59:00,223.9,Groceries,Nairobi,Mobile Money,Windows,Purchase,1351,8,0,0
+TXN101180,2026-07-20 15:02:00,1032.65,Groceries,Nakuru,Debit Card,Android,Purchase,2581,4,2,0
+TXN101304,2026-07-21 12:03:00,1997.1,Clothing,Nairobi,Debit Card,Windows,Transfer,3001,6,0,0
+TXN100955,2026-07-21 15:01:00,4920.54,Online Services,Mombasa,Debit Card,Android,Purchase,483,13,4,1
+TXN100895,2026-07-21 19:25:00,3423.43,Restaurants,Nairobi,Bank Transfer,Android,Transfer,2854,5,0,0
+TXN100268,2026-07-22 02:37:00,967.44,Groceries,Nakuru,Mobile Money,iOS,Transfer,2169,8,1,0
+TXN100766,2026-07-22 04:23:00,1619.34,Groceries,Thika,Debit Card,Windows,Purchase,1459,7,0,0
+TXN101134,2026-07-22 13:32:00,414.76,Travel,Unknown,Bank Transfer,Unknown,Purchase,3779,5,0,0
+TXN100671,2026-07-22 17:53:00,990.89,Restaurants,Nairobi,Credit Card,Android,Purchase,2708,11,1,0
+TXN100322,2026-07-22 19:58:00,516.4,Groceries,Nakuru,Mobile Money,Android,Purchase,2715,7,2,0
+TXN100952,2026-07-22 20:24:00,2351.51,Clothing,Thika,Mobile Money,Android,Transfer,1535,8,2,0
+TXN100701,2026-07-23 08:01:00,1101.31,Groceries,Nakuru,Credit Card,Unknown,Bill Payment,2070,4,2,0
+TXN100600,2026-07-23 08:58:00,1122.3,Groceries,Nairobi,Mobile Money,Android,Purchase,452,3,1,0
+TXN100899,2026-07-23 09:10:00,8159.11,Restaurants,Eldoret,Mobile Money,Unknown,Purchase,2244,7,0,0
+TXN100986,2026-07-23 11:49:00,549.67,Online Services,Mombasa,Debit Card,iOS,Purchase,960,8,2,0
+TXN101396,2026-07-24 13:31:00,4082.03,Fuel,Nakuru,Bank Transfer,iOS,Purchase,451,9,2,0
+TXN101199,2026-07-24 17:13:00,1120.1,Fuel,Nairobi,Mobile Money,Android,Transfer,932,2,1,0
+TXN100342,2026-07-25 05:07:00,1592.96,Cash Withdrawal,Nairobi,Debit Card,Windows,Bill Payment,871,0,2,0
+TXN100674,2026-07-25 05:13:00,3443.72,Online Services,Nairobi,Debit Card,Windows,Transfer,716,0,1,0
+TXN101289,2026-07-25 05:25:00,3304.91,Cash Withdrawal,Nairobi,Mobile Money,iOS,Purchase,83,8,1,0
+TXN100824,2026-07-25 16:39:00,3957.49,Travel,Nakuru,Mobile Money,Android,Transfer,573,1,2,0
+TXN101210,2026-07-25 17:04:00,846.33,Groceries,Thika,Mobile Money,Mac,Bill Payment,348,4,2,0
+TXN100995,2026-07-26 14:01:00,2223.53,Electronics,Kisumu,Debit Card,Unknown,Purchase,2000,3,0,0
+TXN100239,2026-07-27 00:17:00,5758.23,Cash Withdrawal,Nairobi,Mobile Money,Android,Purchase,785,7,2,0
+TXN100598,2026-07-27 04:19:00,6808.55,Electronics,Mombasa,Mobile Money,Android,Withdrawal,1421,10,1,0
+TXN100244,2026-07-27 11:39:00,4682.06,Online Services,Nakuru,Credit Card,Android,Transfer,2670,1,1,0
+TXN101170,2026-07-27 13:31:00,596.22,Groceries,Nairobi,Mobile Money,Windows,Bill Payment,617,2,2,0
+TXN100084,2026-07-27 19:43:00,7716.74,Online Services,Nairobi,Debit Card,Windows,Purchase,1618,8,2,0
+TXN100879,2026-07-27 21:41:00,3123.79,Groceries,Nairobi,Mobile Money,Android,Purchase,3191,1,2,0
+TXN100191,2026-07-27 23:50:00,492.02,Groceries,Nairobi,Bank Transfer,iOS,Bill Payment,3507,4,2,0
+TXN101171,2026-07-28 04:11:00,1907.0,Restaurants,Nairobi,Mobile Money,Android,Purchase,2008,11,2,0
+TXN100039,2026-07-28 10:46:00,1093.38,Cash Withdrawal,Mombasa,Debit Card,Android,Transfer,3189,6,1,0
+TXN101110,2026-07-28 14:10:00,1732.12,Fuel,Nairobi,Debit Card,Android,Purchase,1377,6,0,0
+TXN100657,2026-07-28 20:42:00,1202.05,Online Services,Mombasa,Debit Card,Windows,Purchase,2050,8,2,0
+TXN101195,2026-07-29 03:27:00,1515.13,Cash Withdrawal,Nairobi,Bank Transfer,Android,Purchase,2475,7,1,0
+TXN100457,2026-07-29 05:04:00,5102.4,Restaurants,Nairobi,Bank Transfer,Android,Transfer,2238,2,2,0
+TXN100474,2026-07-29 07:39:00,658.34,Fuel,Kisumu,Mobile Money,Unknown,Purchase,3719,6,2,0
+TXN100742,2026-07-29 09:13:00,1585.12,Electronics,Kisumu,Debit Card,Windows,Bill Payment,3165,5,1,0
+TXN101369,2026-07-29 09:33:00,4614.55,Restaurants,Thika,Debit Card,iOS,Purchase,3372,3,2,0
+TXN100957,2026-07-29 10:15:00,1737.01,Fuel,Mombasa,Mobile Money,Android,Bill Payment,3331,7,0,0
+TXN100129,2026-07-29 10:58:00,628.64,Cash Withdrawal,Nakuru,Mobile Money,iOS,Withdrawal,590,4,1,0
+TXN100340,2026-07-29 11:51:00,1769.32,Clothing,Nairobi,Debit Card,Unknown,Transfer,3100,0,2,0
+TXN101416,2026-07-29 12:28:00,3238.34,Fuel,Unknown,Mobile Money,Android,Purchase,847,7,2,0
+TXN101466,2026-07-29 17:39:00,328.33,Fuel,Unknown,Mobile Money,Android,Purchase,3218,5,1,0
+TXN100672,2026-07-29 22:51:00,622.75,Online Services,Mombasa,Mobile Money,iOS,Purchase,1614,8,1,0
+TXN100919,2026-07-30 00:21:00,2703.36,Groceries,Nakuru,Mobile Money,Windows,Bill Payment,2344,9,1,0
+TXN100098,2026-07-30 03:09:00,3338.65,Groceries,Mombasa,Bank Transfer,Android,Purchase,3851,6,1,0
+TXN101234,2026-07-30 05:06:00,1178.55,Electronics,Thika,Debit Card,Android,Purchase,1381,8,2,0
+TXN100781,2026-07-30 05:37:00,1578.72,Cash Withdrawal,Nakuru,Mobile Money,Android,Transfer,3834,0,2,0
+TXN101127,2026-07-30 09:42:00,1327.8,Restaurants,Thika,Credit Card,Android,Transfer,1026,5,1,0
+TXN101336,2026-07-30 14:52:00,2999.17,Cash Withdrawal,Mombasa,Credit Card,iOS,Purchase,3762,10,0,0
+TXN100615,2026-07-31 01:20:00,1564.43,Clothing,Thika,Mobile Money,Android,Transfer,1929,10,1,0
+TXN101067,2026-07-31 11:50:00,4027.05,Electronics,Nairobi,Debit Card,Mac,Withdrawal,1556,2,1,0
+TXN100599,2026-08-01 00:28:00,1394.15,Restaurants,Nakuru,Mobile Money,iOS,Purchase,2113,8,2,0
+TXN100568,2026-08-01 01:07:00,4377.68,Online Services,Nakuru,Mobile Money,Android,Withdrawal,840,9,2,0
+TXN100025,2026-08-01 11:24:00,5318.49,Cash Withdrawal,Unknown,Bank Transfer,Android,Purchase,3141,9,2,0
+TXN100983,2026-08-02 19:45:00,964.7,Fuel,Unknown,Mobile Money,Android,Transfer,3841,8,0,0
+TXN101129,2026-08-03 05:15:00,328.2,Clothing,Eldoret,Debit Card,Mac,Transfer,3176,4,0,0
+TXN100933,2026-08-03 05:55:00,601.17,Restaurants,Nairobi,Mobile Money,Mac,Purchase,3317,6,2,0
+TXN101220,2026-08-03 09:24:00,1228.0,Online Services,Nairobi,Mobile Money,Windows,Withdrawal,2197,7,0,0
+TXN101254,2026-08-03 10:42:00,4249.84,Cash Withdrawal,Unknown,Mobile Money,Windows,Purchase,3872,9,0,0
+TXN100243,2026-08-03 10:47:00,2973.73,Groceries,Nairobi,Debit Card,Android,Purchase,665,11,0,0
+TXN100823,2026-08-03 12:59:00,1743.57,Cash Withdrawal,Nairobi,Mobile Money,Android,Purchase,263,1,0,0
+TXN101204,2026-08-03 18:59:00,9801.63,Groceries,Mombasa,Mobile Money,Mac,Purchase,2911,5,1,0
+TXN101088,2026-08-03 19:30:00,8813.32,Cash Withdrawal,Thika,Bank Transfer,iOS,Bill Payment,1233,10,1,0
+TXN100770,2026-08-04 03:11:00,2107.47,Fuel,Thika,Debit Card,Android,Purchase,1320,5,1,0
+TXN100501,2026-08-04 03:17:00,301.63,Clothing,Unknown,Debit Card,Android,Purchase,2720,3,1,0
+TXN100985,2026-08-04 07:16:00,895.5,Groceries,Nairobi,Mobile Money,Android,Bill Payment,3033,6,0,0
+TXN100651,2026-08-04 08:29:00,616.64,Travel,Mombasa,Mobile Money,Android,Purchase,1354,3,0,0
+TXN101437,2026-08-04 11:08:00,2421.51,Cash Withdrawal,Eldoret,Debit Card,Android,Purchase,3502,2,0,0
+TXN101397,2026-08-04 15:14:00,5919.32,Fuel,Mombasa,Bank Transfer,Android,Purchase,112,25,1,1
+TXN101223,2026-08-04 20:29:00,534.97,Travel,Mombasa,Debit Card,Android,Purchase,1327,11,0,0
+TXN100122,2026-08-04 23:04:00,27618.14,Fuel,Nairobi,Bank Transfer,Android,Purchase,22,28,4,1
+TXN100002,2026-08-05 00:12:00,871.43,Cash Withdrawal,Thika,Debit Card,Android,Purchase,3317,1,0,0
+TXN100841,2026-08-05 13:39:00,2062.11,Clothing,Nakuru,Debit Card,Android,Purchase,1000,8,0,0
+TXN101276,2026-08-05 19:39:00,1855.58,Groceries,Nairobi,Mobile Money,Android,Bill Payment,3705,7,2,0
+TXN100729,2026-08-06 02:16:00,459.44,Groceries,Kisumu,Credit Card,Windows,Bill Payment,3575,7,0,0
+TXN100315,2026-08-06 14:37:00,5837.96,Fuel,Mombasa,Mobile Money,Android,Transfer,375,30,5,1
+TXN100254,2026-08-06 23:56:00,1672.49,Travel,Unknown,Mobile Money,iOS,Transfer,2329,10,2,0
+TXN100371,2026-08-07 08:21:00,1431.22,Groceries,Nairobi,Mobile Money,Android,Transfer,1840,3,2,0
+TXN100155,2026-08-07 10:22:00,333.17,Groceries,Unknown,Mobile Money,Android,Transfer,701,10,2,0
+TXN100445,2026-08-07 17:53:00,342.11,Online Services,Thika,Mobile Money,iOS,Purchase,1585,2,1,0
+TXN100236,2026-08-07 21:19:00,4535.86,Fuel,Nairobi,Mobile Money,Android,Transfer,2223,11,0,0
+TXN100478,2026-08-07 23:24:00,274.54,Restaurants,Nairobi,Mobile Money,Android,Withdrawal,3198,3,1,0
+TXN100161,2026-08-08 05:21:00,3001.89,Cash Withdrawal,Mombasa,Bank Transfer,Windows,Bill Payment,766,9,2,0
+TXN100107,2026-08-08 09:37:00,1872.88,Clothing,Mombasa,Credit Card,Android,Transfer,3574,2,0,0
+TXN100821,2026-08-08 16:13:00,2144.38,Online Services,Nairobi,Mobile Money,Android,Purchase,1527,9,1,0
+TXN100818,2026-08-08 16:44:00,1279.76,Clothing,Nakuru,Debit Card,Unknown,Purchase,1091,0,1,0
+TXN100310,2026-08-08 18:37:00,5759.96,Clothing,Unknown,Mobile Money,Android,Purchase,267,28,4,1
+TXN100121,2026-08-09 13:45:00,4661.92,Online Services,Nakuru,Mobile Money,Windows,Withdrawal,883,6,1,0
+TXN101048,2026-08-09 14:09:00,669.77,Travel,Nairobi,Bank Transfer,Android,Purchase,2073,6,1,0
+TXN100858,2026-08-09 19:30:00,3205.98,Clothing,Eldoret,Bank Transfer,Windows,Transfer,952,10,2,0
+TXN100079,2026-08-10 00:55:00,329.34,Restaurants,Nairobi,Bank Transfer,iOS,Transfer,3489,0,1,0
+TXN101131,2026-08-10 04:00:00,312.56,Restaurants,Nairobi,Mobile Money,Mac,Purchase,2039,0,2,0
+TXN100640,2026-08-10 09:04:00,289.22,Electronics,Nairobi,Mobile Money,Windows,Purchase,1176,3,0,0
+TXN100282,2026-08-10 11:18:00,1207.25,Restaurants,Mombasa,Debit Card,Mac,Purchase,499,10,2,0
+TXN100735,2026-08-10 12:09:00,3363.35,Clothing,Thika,Credit Card,Android,Purchase,2834,8,0,0
+TXN101426,2026-08-10 15:00:00,2459.87,Electronics,Nairobi,Credit Card,Windows,Purchase,1849,8,0,0
+TXN101305,2026-08-10 15:10:00,423.24,Clothing,Kisumu,Credit Card,Android,Purchase,1323,7,1,0
+TXN100311,2026-08-10 20:08:00,2034.47,Electronics,Nairobi,Mobile Money,iOS,Withdrawal,2474,7,0,0
+TXN101423,2026-08-11 14:48:00,1524.68,Restaurants,Nairobi,Credit Card,Android,Purchase,2240,11,1,0
+TXN101070,2026-08-11 17:41:00,1939.15,Travel,Kisumu,Debit Card,Unknown,Purchase,3397,6,2,0
+TXN101328,2026-08-11 18:06:00,3297.87,Restaurants,Thika,Debit Card,Windows,Transfer,3822,0,0,0
+TXN101273,2026-08-11 20:25:00,159.49,Groceries,Nairobi,Debit Card,Android,Transfer,2094,4,2,0
+TXN101297,2026-08-12 12:06:00,3176.64,Groceries,Nakuru,Bank Transfer,iOS,Withdrawal,3816,9,0,0
+TXN100415,2026-08-12 15:03:00,975.12,Travel,Mombasa,Mobile Money,Android,Transfer,2893,11,0,0
+TXN100256,2026-08-12 15:24:00,857.58,Fuel,Eldoret,Mobile Money,Android,Withdrawal,2414,7,2,0
+TXN100048,2026-08-12 17:07:00,881.93,Restaurants,Nairobi,Mobile Money,Android,Bill Payment,2236,0,1,0
+TXN100710,2026-08-13 03:52:00,5508.72,Online Services,Unknown,Mobile Money,Android,Bill Payment,2386,2,2,0
+TXN101326,2026-08-13 04:14:00,13992.14,Cash Withdrawal,Nairobi,Debit Card,Android,Withdrawal,52,31,4,1
+TXN100549,2026-08-13 15:15:00,5686.28,Groceries,Mombasa,Mobile Money,iOS,Purchase,1002,3,1,0
+TXN100826,2026-08-13 15:21:00,1338.42,Travel,Nairobi,Mobile Money,Android,Bill Payment,3269,4,1,0
+TXN100097,2026-08-14 05:21:00,667.06,Online Services,Nairobi,Debit Card,iOS,Transfer,3970,9,1,0
+TXN100059,2026-08-14 09:44:00,16249.74,Electronics,Nairobi,Bank Transfer,Android,Purchase,466,32,7,1
+TXN100190,2026-08-14 14:54:00,582.2,Cash Withdrawal,Unknown,Debit Card,Android,Purchase,2202,3,0,0
+TXN100812,2026-08-14 21:12:00,4824.21,Groceries,Unknown,Debit Card,Mac,Withdrawal,641,3,0,0
+TXN100635,2026-08-15 07:05:00,790.97,Groceries,Mombasa,Mobile Money,Unknown,Purchase,3550,10,1,0
+TXN100787,2026-08-15 09:52:00,669.91,Electronics,Kisumu,Mobile Money,Mac,Transfer,930,1,0,0
+TXN100614,2026-08-15 10:25:00,1596.59,Online Services,Thika,Bank Transfer,Android,Transfer,1681,2,2,0
+TXN100074,2026-08-15 12:54:00,4133.59,Groceries,Unknown,Credit Card,Mac,Bill Payment,967,10,1,0
+TXN101061,2026-08-15 22:18:00,18561.64,Electronics,Nairobi,Credit Card,Android,Purchase,1303,5,1,0
+TXN101148,2026-08-16 10:07:00,874.0,Restaurants,Nairobi,Mobile Money,Android,Purchase,262,6,2,0
+TXN100586,2026-08-16 11:54:00,891.57,Groceries,Nakuru,Debit Card,Android,Withdrawal,2760,10,1,0
+TXN101182,2026-08-16 23:08:00,959.04,Groceries,Eldoret,Mobile Money,iOS,Purchase,3626,3,1,0
+TXN100940,2026-08-16 23:43:00,5952.68,Online Services,Nairobi,Debit Card,Android,Purchase,1411,9,1,0
+TXN100421,2026-08-18 02:33:00,3049.53,Groceries,Thika,Debit Card,Android,Purchase,2821,1,1,0
+TXN100665,2026-08-18 06:48:00,3727.26,Groceries,Unknown,Credit Card,Android,Bill Payment,1814,2,2,0
+TXN100183,2026-08-18 18:51:00,4677.02,Online Services,Nairobi,Bank Transfer,Android,Withdrawal,2328,2,2,0
+TXN100174,2026-08-18 22:25:00,551.75,Electronics,Nakuru,Mobile Money,Android,Purchase,3874,1,0,0
+TXN100007,2026-08-19 03:09:00,2717.33,Electronics,Nairobi,Mobile Money,iOS,Purchase,3434,7,1,0
+TXN100874,2026-08-19 03:12:00,3975.15,Cash Withdrawal,Mombasa,Mobile Money,Windows,Withdrawal,2389,10,2,0
+TXN100865,2026-08-19 09:06:00,1808.74,Online Services,Nairobi,Mobile Money,Mac,Transfer,3916,8,1,0
+TXN101471,2026-08-19 09:39:00,1512.87,Online Services,Kisumu,Mobile Money,iOS,Bill Payment,168,7,2,0
+TXN100203,2026-08-19 21:40:00,1344.26,Cash Withdrawal,Kisumu,Debit Card,Mac,Withdrawal,1975,3,2,0
+TXN100931,2026-08-19 22:13:00,432.53,Clothing,Nairobi,Debit Card,Windows,Transfer,2221,4,1,0
+TXN101302,2026-08-19 22:33:00,904.91,Restaurants,Nakuru,Mobile Money,Android,Purchase,3065,9,1,0
+TXN100085,2026-08-20 02:05:00,582.13,Electronics,Nakuru,Debit Card,Android,Purchase,3975,11,2,0
+TXN100042,2026-08-20 04:08:00,382.93,Online Services,Nairobi,Credit Card,Windows,Withdrawal,3989,11,1,0
+TXN101347,2026-08-20 06:58:00,670.55,Restaurants,Mombasa,Bank Transfer,Windows,Purchase,47,6,1,0
+TXN100981,2026-08-20 15:51:00,1782.49,Clothing,Nakuru,Credit Card,Android,Purchase,2405,9,0,0
+TXN101193,2026-08-21 00:01:00,805.48,Groceries,Nairobi,Mobile Money,Android,Purchase,1082,0,2,0
+TXN100222,2026-08-21 07:56:00,641.38,Clothing,Nairobi,Debit Card,Android,Purchase,3949,4,2,0
+TXN100109,2026-08-21 16:54:00,2305.08,Travel,Kisumu,Credit Card,Mac,Purchase,1844,5,0,0
+TXN101063,2026-08-21 18:49:00,6408.67,Cash Withdrawal,Nakuru,Mobile Money,Android,Withdrawal,3082,2,2,0
+TXN101040,2026-08-22 00:49:00,1299.75,Fuel,Nairobi,Mobile Money,Android,Bill Payment,2501,9,0,0
+TXN100540,2026-08-22 23:33:00,1679.86,Fuel,Nairobi,Mobile Money,Android,Transfer,1523,6,0,0
+TXN101044,2026-08-23 00:40:00,1394.37,Travel,Nakuru,Credit Card,Unknown,Purchase,197,7,0,0
+TXN100905,2026-08-23 03:51:00,1922.14,Cash Withdrawal,Kisumu,Mobile Money,Android,Purchase,2927,9,0,0
+TXN101316,2026-08-23 04:21:00,739.63,Online Services,Nairobi,Mobile Money,Android,Purchase,2405,6,1,0
+TXN100891,2026-08-23 06:26:00,6087.62,Restaurants,Mombasa,Bank Transfer,Android,Purchase,2814,1,1,0
+TXN101076,2026-08-23 19:07:00,794.31,Groceries,Kisumu,Debit Card,Android,Withdrawal,1829,8,1,0
+TXN101275,2026-08-24 09:00:00,965.68,Groceries,Nairobi,Debit Card,Windows,Transfer,373,5,1,0
+TXN101196,2026-08-24 10:46:00,2758.51,Restaurants,Nairobi,Debit Card,Mac,Transfer,2182,3,0,0
+TXN100429,2026-08-25 02:01:00,712.9,Groceries,Mombasa,Mobile Money,iOS,Transfer,2524,4,0,0
+TXN100211,2026-08-25 13:46:00,12824.09,Electronics,Nairobi,Mobile Money,Mac,Purchase,733,5,0,0
+TXN100176,2026-08-25 15:06:00,629.73,Restaurants,Thika,Credit Card,iOS,Purchase,807,2,2,0
+TXN100014,2026-08-25 18:25:00,841.75,Electronics,Thika,Debit Card,Unknown,Purchase,3802,11,1,0
+TXN101331,2026-08-25 19:42:00,3286.27,Restaurants,Thika,Mobile Money,Mac,Purchase,254,6,0,0
+TXN100773,2026-08-25 20:39:00,3476.57,Clothing,Nairobi,Debit Card,Android,Bill Payment,844,6,2,0
+TXN100235,2026-08-26 10:08:00,1953.45,Cash Withdrawal,Nairobi,Mobile Money,Mac,Withdrawal,469,3,1,0
+TXN100394,2026-08-26 13:49:00,2615.37,Groceries,Nairobi,Mobile Money,iOS,Bill Payment,1290,0,1,0
+TXN101207,2026-08-26 19:54:00,722.15,Travel,Mombasa,Bank Transfer,Unknown,Purchase,1860,8,2,0
+TXN100726,2026-08-27 00:06:00,1891.37,Restaurants,Kisumu,Debit Card,Android,Purchase,2399,5,2,0
+TXN100224,2026-08-27 03:12:00,1653.48,Restaurants,Nairobi,Debit Card,iOS,Transfer,2904,11,0,0
+TXN100696,2026-08-27 05:06:00,1730.36,Cash Withdrawal,Nairobi,Bank Transfer,Windows,Purchase,2692,2,1,0
+TXN100173,2026-08-27 09:05:00,583.99,Groceries,Thika,Debit Card,Android,Transfer,2234,2,2,0
+TXN100792,2026-08-27 10:52:00,875.7,Groceries,Kisumu,Debit Card,iOS,Transfer,448,6,1,0
+TXN101118,2026-08-27 16:05:00,2679.89,Online Services,Mombasa,Mobile Money,Android,Purchase,842,8,2,0
+TXN100460,2026-08-27 16:42:00,527.48,Travel,Thika,Mobile Money,Android,Purchase,1638,7,2,0
+TXN100680,2026-08-27 17:27:00,8544.54,Restaurants,Nakuru,Debit Card,Windows,Purchase,2013,3,2,0
+TXN101136,2026-08-28 05:35:00,295.15,Travel,Nairobi,Mobile Money,Android,Purchase,183,4,0,0
+TXN100675,2026-08-28 11:40:00,251.57,Restaurants,Mombasa,Credit Card,Android,Purchase,3497,9,1,0
+TXN100317,2026-08-28 21:47:00,3723.49,Online Services,Nakuru,Mobile Money,Android,Purchase,3039,6,1,0
+TXN100712,2026-08-29 03:46:00,3085.46,Electronics,Eldoret,Debit Card,Windows,Transfer,3754,11,2,0
+TXN100730,2026-08-29 12:10:00,1563.71,Groceries,Thika,Bank Transfer,Mac,Transfer,3139,10,1,0
+TXN100759,2026-08-29 19:06:00,1959.21,Groceries,Mombasa,Mobile Money,Android,Bill Payment,3896,2,1,0
+TXN100316,2026-08-29 23:56:00,5898.25,Online Services,Nakuru,Bank Transfer,Windows,Purchase,2524,5,0,0
+TXN100736,2026-08-30 01:50:00,2017.74,Fuel,Nairobi,Debit Card,Android,Transfer,15,14,2,1
+TXN101032,2026-08-30 03:45:00,10999.03,Cash Withdrawal,Nairobi,Debit Card,iOS,Purchase,1210,7,1,0
+TXN101217,2026-08-30 16:42:00,1566.12,Cash Withdrawal,Eldoret,Mobile Money,iOS,Purchase,1295,9,0,0
+TXN101008,2026-08-31 00:27:00,824.08,Restaurants,Nakuru,Debit Card,iOS,Purchase,1555,3,0,0
+TXN101231,2026-08-31 03:19:00,753.99,Online Services,Mombasa,Mobile Money,Android,Purchase,262,1,1,0
+TXN100885,2026-08-31 10:11:00,2434.44,Groceries,Nairobi,Bank Transfer,Windows,Withdrawal,1187,6,1,0
+TXN101348,2026-08-31 10:49:00,1631.82,Fuel,Mombasa,Debit Card,Unknown,Transfer,191,4,0,0
+TXN100661,2026-08-31 12:21:00,17493.44,Groceries,Nairobi,Debit Card,Android,Purchase,407,8,6,1
+TXN100012,2026-08-31 19:09:00,1443.73,Clothing,Kisumu,Mobile Money,Android,Purchase,1357,6,0,0
+TXN100556,2026-08-31 21:13:00,373.6,Electronics,Nairobi,Bank Transfer,iOS,Withdrawal,2935,1,0,0
+TXN100376,2026-09-01 02:00:00,177.62,Groceries,Nairobi,Debit Card,Windows,Withdrawal,1618,6,1,0
+TXN101001,2026-09-01 02:42:00,1078.82,Online Services,Eldoret,Debit Card,iOS,Transfer,1597,3,1,0
+TXN100214,2026-09-01 04:24:00,26875.56,Groceries,Unknown,Debit Card,Android,Withdrawal,182,19,4,1
+TXN100630,2026-09-01 04:36:00,7795.96,Clothing,Mombasa,Mobile Money,Windows,Transfer,2281,7,2,0
+TXN100756,2026-09-01 08:55:00,964.34,Groceries,Eldoret,Mobile Money,Android,Bill Payment,2098,3,1,0
+TXN100804,2026-09-01 14:45:00,901.55,Groceries,Eldoret,Debit Card,iOS,Bill Payment,1849,11,1,0
+TXN100738,2026-09-01 14:47:00,498.69,Fuel,Nairobi,Credit Card,Android,Withdrawal,88,4,1,0
+TXN100470,2026-09-01 15:32:00,4033.1,Clothing,Unknown,Debit Card,iOS,Transfer,1687,3,1,0
+TXN100431,2026-09-01 20:45:00,852.74,Groceries,Nairobi,Mobile Money,Mac,Bill Payment,1776,8,1,0
+TXN100602,2026-09-01 21:13:00,885.36,Online Services,Nairobi,Bank Transfer,Windows,Withdrawal,2348,11,2,0
+TXN101448,2026-09-01 22:51:00,1638.98,Cash Withdrawal,Nakuru,Debit Card,Android,Purchase,508,2,2,0
+TXN101281,2026-09-02 00:17:00,1932.26,Online Services,Nairobi,Debit Card,Windows,Transfer,1304,3,1,0
+TXN101280,2026-09-02 03:43:00,2693.5,Groceries,Nairobi,Bank Transfer,Android,Withdrawal,1193,8,1,0
+TXN101393,2026-09-02 23:09:00,1634.36,Clothing,Nairobi,Credit Card,Android,Purchase,3211,0,1,0
+TXN101035,2026-09-03 02:07:00,1630.86,Fuel,Kisumu,Mobile Money,Android,Purchase,3735,6,2,0
+TXN100058,2026-09-03 07:32:00,2292.68,Groceries,Eldoret,Mobile Money,Android,Transfer,451,8,2,0
+TXN101138,2026-09-03 09:50:00,4538.52,Electronics,Nakuru,Mobile Money,iOS,Purchase,1632,5,2,0
+TXN100061,2026-09-03 18:30:00,3119.65,Groceries,Nairobi,Bank Transfer,Windows,Purchase,2630,7,0,0
+TXN100877,2026-09-03 21:53:00,205.9,Restaurants,Mombasa,Mobile Money,Android,Transfer,3822,4,1,0
+TXN100511,2026-09-04 04:25:00,2112.28,Online Services,Kisumu,Debit Card,iOS,Transfer,948,10,0,0
+TXN100390,2026-09-04 10:10:00,11328.28,Groceries,Nairobi,Mobile Money,Android,Bill Payment,3612,11,2,0
+TXN100377,2026-09-04 10:34:00,1087.05,Groceries,Nairobi,Mobile Money,Android,Purchase,1271,3,0,0
+TXN100359,2026-09-05 00:58:00,1504.69,Fuel,Nairobi,Mobile Money,Android,Withdrawal,1171,1,1,0
+TXN100462,2026-09-05 02:42:00,2574.12,Online Services,Nairobi,Debit Card,Mac,Purchase,928,6,0,0
+TXN100894,2026-09-05 07:26:00,3113.65,Fuel,Nairobi,Mobile Money,Android,Transfer,895,8,1,0
+TXN101233,2026-09-05 11:52:00,2580.8,Online Services,Nakuru,Debit Card,Mac,Transfer,3174,1,1,0
+TXN101377,2026-09-06 03:32:00,1736.22,Cash Withdrawal,Nairobi,Bank Transfer,iOS,Transfer,335,6,1,0
+TXN101064,2026-09-06 12:22:00,4558.83,Groceries,Kisumu,Mobile Money,Android,Withdrawal,2066,10,1,0
+TXN100492,2026-09-06 14:33:00,2670.03,Groceries,Unknown,Credit Card,Android,Purchase,173,3,2,0
+TXN101097,2026-09-07 06:12:00,3358.49,Clothing,Eldoret,Debit Card,iOS,Purchase,2200,8,2,0
+TXN101072,2026-09-07 15:41:00,1224.85,Groceries,Nairobi,Credit Card,Windows,Purchase,965,7,0,0
+TXN100246,2026-09-07 23:18:00,4972.75,Groceries,Nairobi,Bank Transfer,Mac,Bill Payment,2122,5,2,0
+TXN100041,2026-09-08 04:03:00,859.22,Fuel,Mombasa,Mobile Money,Android,Purchase,1883,11,1,0
+TXN100233,2026-09-08 07:28:00,4164.31,Clothing,Mombasa,Mobile Money,iOS,Transfer,2762,3,2,0
+TXN101300,2026-09-08 16:24:00,7949.19,Cash Withdrawal,Nairobi,Mobile Money,Android,Transfer,144,17,7,1
+TXN100050,2026-09-08 18:24:00,1287.27,Clothing,Mombasa,Debit Card,Android,Purchase,3880,2,1,0
+TXN100013,2026-09-09 04:13:00,1752.01,Online Services,Unknown,Mobile Money,Windows,Purchase,1124,6,2,0
+TXN101203,2026-09-09 06:32:00,25506.01,Restaurants,Mombasa,Debit Card,Android,Transfer,486,19,3,1
+TXN100741,2026-09-09 15:15:00,261.25,Restaurants,Nairobi,Mobile Money,Android,Purchase,3171,4,2,0
+TXN101274,2026-09-09 16:31:00,1119.45,Fuel,Thika,Debit Card,Android,Purchase,3952,7,1,0
+TXN101133,2026-09-09 18:11:00,820.69,Restaurants,Nairobi,Debit Card,Android,Withdrawal,732,4,0,0
+TXN100713,2026-09-10 02:16:00,863.31,Electronics,Nairobi,Mobile Money,Android,Transfer,2227,7,0,0
+TXN100206,2026-09-10 04:41:00,421.73,Online Services,Nairobi,Mobile Money,Windows,Purchase,1002,1,0,0
+TXN100127,2026-09-10 10:47:00,1990.93,Travel,Nairobi,Mobile Money,Windows,Purchase,3423,9,0,0
+TXN100488,2026-09-10 11:57:00,881.44,Travel,Kisumu,Bank Transfer,Unknown,Bill Payment,68,3,1,0
+TXN100422,2026-09-10 20:12:00,699.25,Cash Withdrawal,Nairobi,Credit Card,Android,Purchase,3053,5,1,0
+TXN100656,2026-09-10 20:57:00,9368.28,Restaurants,Nairobi,Mobile Money,Android,Purchase,115,30,5,1
+TXN100088,2026-09-11 09:19:00,7435.66,Groceries,Nakuru,Mobile Money,Android,Transfer,3901,3,0,0
+TXN101147,2026-09-11 15:31:00,2796.21,Cash Withdrawal,Mombasa,Mobile Money,Mac,Purchase,2603,7,0,0
+TXN100319,2026-09-11 15:41:00,1643.21,Clothing,Eldoret,Mobile Money,Android,Transfer,3338,0,1,0
+TXN100910,2026-09-12 04:24:00,1777.48,Groceries,Nairobi,Mobile Money,Android,Bill Payment,417,2,2,0
+TXN100644,2026-09-12 04:41:00,1016.09,Online Services,Mombasa,Debit Card,Android,Purchase,1883,3,2,0
+TXN101060,2026-09-12 07:08:00,1905.11,Online Services,Nairobi,Debit Card,Android,Purchase,703,10,2,0
+TXN100172,2026-09-12 14:41:00,1078.56,Electronics,Nairobi,Bank Transfer,Android,Bill Payment,256,10,2,0
+TXN100369,2026-09-12 18:20:00,248.89,Travel,Eldoret,Credit Card,Android,Purchase,1698,2,2,0
+TXN101057,2026-09-12 19:04:00,3382.01,Clothing,Nairobi,Mobile Money,Windows,Withdrawal,3966,0,2,0
+TXN100863,2026-09-12 19:05:00,1348.37,Clothing,Nairobi,Credit Card,Android,Purchase,3493,11,2,0
+TXN101277,2026-09-13 07:52:00,2637.04,Electronics,Nakuru,Debit Card,iOS,Bill Payment,1093,8,2,0
+TXN100001,2026-09-13 09:43:00,766.78,Clothing,Nairobi,Debit Card,Mac,Transfer,3321,7,0,0
+TXN100733,2026-09-13 12:37:00,2255.82,Online Services,Eldoret,Mobile Money,Windows,Purchase,1390,11,1,0
+TXN101338,2026-09-13 20:16:00,401.94,Online Services,Nairobi,Credit Card,Mac,Transfer,2806,6,2,0
+TXN100835,2026-09-14 08:00:00,2233.64,Clothing,Nairobi,Mobile Money,Android,Purchase,2244,10,1,0
+TXN101241,2026-09-14 12:33:00,1050.08,Restaurants,Nairobi,Mobile Money,Mac,Purchase,3116,9,2,0
+TXN100401,2026-09-14 13:02:00,1891.83,Clothing,Nairobi,Bank Transfer,iOS,Purchase,1495,10,2,0
+TXN101468,2026-09-14 13:56:00,2077.77,Restaurants,Mombasa,Debit Card,Android,Purchase,130,32,5,1
+TXN100814,2026-09-14 17:40:00,1767.99,Restaurants,Nairobi,Mobile Money,Android,Withdrawal,540,0,0,0
+TXN100049,2026-09-14 20:47:00,4936.66,Clothing,Nairobi,Debit Card,Android,Purchase,2498,2,2,0
+TXN100209,2026-09-14 23:42:00,458.44,Online Services,Nairobi,Debit Card,Unknown,Purchase,285,2,1,0
+TXN100601,2026-09-15 01:39:00,4153.56,Online Services,Unknown,Debit Card,Android,Purchase,1128,3,0,0
+TXN100597,2026-09-15 05:27:00,933.95,Travel,Nairobi,Mobile Money,Android,Transfer,3588,3,2,0
+TXN101440,2026-09-15 06:00:00,1401.41,Clothing,Unknown,Debit Card,Android,Purchase,283,9,0,0
+TXN101312,2026-09-15 06:30:00,492.84,Travel,Nairobi,Credit Card,Mac,Withdrawal,2426,3,1,0
+TXN100765,2026-09-15 11:59:00,2585.63,Groceries,Nairobi,Debit Card,Android,Purchase,1576,4,1,0
+TXN100106,2026-09-15 12:29:00,806.74,Restaurants,Nakuru,Mobile Money,iOS,Purchase,413,9,0,0
+TXN101497,2026-09-15 14:12:00,604.26,Restaurants,Nairobi,Debit Card,Android,Purchase,1365,7,0,0
+TXN100111,2026-09-15 15:22:00,1262.52,Online Services,Thika,Mobile Money,Android,Purchase,682,9,0,0
+TXN100805,2026-09-15 19:50:00,6382.63,Electronics,Mombasa,Mobile Money,Android,Purchase,3776,9,2,0
+TXN100024,2026-09-15 22:00:00,1501.68,Groceries,Unknown,Mobile Money,Android,Bill Payment,891,4,0,0
+TXN101211,2026-09-16 01:28:00,2503.37,Groceries,Nairobi,Credit Card,Android,Purchase,1964,7,2,0
+TXN100689,2026-09-16 06:22:00,7337.85,Groceries,Mombasa,Debit Card,Mac,Purchase,114,11,7,1
+TXN100277,2026-09-16 07:15:00,1318.48,Cash Withdrawal,Mombasa,Mobile Money,Mac,Purchase,1561,8,1,0
+TXN101415,2026-09-16 15:53:00,2690.99,Restaurants,Nairobi,Debit Card,Windows,Bill Payment,2986,5,2,0
+TXN100159,2026-09-16 16:28:00,2288.36,Cash Withdrawal,Nairobi,Credit Card,iOS,Purchase,1353,7,0,0
+TXN100917,2026-09-16 17:55:00,697.62,Groceries,Eldoret,Mobile Money,Android,Purchase,1925,11,1,0
+TXN100612,2026-09-16 18:22:00,1697.54,Fuel,Nairobi,Mobile Money,Mac,Bill Payment,3377,1,2,0
+TXN100475,2026-09-16 23:19:00,1059.71,Fuel,Nairobi,Mobile Money,Android,Withdrawal,2780,4,2,0
+TXN100954,2026-09-17 05:47:00,1851.35,Groceries,Nakuru,Bank Transfer,Android,Transfer,1940,5,2,0
+TXN100724,2026-09-17 08:46:00,696.94,Restaurants,Nairobi,Mobile Money,Android,Transfer,1967,1,0,0
+TXN100015,2026-09-17 09:37:00,787.15,Fuel,Nakuru,Mobile Money,iOS,Transfer,2647,3,0,0
+TXN100248,2026-09-17 16:08:00,19772.93,Online Services,Nairobi,Mobile Money,Windows,Bill Payment,219,5,3,1
+TXN100105,2026-09-17 16:26:00,175.67,Fuel,Nairobi,Mobile Money,Android,Purchase,1244,2,1,0
+TXN100989,2026-09-17 20:27:00,988.33,Clothing,Mombasa,Mobile Money,Android,Transfer,2983,0,0,0
+TXN101429,2026-09-17 21:42:00,17460.91,Fuel,Mombasa,Mobile Money,Android,Bill Payment,450,29,1,1
+TXN100212,2026-09-18 08:55:00,1091.83,Clothing,Nakuru,Bank Transfer,iOS,Purchase,863,1,0,0
+TXN101460,2026-09-18 18:01:00,10030.62,Restaurants,Nairobi,Mobile Money,Android,Purchase,432,27,4,1
+TXN101413,2026-09-19 08:26:00,3216.51,Online Services,Kisumu,Debit Card,iOS,Purchase,745,7,2,0
+TXN100558,2026-09-19 13:47:00,5910.38,Cash Withdrawal,Nairobi,Mobile Money,Windows,Bill Payment,2108,1,2,0
+TXN100638,2026-09-19 14:35:00,1676.87,Electronics,Thika,Debit Card,iOS,Purchase,883,4,1,0
+TXN100260,2026-09-19 20:23:00,4979.56,Cash Withdrawal,Nakuru,Mobile Money,Windows,Bill Payment,97,11,2,0
+TXN101253,2026-09-19 21:57:00,347.7,Cash Withdrawal,Unknown,Mobile Money,Android,Purchase,3665,11,0,0
+TXN101132,2026-09-20 03:59:00,649.12,Travel,Nairobi,Mobile Money,Android,Purchase,137,5,2,0
+TXN100134,2026-09-20 07:42:00,5521.66,Groceries,Thika,Debit Card,Android,Purchase,226,7,0,0
+TXN100691,2026-09-20 09:18:00,4860.04,Groceries,Thika,Debit Card,Android,Bill Payment,3029,7,0,0
+TXN100744,2026-09-20 10:09:00,1783.1,Groceries,Unknown,Mobile Money,Mac,Transfer,2844,8,0,0
+TXN100070,2026-09-20 13:47:00,1126.03,Fuel,Nairobi,Debit Card,Windows,Transfer,3557,9,1,0
+TXN100483,2026-09-20 22:47:00,12118.01,Groceries,Nairobi,Bank Transfer,iOS,Purchase,2022,8,2,0
+TXN100104,2026-09-20 22:59:00,3772.45,Clothing,Unknown,Debit Card,Android,Bill Payment,2308,8,2,0
+TXN100715,2026-09-21 18:01:00,783.03,Restaurants,Unknown,Mobile Money,Mac,Purchase,2341,11,1,0
+TXN101011,2026-09-21 22:58:00,1015.6,Fuel,Nairobi,Mobile Money,Android,Purchase,2014,0,2,0
+TXN100590,2026-09-22 05:30:00,1123.75,Restaurants,Eldoret,Mobile Money,Unknown,Withdrawal,833,1,2,0
+TXN101283,2026-09-22 06:54:00,8229.32,Groceries,Mombasa,Bank Transfer,Android,Purchase,3514,1,0,0
+TXN100685,2026-09-22 07:00:00,13005.4,Online Services,Unknown,Bank Transfer,Android,Bill Payment,152,29,6,1
+TXN100859,2026-09-22 07:38:00,562.03,Groceries,Nairobi,Credit Card,iOS,Transfer,185,2,1,0
+TXN100851,2026-09-22 11:44:00,919.74,Travel,Nairobi,Mobile Money,Android,Purchase,2322,7,1,0
+TXN101086,2026-09-22 12:54:00,533.16,Travel,Nairobi,Mobile Money,iOS,Withdrawal,3366,1,2,0
+TXN100595,2026-09-22 16:02:00,2400.48,Restaurants,Nairobi,Mobile Money,Android,Withdrawal,3580,11,1,0
+TXN101259,2026-09-22 16:18:00,758.64,Restaurants,Nairobi,Credit Card,Android,Transfer,3532,7,0,0
+TXN101198,2026-09-22 21:52:00,2125.9,Groceries,Nairobi,Debit Card,Windows,Purchase,3877,2,2,0
+TXN100550,2026-09-23 00:33:00,1303.03,Restaurants,Nairobi,Mobile Money,Windows,Purchase,3331,0,0,0
+TXN100427,2026-09-23 08:39:00,1263.12,Travel,Eldoret,Credit Card,Mac,Transfer,622,9,2,0
+TXN100471,2026-09-23 10:32:00,2740.77,Restaurants,Kisumu,Mobile Money,iOS,Purchase,390,7,2,0
+TXN100653,2026-09-23 10:46:00,471.14,Groceries,Nairobi,Debit Card,Android,Purchase,2768,4,0,0
+TXN100091,2026-09-23 13:44:00,6102.27,Groceries,Nairobi,Bank Transfer,Android,Withdrawal,2455,3,2,0
+TXN100102,2026-09-23 14:48:00,1356.2,Online Services,Thika,Mobile Money,Android,Purchase,3517,5,1,0
+TXN101333,2026-09-24 10:51:00,1564.29,Online Services,Nairobi,Bank Transfer,Android,Bill Payment,295,6,1,0
+TXN100290,2026-09-24 12:10:00,2081.67,Electronics,Thika,Debit Card,Android,Purchase,2560,6,0,0
+TXN100335,2026-09-24 17:21:00,1876.97,Fuel,Mombasa,Mobile Money,Android,Withdrawal,2530,1,2,0
+TXN101000,2026-09-24 17:44:00,3209.66,Groceries,Nairobi,Debit Card,iOS,Purchase,403,5,2,0
+TXN100836,2026-09-24 18:07:00,751.92,Restaurants,Unknown,Credit Card,iOS,Transfer,3365,10,0,0
+TXN100226,2026-09-24 20:35:00,3202.11,Groceries,Nairobi,Debit Card,Android,Bill Payment,1318,8,1,0
+TXN101218,2026-09-25 01:00:00,2077.72,Restaurants,Nairobi,Debit Card,Android,Transfer,659,2,1,0
+TXN100884,2026-09-26 09:33:00,6478.61,Online Services,Nairobi,Mobile Money,iOS,Purchase,378,33,7,1
+TXN100165,2026-09-26 15:02:00,37499.74,Electronics,Unknown,Bank Transfer,Android,Purchase,351,23,2,1
+TXN101425,2026-09-26 19:56:00,5764.51,Groceries,Nairobi,Bank Transfer,Android,Bill Payment,427,3,2,0
+TXN100513,2026-09-27 11:13:00,3546.85,Restaurants,Nairobi,Debit Card,Android,Transfer,214,14,5,1
+TXN100740,2026-09-27 15:32:00,2171.5,Online Services,Thika,Debit Card,Android,Purchase,1722,11,1,0
+TXN100866,2026-09-28 12:48:00,120.05,Groceries,Nairobi,Mobile Money,Android,Purchase,3692,2,0,0
+TXN100848,2026-09-28 14:14:00,1837.49,Fuel,Nairobi,Mobile Money,Windows,Transfer,1428,8,1,0
+TXN101230,2026-09-29 02:02:00,2925.1,Fuel,Mombasa,Mobile Money,iOS,Purchase,1265,8,1,0
+TXN100148,2026-09-29 03:39:00,3416.63,Groceries,Unknown,Mobile Money,Android,Purchase,3988,5,2,0
+TXN101024,2026-09-29 05:20:00,2018.35,Clothing,Nakuru,Mobile Money,Android,Purchase,258,6,0,0
+TXN101263,2026-09-29 10:51:00,1080.42,Online Services,Nairobi,Credit Card,Windows,Purchase,3037,7,2,0
+TXN100027,2026-09-29 12:16:00,2800.41,Clothing,Nakuru,Credit Card,Android,Purchase,2642,2,2,0
+TXN100523,2026-09-30 03:20:00,593.71,Groceries,Nairobi,Credit Card,Android,Purchase,3234,7,1,0
+TXN100793,2026-09-30 09:09:00,717.42,Online Services,Nakuru,Debit Card,Unknown,Purchase,1202,4,2,0
+TXN100432,2026-09-30 13:33:00,2202.41,Restaurants,Thika,Mobile Money,Android,Purchase,2419,10,1,0
+TXN100604,2026-09-30 14:21:00,1650.3,Groceries,Thika,Mobile Money,iOS,Withdrawal,3842,8,0,0
+TXN100301,2026-09-30 16:13:00,3501.46,Travel,Nairobi,Mobile Money,Android,Purchase,3969,3,1,0
+TXN101039,2026-09-30 23:12:00,1570.91,Online Services,Nakuru,Credit Card,Android,Bill Payment,153,7,2,0
+TXN100037,2026-10-01 02:50:00,6080.13,Groceries,Nairobi,Mobile Money,Android,Bill Payment,525,9,0,0
+TXN100552,2026-10-01 07:29:00,2465.2,Groceries,Unknown,Debit Card,Android,Purchase,2345,8,1,0
+TXN100481,2026-10-01 17:04:00,1749.93,Travel,Nairobi,Mobile Money,Android,Transfer,3868,6,1,0
+TXN100333,2026-10-01 19:56:00,2712.73,Groceries,Nairobi,Debit Card,Android,Purchase,2405,9,1,0
+TXN100544,2026-10-02 05:28:00,1975.97,Groceries,Thika,Debit Card,Unknown,Purchase,3816,1,1,0
+TXN100387,2026-10-02 06:24:00,380.39,Cash Withdrawal,Kisumu,Credit Card,Android,Purchase,1365,0,1,0
+TXN100089,2026-10-02 15:29:00,1076.06,Travel,Nakuru,Mobile Money,Android,Bill Payment,2841,5,2,0
+TXN100083,2026-10-02 18:48:00,5161.22,Electronics,Unknown,Credit Card,Android,Purchase,354,0,1,0
+TXN100100,2026-10-02 19:16:00,1247.33,Clothing,Nairobi,Debit Card,Unknown,Transfer,1209,7,1,0
+TXN100581,2026-10-03 00:59:00,188.99,Clothing,Unknown,Mobile Money,Windows,Transfer,526,10,1,0
+TXN100610,2026-10-03 02:53:00,2158.9,Restaurants,Nairobi,Bank Transfer,Unknown,Transfer,819,10,0,0
+TXN101096,2026-10-03 16:48:00,2203.23,Restaurants,Nairobi,Mobile Money,iOS,Purchase,1402,7,1,0
+TXN101079,2026-10-03 23:31:00,1680.47,Groceries,Unknown,Debit Card,Android,Bill Payment,1630,7,0,0
+TXN100815,2026-10-04 04:13:00,3682.82,Groceries,Nairobi,Mobile Money,iOS,Purchase,3234,7,0,0
+TXN100588,2026-10-04 06:04:00,1464.35,Electronics,Mombasa,Mobile Money,Android,Purchase,3273,6,1,0
+TXN101015,2026-10-04 08:04:00,6574.55,Online Services,Thika,Mobile Money,Windows,Purchase,1379,8,1,0
+TXN100867,2026-10-04 12:48:00,1904.66,Groceries,Nairobi,Debit Card,Android,Purchase,3840,1,1,0
+TXN101085,2026-10-04 21:25:00,435.63,Groceries,Unknown,Mobile Money,iOS,Transfer,122,2,0,0
+TXN100018,2026-10-05 02:48:00,2409.09,Restaurants,Nairobi,Mobile Money,iOS,Purchase,2828,7,1,0
+TXN100962,2026-10-05 05:42:00,16306.46,Cash Withdrawal,Nairobi,Mobile Money,Android,Withdrawal,5,30,2,1
+TXN101124,2026-10-05 09:23:00,3116.2,Online Services,Thika,Mobile Money,Android,Purchase,1903,0,0,0
+TXN100458,2026-10-05 11:05:00,4002.04,Online Services,Nairobi,Mobile Money,Unknown,Transfer,2783,2,2,0
+TXN100512,2026-10-05 11:34:00,2619.65,Restaurants,Mombasa,Debit Card,Mac,Bill Payment,3710,5,0,0
+TXN101499,2026-10-05 14:20:00,1357.38,Restaurants,Thika,Mobile Money,Android,Transfer,1854,4,0,0
+TXN100092,2026-10-05 18:11:00,1189.67,Cash Withdrawal,Kisumu,Credit Card,Android,Purchase,2460,1,0,0
+TXN101023,2026-10-05 20:35:00,1208.19,Restaurants,Nairobi,Debit Card,Windows,Bill Payment,61,1,1,0
+TXN101092,2026-10-06 04:08:00,3050.61,Groceries,Nairobi,Debit Card,iOS,Purchase,590,2,1,0
+TXN100589,2026-10-06 09:06:00,2325.69,Electronics,Kisumu,Mobile Money,Android,Bill Payment,3643,3,1,0
+TXN101125,2026-10-06 09:13:00,941.19,Electronics,Kisumu,Bank Transfer,Android,Purchase,3898,2,0,0
+TXN101143,2026-10-06 16:16:00,621.24,Cash Withdrawal,Nairobi,Debit Card,iOS,Purchase,1482,6,2,0
+TXN100722,2026-10-06 20:45:00,488.59,Groceries,Nairobi,Mobile Money,Android,Purchase,1944,5,2,0
+TXN100360,2026-10-07 01:29:00,2014.65,Groceries,Nairobi,Mobile Money,Android,Withdrawal,683,2,0,0
+TXN100864,2026-10-07 05:19:00,2504.96,Clothing,Nairobi,Debit Card,Unknown,Purchase,2616,6,2,0
+TXN100774,2026-10-07 06:59:00,919.11,Groceries,Mombasa,Bank Transfer,Mac,Transfer,2426,9,2,0
+TXN100476,2026-10-07 12:04:00,2317.97,Clothing,Kisumu,Mobile Money,Android,Purchase,1466,4,0,0
+TXN101162,2026-10-07 19:58:00,2882.3,Clothing,Unknown,Debit Card,Unknown,Purchase,2407,6,0,0
+TXN100649,2026-10-08 00:35:00,2543.35,Cash Withdrawal,Nairobi,Mobile Money,Android,Purchase,2249,3,1,0
+TXN100855,2026-10-08 07:19:00,6503.2,Groceries,Unknown,Mobile Money,Android,Purchase,2718,4,0,0
+TXN100296,2026-10-08 10:14:00,3865.75,Electronics,Nairobi,Debit Card,Android,Purchase,2672,11,0,0
+TXN101006,2026-10-08 13:47:00,2342.23,Cash Withdrawal,Kisumu,Mobile Money,Android,Transfer,2858,0,2,0
+TXN101157,2026-10-08 14:10:00,946.54,Online Services,Thika,Bank Transfer,Android,Purchase,232,3,1,0
+TXN100779,2026-10-08 16:13:00,2277.67,Fuel,Thika,Debit Card,Android,Transfer,3367,9,1,0
+TXN100559,2026-10-08 20:57:00,21693.72,Restaurants,Mombasa,Debit Card,Windows,Purchase,182,31,5,1
+TXN100881,2026-10-08 20:57:00,3232.47,Fuel,Nairobi,Debit Card,Unknown,Purchase,1680,3,0,0
+TXN101464,2026-10-09 03:43:00,757.94,Online Services,Nairobi,Bank Transfer,Android,Purchase,901,0,1,0
+TXN101149,2026-10-09 03:57:00,1670.48,Groceries,Nakuru,Mobile Money,iOS,Transfer,3218,2,0,0
+TXN101309,2026-10-09 10:01:00,2114.84,Online Services,Nairobi,Debit Card,Windows,Purchase,1459,11,2,0
+TXN101313,2026-10-09 14:29:00,6790.41,Online Services,Nakuru,Debit Card,Android,Transfer,897,6,2,0
+TXN100145,2026-10-09 14:57:00,224.97,Clothing,Nakuru,Mobile Money,iOS,Purchase,3050,11,0,0
+TXN101126,2026-10-09 20:38:00,1113.51,Electronics,Kisumu,Mobile Money,Mac,Withdrawal,194,0,2,0
+TXN100642,2026-10-09 21:11:00,1527.0,Electronics,Nairobi,Mobile Money,Android,Purchase,1888,1,1,0
+TXN100834,2026-10-09 22:25:00,1625.28,Cash Withdrawal,Mombasa,Mobile Money,Android,Bill Payment,119,2,2,0
+TXN101400,2026-10-10 00:32:00,775.81,Fuel,Nairobi,Credit Card,Android,Purchase,3633,3,1,0
+TXN100124,2026-10-10 04:14:00,1236.83,Restaurants,Thika,Credit Card,Android,Transfer,737,8,1,0
+TXN100150,2026-10-10 08:54:00,2703.87,Groceries,Nairobi,Mobile Money,Android,Purchase,2185,6,2,0
+TXN101346,2026-10-10 08:56:00,3527.1,Fuel,Nakuru,Bank Transfer,iOS,Bill Payment,1164,3,0,0
+TXN101041,2026-10-10 15:51:00,1487.48,Fuel,Nairobi,Debit Card,Android,Bill Payment,1541,0,2,0
+TXN100231,2026-10-10 16:23:00,3108.71,Electronics,Eldoret,Debit Card,Android,Purchase,45,0,0,0
+TXN100609,2026-10-10 23:58:00,216.73,Electronics,Nairobi,Credit Card,Android,Bill Payment,1318,10,1,0
+TXN101291,2026-10-11 04:21:00,1546.96,Fuel,Mombasa,Mobile Money,Android,Transfer,1727,10,2,0
+TXN100036,2026-10-11 05:40:00,1080.5,Groceries,Thika,Bank Transfer,Android,Purchase,3586,7,2,0
+TXN100005,2026-10-11 08:05:00,1343.04,Online Services,Mombasa,Mobile Money,Windows,Transfer,3940,8,0,0
+TXN101246,2026-10-11 17:50:00,5309.75,Restaurants,Mombasa,Debit Card,Android,Bill Payment,644,4,2,0
+TXN100667,2026-10-12 00:53:00,1404.88,Cash Withdrawal,Nakuru,Mobile Money,Unknown,Withdrawal,1840,4,1,0
+TXN101418,2026-10-12 02:51:00,896.39,Groceries,Nairobi,Debit Card,iOS,Transfer,3990,1,0,0
+TXN101485,2026-10-12 17:05:00,1987.48,Groceries,Thika,Mobile Money,Android,Transfer,2888,5,0,0
+TXN100828,2026-10-12 22:28:00,4643.14,Electronics,Unknown,Bank Transfer,Android,Transfer,192,21,7,1
+TXN100426,2026-10-13 05:22:00,3860.51,Fuel,Mombasa,Mobile Money,Unknown,Purchase,1019,11,2,0
+TXN101279,2026-10-13 14:24:00,892.88,Travel,Nakuru,Mobile Money,Windows,Purchase,1316,7,0,0
+TXN101324,2026-10-13 21:25:00,1138.7,Electronics,Nairobi,Mobile Money,iOS,Purchase,2616,10,0,0
+TXN101213,2026-10-14 01:04:00,648.68,Restaurants,Nairobi,Debit Card,Android,Withdrawal,3356,4,0,0
+TXN100503,2026-10-14 06:31:00,9917.62,Restaurants,Nairobi,Mobile Money,Android,Purchase,1388,3,2,0
+TXN100491,2026-10-14 08:29:00,3290.01,Electronics,Thika,Credit Card,Android,Transfer,3986,8,0,0
+TXN101022,2026-10-14 14:40:00,1566.78,Travel,Nairobi,Credit Card,Android,Purchase,3003,6,2,0
+TXN100920,2026-10-15 23:43:00,639.01,Groceries,Mombasa,Debit Card,Android,Transfer,2490,5,1,0
+TXN101407,2026-10-16 12:34:00,1184.51,Online Services,Thika,Bank Transfer,Android,Purchase,2557,6,1,0
+TXN100395,2026-10-16 14:31:00,365.07,Online Services,Nairobi,Credit Card,Windows,Purchase,2436,0,2,0
+TXN100557,2026-10-16 18:02:00,4229.92,Online Services,Unknown,Debit Card,Android,Transfer,1465,8,1,0
+TXN101244,2026-10-16 18:02:00,1426.47,Cash Withdrawal,Unknown,Debit Card,Android,Purchase,958,6,1,0
+TXN100780,2026-10-17 17:14:00,1965.19,Cash Withdrawal,Unknown,Debit Card,Android,Transfer,2271,3,0,0
+TXN101200,2026-10-18 01:51:00,14172.85,Cash Withdrawal,Nairobi,Debit Card,iOS,Purchase,65,5,4,1
+TXN100811,2026-10-18 03:15:00,1416.66,Cash Withdrawal,Mombasa,Mobile Money,Unknown,Purchase,2410,1,2,0
+TXN101370,2026-10-18 15:17:00,1089.59,Electronics,Mombasa,Mobile Money,iOS,Withdrawal,3898,3,1,0
+TXN101140,2026-10-18 18:59:00,1918.59,Online Services,Eldoret,Mobile Money,Android,Withdrawal,3431,1,2,0
+TXN100516,2026-10-18 22:31:00,4573.77,Fuel,Nairobi,Mobile Money,Unknown,Withdrawal,3230,3,1,0
+TXN100903,2026-10-19 18:26:00,2627.5,Restaurants,Mombasa,Credit Card,Windows,Bill Payment,2100,5,2,0
+TXN100374,2026-10-20 11:27:00,582.06,Groceries,Nakuru,Mobile Money,Windows,Withdrawal,3772,2,0,0
+TXN101003,2026-10-20 12:18:00,2055.15,Fuel,Eldoret,Mobile Money,iOS,Purchase,1104,11,0,0
+TXN101323,2026-10-20 13:32:00,673.95,Cash Withdrawal,Eldoret,Mobile Money,Android,Purchase,3781,4,2,0
+TXN101374,2026-10-20 20:09:00,4689.22,Restaurants,Nairobi,Mobile Money,Android,Transfer,2014,7,0,0
+TXN100034,2026-10-21 00:05:00,4310.75,Online Services,Mombasa,Debit Card,Android,Purchase,257,22,1,1
+TXN100564,2026-10-21 09:48:00,924.75,Groceries,Nairobi,Mobile Money,Android,Purchase,3838,6,2,0
+TXN100361,2026-10-21 23:04:00,4039.93,Groceries,Nairobi,Credit Card,Android,Purchase,3467,0,1,0
+TXN101388,2026-10-21 23:43:00,482.6,Clothing,Mombasa,Credit Card,Android,Purchase,827,1,1,0
+TXN100357,2026-10-22 06:05:00,3000.22,Groceries,Kisumu,Credit Card,Android,Bill Payment,399,2,2,0
+TXN100388,2026-10-22 07:56:00,1124.26,Clothing,Mombasa,Debit Card,Android,Purchase,2801,1,1,0
+TXN100047,2026-10-22 17:31:00,3515.72,Groceries,Nairobi,Mobile Money,iOS,Purchase,1393,9,2,0
+TXN100363,2026-10-22 20:05:00,958.96,Online Services,Nairobi,Mobile Money,Android,Transfer,3759,8,0,0
+TXN100578,2026-10-22 20:53:00,1186.14,Online Services,Mombasa,Mobile Money,iOS,Purchase,762,0,0,0
+TXN101303,2026-10-23 13:25:00,2354.8,Groceries,Mombasa,Bank Transfer,Android,Purchase,87,3,1,0
+TXN100303,2026-10-23 17:35:00,10970.96,Groceries,Eldoret,Mobile Money,Android,Purchase,1853,3,2,0
+TXN101383,2026-10-24 00:12:00,1356.01,Clothing,Kisumu,Credit Card,Windows,Purchase,3334,0,0,0
+TXN100827,2026-10-24 00:30:00,1920.62,Fuel,Mombasa,Debit Card,Windows,Withdrawal,3357,4,1,0
+TXN101470,2026-10-24 06:30:00,3033.39,Restaurants,Nairobi,Debit Card,Windows,Transfer,2710,11,0,0
+TXN100094,2026-10-24 08:51:00,466.11,Fuel,Mombasa,Mobile Money,Mac,Bill Payment,3844,2,0,0
+TXN100739,2026-10-24 11:03:00,721.91,Fuel,Nairobi,Mobile Money,iOS,Purchase,260,10,2,0
+TXN100178,2026-10-25 04:55:00,541.02,Clothing,Mombasa,Debit Card,Android,Transfer,3946,4,0,0
+TXN101314,2026-10-25 20:03:00,2205.78,Fuel,Nairobi,Mobile Money,Android,Purchase,1576,0,0,0
+TXN101427,2026-10-25 20:13:00,5256.38,Online Services,Nakuru,Mobile Money,Android,Transfer,1377,5,1,0
+TXN100219,2026-10-25 20:36:00,2289.06,Restaurants,Unknown,Mobile Money,Android,Purchase,1322,11,1,0
+TXN100591,2026-10-25 21:00:00,429.33,Online Services,Nairobi,Debit Card,Android,Withdrawal,1454,10,2,0
+TXN101036,2026-10-25 22:05:00,842.21,Clothing,Nairobi,Mobile Money,Windows,Transfer,3969,3,2,0
+TXN101205,2026-10-26 02:21:00,3219.99,Electronics,Unknown,Mobile Money,Android,Purchase,242,29,1,1
+TXN100344,2026-10-26 19:48:00,721.81,Online Services,Nairobi,Credit Card,Android,Transfer,2756,10,0,0
+TXN100066,2026-10-26 19:50:00,3590.31,Fuel,Nairobi,Mobile Money,Android,Purchase,3695,10,0,0
+TXN101107,2026-10-27 08:15:00,978.54,Groceries,Nairobi,Debit Card,iOS,Purchase,3609,8,1,0
+TXN101286,2026-10-27 13:54:00,19141.57,Electronics,Unknown,Bank Transfer,Android,Purchase,266,26,6,1
+TXN100201,2026-10-27 19:57:00,2873.1,Electronics,Mombasa,Credit Card,Mac,Purchase,3982,10,2,0
+TXN101389,2026-10-27 23:47:00,9189.5,Clothing,Nairobi,Mobile Money,Android,Purchase,2167,8,2,0
+TXN100842,2026-10-28 02:44:00,4443.41,Restaurants,Unknown,Mobile Money,Android,Bill Payment,82,27,3,1
+TXN101153,2026-10-28 03:39:00,365.88,Electronics,Thika,Mobile Money,Android,Bill Payment,1801,9,0,0
+TXN100839,2026-10-28 12:15:00,2942.38,Cash Withdrawal,Nairobi,Mobile Money,Android,Purchase,1543,3,0,0
+TXN100942,2026-10-29 12:37:00,3459.17,Online Services,Nairobi,Credit Card,Android,Purchase,35,4,2,0
+TXN100528,2026-10-30 00:54:00,926.93,Electronics,Mombasa,Debit Card,Windows,Bill Payment,545,6,1,0
+TXN101353,2026-10-30 01:09:00,879.1,Groceries,Mombasa,Mobile Money,Mac,Purchase,963,9,2,0
+TXN100323,2026-10-30 06:48:00,440.93,Fuel,Nakuru,Mobile Money,Android,Purchase,2057,8,2,0
+TXN100641,2026-10-30 09:28:00,4245.08,Online Services,Nairobi,Debit Card,Android,Transfer,3024,11,2,0
+TXN101169,2026-10-30 17:18:00,11072.59,Online Services,Unknown,Mobile Money,Windows,Transfer,99,24,4,1
+TXN100152,2026-10-30 19:48:00,517.63,Restaurants,Nairobi,Mobile Money,Windows,Withdrawal,1990,3,2,0
+TXN100803,2026-10-31 02:03:00,3220.86,Restaurants,Nairobi,Mobile Money,Windows,Purchase,1066,3,0,0
+TXN101102,2026-10-31 05:56:00,1616.17,Fuel,Nairobi,Mobile Money,Mac,Bill Payment,3317,7,2,0
+TXN100668,2026-10-31 06:00:00,1455.87,Cash Withdrawal,Nairobi,Mobile Money,Android,Purchase,3046,3,1,0
+TXN100714,2026-10-31 15:19:00,1422.09,Fuel,Nairobi,Mobile Money,Unknown,Transfer,229,11,0,0
+TXN101080,2026-10-31 17:17:00,1216.67,Travel,Nairobi,Debit Card,Android,Transfer,396,3,1,0
+TXN100968,2026-10-31 18:01:00,7902.51,Cash Withdrawal,Nairobi,Mobile Money,Unknown,Transfer,3656,8,2,0
+TXN100529,2026-10-31 22:05:00,3530.45,Groceries,Mombasa,Debit Card,Android,Purchase,2048,6,2,0
+TXN101005,2026-10-31 22:46:00,2667.9,Fuel,Unknown,Debit Card,Windows,Purchase,1440,0,2,0
+TXN100732,2026-11-01 03:15:00,2564.46,Restaurants,Nairobi,Bank Transfer,Android,Bill Payment,1813,11,0,0
+TXN100060,2026-11-01 10:25:00,1121.58,Online Services,Unknown,Mobile Money,Windows,Purchase,3127,1,0,0
+TXN100526,2026-11-01 17:01:00,2293.07,Online Services,Nairobi,Mobile Money,Android,Purchase,461,0,1,0
+TXN101261,2026-11-02 03:38:00,2786.63,Groceries,Thika,Mobile Money,iOS,Purchase,481,1,2,0
+TXN100451,2026-11-02 04:28:00,5632.68,Travel,Nairobi,Mobile Money,Windows,Purchase,1287,1,1,0
+TXN100585,2026-11-02 04:44:00,6894.42,Cash Withdrawal,Nakuru,Mobile Money,Android,Bill Payment,3314,6,1,0
+TXN100263,2026-11-02 06:57:00,3394.83,Restaurants,Mombasa,Bank Transfer,Android,Purchase,132,12,6,1
+TXN101066,2026-11-02 11:08:00,705.7,Clothing,Thika,Credit Card,Android,Purchase,716,11,2,0
+TXN100576,2026-11-02 12:28:00,3137.73,Groceries,Nairobi,Bank Transfer,Android,Purchase,3339,0,1,0
+TXN100498,2026-11-02 17:39:00,288.67,Groceries,Thika,Debit Card,iOS,Transfer,504,11,2,0
+TXN100023,2026-11-02 19:58:00,3549.44,Clothing,Nairobi,Mobile Money,Android,Purchase,1904,1,2,0
+TXN101181,2026-11-03 01:29:00,2061.52,Cash Withdrawal,Mombasa,Debit Card,Windows,Transfer,1486,9,2,0
+TXN100420,2026-11-03 01:49:00,945.05,Groceries,Unknown,Mobile Money,Windows,Bill Payment,2059,8,1,0
+TXN100437,2026-11-03 02:17:00,8163.61,Travel,Mombasa,Bank Transfer,Android,Purchase,360,31,2,1
+TXN100861,2026-11-03 04:08:00,876.59,Travel,Mombasa,Debit Card,Windows,Purchase,3335,9,0,0
+TXN100721,2026-11-04 07:23:00,3135.49,Fuel,Mombasa,Mobile Money,iOS,Transfer,1677,4,1,0
+TXN100692,2026-11-04 08:27:00,655.82,Online Services,Kisumu,Mobile Money,iOS,Bill Payment,1766,5,1,0
+TXN101142,2026-11-04 08:38:00,443.34,Travel,Eldoret,Debit Card,Mac,Purchase,571,9,0,0
+TXN101272,2026-11-04 09:59:00,3792.21,Electronics,Mombasa,Mobile Money,iOS,Purchase,2440,0,2,0
+TXN100469,2026-11-04 21:32:00,2510.16,Online Services,Kisumu,Debit Card,Android,Transfer,3851,3,1,0
+TXN100490,2026-11-04 23:07:00,3838.07,Online Services,Nairobi,Mobile Money,Windows,Transfer,967,11,1,0
+TXN100408,2026-11-05 08:13:00,5701.3,Cash Withdrawal,Nairobi,Mobile Money,Android,Purchase,1282,6,2,0
+TXN101442,2026-11-05 10:27:00,1083.56,Restaurants,Nairobi,Debit Card,iOS,Purchase,1900,5,0,0
+TXN100679,2026-11-05 20:38:00,530.74,Groceries,Mombasa,Mobile Money,Windows,Purchase,3998,2,2,0
+TXN100347,2026-11-05 21:27:00,1011.04,Fuel,Nakuru,Bank Transfer,Mac,Purchase,699,6,1,0
+TXN100753,2026-11-05 22:07:00,2310.49,Groceries,Nairobi,Mobile Money,Android,Purchase,3159,7,2,0
+TXN100763,2026-11-05 22:13:00,968.32,Fuel,Kisumu,Debit Card,Android,Purchase,932,9,0,0
+TXN100381,2026-11-06 03:33:00,3399.98,Cash Withdrawal,Mombasa,Mobile Money,Android,Transfer,2498,0,2,0
+TXN100285,2026-11-06 11:35:00,964.2,Groceries,Unknown,Mobile Money,Android,Purchase,1033,9,0,0
+TXN101446,2026-11-06 13:08:00,6294.76,Restaurants,Nairobi,Debit Card,Android,Purchase,3128,1,0,0
+TXN100180,2026-11-06 13:22:00,1079.9,Fuel,Nairobi,Mobile Money,Android,Purchase,2253,5,0,0
+TXN100318,2026-11-06 18:59:00,1245.34,Fuel,Nairobi,Mobile Money,Android,Transfer,1553,10,1,0
+TXN100080,2026-11-07 07:13:00,2250.35,Travel,Eldoret,Credit Card,iOS,Purchase,753,10,0,0
+TXN100935,2026-11-07 09:30:00,590.23,Cash Withdrawal,Nairobi,Bank Transfer,Android,Purchase,2900,2,0,0
+TXN101108,2026-11-07 10:31:00,1009.11,Cash Withdrawal,Nairobi,Mobile Money,Android,Bill Payment,1640,5,1,0
+TXN100925,2026-11-09 04:30:00,2276.21,Online Services,Eldoret,Mobile Money,Android,Purchase,1239,0,0,0
+TXN100693,2026-11-09 04:32:00,746.44,Travel,Nairobi,Debit Card,iOS,Transfer,2042,2,2,0
+TXN100382,2026-11-09 18:01:00,1747.91,Online Services,Nairobi,Mobile Money,Android,Purchase,108,5,0,0
+TXN100948,2026-11-09 18:58:00,48974.15,Groceries,Mombasa,Mobile Money,iOS,Purchase,225,34,7,1
+TXN100570,2026-11-10 02:49:00,555.26,Online Services,Thika,Mobile Money,Android,Purchase,434,10,0,0
+TXN100639,2026-11-10 02:57:00,1322.94,Clothing,Unknown,Mobile Money,Android,Purchase,707,2,0,0
+TXN100762,2026-11-10 04:36:00,4119.05,Electronics,Unknown,Credit Card,Unknown,Purchase,3274,8,0,0
+TXN100964,2026-11-10 05:12:00,13941.18,Cash Withdrawal,Nairobi,Mobile Money,Android,Purchase,1434,3,1,0
+TXN101420,2026-11-10 11:28:00,1892.31,Groceries,Nairobi,Credit Card,Android,Purchase,3882,8,1,0
+TXN100775,2026-11-10 21:27:00,2529.32,Restaurants,Unknown,Mobile Money,iOS,Purchase,3507,9,0,0
+TXN101294,2026-11-11 01:36:00,36196.99,Electronics,Mombasa,Debit Card,iOS,Bill Payment,351,22,5,1
+TXN100670,2026-11-11 07:53:00,436.37,Fuel,Nakuru,Bank Transfer,Windows,Withdrawal,1543,0,0,0
+TXN100339,2026-11-11 10:57:00,1411.35,Groceries,Thika,Mobile Money,Android,Transfer,2226,10,0,0
+TXN101268,2026-11-11 12:58:00,1233.14,Online Services,Unknown,Debit Card,Android,Purchase,3824,2,2,0
+TXN100292,2026-11-11 17:52:00,1262.46,Online Services,Nakuru,Debit Card,Android,Purchase,143,5,0,0
+TXN101439,2026-11-12 06:22:00,2437.04,Electronics,Kisumu,Mobile Money,Android,Purchase,1720,4,0,0
+TXN100447,2026-11-12 08:32:00,8912.98,Electronics,Nairobi,Debit Card,iOS,Purchase,715,0,1,0
+TXN101082,2026-11-13 03:27:00,794.19,Groceries,Eldoret,Mobile Money,Android,Purchase,2110,10,1,0
+TXN101053,2026-11-13 06:45:00,485.38,Electronics,Unknown,Mobile Money,Android,Withdrawal,989,2,1,0
+TXN100273,2026-11-13 07:47:00,6944.28,Restaurants,Nairobi,Mobile Money,Android,Transfer,2413,2,1,0
+TXN100683,2026-11-13 10:19:00,908.49,Online Services,Kisumu,Debit Card,Android,Withdrawal,292,5,0,0
+TXN100514,2026-11-13 12:24:00,1477.24,Groceries,Thika,Debit Card,iOS,Purchase,3959,5,1,0
+TXN101375,2026-11-13 12:56:00,1691.19,Electronics,Nairobi,Mobile Money,iOS,Transfer,833,4,0,0
+TXN100194,2026-11-13 16:45:00,2788.81,Restaurants,Mombasa,Mobile Money,iOS,Transfer,2315,8,2,0
+TXN101447,2026-11-13 17:24:00,857.04,Restaurants,Unknown,Debit Card,Unknown,Transfer,406,0,0,0
+TXN100682,2026-11-13 18:42:00,2449.39,Online Services,Eldoret,Debit Card,Android,Bill Payment,3027,9,0,0
+TXN100450,2026-11-13 21:27:00,1168.49,Groceries,Nakuru,Mobile Money,Android,Purchase,522,4,2,0
+TXN100648,2026-11-13 23:06:00,2312.44,Cash Withdrawal,Nairobi,Mobile Money,Windows,Purchase,1904,11,2,0
+TXN100750,2026-11-14 05:28:00,851.21,Restaurants,Unknown,Mobile Money,iOS,Bill Payment,882,3,0,0
+TXN101222,2026-11-14 07:15:00,1918.06,Restaurants,Unknown,Debit Card,Android,Purchase,1030,11,2,0
+TXN100998,2026-11-14 09:13:00,4093.91,Groceries,Nairobi,Debit Card,Android,Purchase,3131,6,1,0
+TXN100199,2026-11-14 10:13:00,2149.28,Electronics,Nairobi,Mobile Money,Android,Bill Payment,2215,0,1,0
+TXN101376,2026-11-14 13:41:00,2328.79,Clothing,Unknown,Mobile Money,Android,Transfer,2906,5,0,0
+TXN100502,2026-11-14 15:54:00,2590.27,Electronics,Nairobi,Bank Transfer,Android,Purchase,535,11,1,0
+TXN101368,2026-11-14 20:06:00,920.17,Online Services,Thika,Mobile Money,iOS,Purchase,2892,9,0,0
+TXN100852,2026-11-14 20:26:00,911.25,Fuel,Unknown,Mobile Money,Windows,Bill Payment,3855,3,0,0
+TXN101209,2026-11-14 20:37:00,1509.27,Restaurants,Nairobi,Bank Transfer,Windows,Purchase,351,8,0,0
+TXN100336,2026-11-14 20:38:00,10604.36,Groceries,Nairobi,Mobile Money,Android,Purchase,3617,4,1,0
+TXN101242,2026-11-14 20:58:00,1306.68,Restaurants,Nairobi,Credit Card,Android,Purchase,2110,10,1,0
+TXN100465,2026-11-15 20:33:00,2118.64,Online Services,Nairobi,Credit Card,Android,Transfer,1253,10,0,0
+TXN100608,2026-11-16 02:30:00,2177.24,Electronics,Nairobi,Bank Transfer,Android,Transfer,387,6,0,0
+TXN100063,2026-11-16 06:40:00,2702.07,Restaurants,Mombasa,Mobile Money,Android,Purchase,75,5,2,0
+TXN100860,2026-11-16 12:06:00,2828.57,Travel,Eldoret,Bank Transfer,Android,Purchase,3373,11,1,0
+TXN100796,2026-11-16 13:01:00,1089.26,Fuel,Nakuru,Bank Transfer,Android,Transfer,1053,7,1,0
+TXN100207,2026-11-16 19:52:00,671.38,Restaurants,Nairobi,Mobile Money,iOS,Purchase,2162,6,2,0
+TXN100416,2026-11-16 20:56:00,4263.74,Clothing,Nairobi,Debit Card,Android,Purchase,2095,3,0,0
+TXN100354,2026-11-16 21:26:00,2660.53,Fuel,Nairobi,Debit Card,iOS,Purchase,2232,10,0,0
+TXN101225,2026-11-17 00:56:00,4247.88,Online Services,Nairobi,Bank Transfer,Android,Transfer,1765,3,2,0
+TXN101232,2026-11-17 05:12:00,7127.49,Groceries,Nairobi,Debit Card,Android,Purchase,632,10,0,0
+TXN100045,2026-11-17 07:55:00,1197.9,Groceries,Kisumu,Mobile Money,Android,Purchase,3301,7,0,0
+TXN100958,2026-11-17 13:59:00,965.01,Groceries,Nairobi,Mobile Money,Android,Purchase,529,11,1,0
+TXN100403,2026-11-17 16:51:00,7886.05,Cash Withdrawal,Nairobi,Mobile Money,Android,Transfer,1753,2,2,0
+TXN100440,2026-11-18 03:06:00,1444.91,Fuel,Nairobi,Mobile Money,Android,Purchase,2379,8,2,0
+TXN100946,2026-11-18 05:22:00,1556.25,Electronics,Nairobi,Credit Card,Android,Purchase,3156,11,0,0
+TXN100324,2026-11-18 19:13:00,769.48,Groceries,Mombasa,Debit Card,iOS,Withdrawal,1518,2,0,0
+TXN100011,2026-11-18 22:55:00,2886.99,Clothing,Nairobi,Credit Card,Android,Purchase,1503,4,2,0
+TXN101474,2026-11-19 10:57:00,9421.98,Groceries,Nairobi,Mobile Money,iOS,Transfer,988,8,2,0
+TXN101249,2026-11-19 17:06:00,3352.87,Fuel,Unknown,Mobile Money,Unknown,Transfer,2404,1,2,0
+TXN100593,2026-11-20 06:11:00,4861.65,Online Services,Nairobi,Credit Card,Android,Bill Payment,1718,0,2,0
+TXN100913,2026-11-20 09:48:00,928.79,Online Services,Nairobi,Credit Card,iOS,Bill Payment,2771,11,0,0
+TXN100850,2026-11-20 09:58:00,3811.25,Cash Withdrawal,Mombasa,Bank Transfer,Android,Purchase,1102,10,0,0
+TXN100893,2026-11-20 11:13:00,1275.64,Groceries,Nakuru,Credit Card,Android,Bill Payment,1022,7,0,0
+TXN101380,2026-11-20 13:38:00,708.79,Restaurants,Nairobi,Mobile Money,Android,Withdrawal,3686,11,2,0
+TXN101197,2026-11-20 23:54:00,4754.68,Groceries,Unknown,Mobile Money,Unknown,Bill Payment,2241,6,0,0
+TXN100140,2026-11-21 07:17:00,505.06,Online Services,Mombasa,Debit Card,Android,Transfer,632,2,1,0
+TXN101392,2026-11-21 17:13:00,523.65,Online Services,Mombasa,Mobile Money,Android,Transfer,3775,6,0,0
+TXN100554,2026-11-21 20:37:00,835.51,Electronics,Nairobi,Mobile Money,Android,Transfer,2423,11,0,0
+TXN101227,2026-11-21 21:51:00,15876.36,Online Services,Nairobi,Mobile Money,Mac,Transfer,163,28,4,1
+TXN101456,2026-11-21 22:02:00,943.71,Fuel,Mombasa,Debit Card,iOS,Transfer,2349,6,1,0
+TXN101202,2026-11-21 23:21:00,1672.22,Groceries,Nakuru,Mobile Money,Windows,Purchase,3386,6,1,0
+TXN101245,2026-11-22 05:28:00,8151.63,Clothing,Nairobi,Mobile Money,Unknown,Transfer,1276,0,0,0
+TXN100771,2026-11-22 14:07:00,864.64,Groceries,Nairobi,Mobile Money,Android,Purchase,3721,8,2,0
+TXN101081,2026-11-23 09:56:00,19766.49,Cash Withdrawal,Nairobi,Bank Transfer,iOS,Transfer,121,8,1,1
+TXN100264,2026-11-23 14:17:00,1334.68,Clothing,Nairobi,Debit Card,Android,Purchase,2238,4,2,0
+TXN101087,2026-11-23 19:20:00,1652.63,Fuel,Nairobi,Mobile Money,iOS,Bill Payment,2743,2,2,0
+TXN100346,2026-11-24 03:45:00,1421.58,Online Services,Mombasa,Mobile Money,Android,Transfer,3103,3,2,0
+TXN100355,2026-11-24 11:36:00,2251.54,Online Services,Nairobi,Mobile Money,Mac,Purchase,3565,10,1,0
+TXN100144,2026-11-24 13:54:00,1760.05,Groceries,Mombasa,Mobile Money,Android,Withdrawal,3041,4,2,0
+TXN100510,2026-11-25 05:05:00,1684.21,Groceries,Thika,Mobile Money,Mac,Bill Payment,3871,5,1,0
+TXN101421,2026-11-25 06:02:00,488.22,Clothing,Nairobi,Debit Card,Android,Withdrawal,652,0,0,0
+TXN101055,2026-11-25 12:04:00,975.04,Travel,Nairobi,Mobile Money,Android,Withdrawal,3628,8,2,0
+TXN101116,2026-11-25 13:14:00,8092.92,Cash Withdrawal,Nairobi,Bank Transfer,Mac,Transfer,2190,5,2,0
+TXN100160,2026-11-25 17:10:00,582.62,Cash Withdrawal,Kisumu,Credit Card,Unknown,Purchase,2401,9,2,0
+TXN100690,2026-11-25 21:32:00,1910.33,Groceries,Mombasa,Credit Card,Android,Purchase,2469,11,0,0
+TXN100809,2026-11-26 00:30:00,2737.22,Fuel,Nairobi,Mobile Money,iOS,Bill Payment,3638,3,2,0
+TXN101345,2026-11-26 04:50:00,5252.87,Fuel,Unknown,Mobile Money,Android,Purchase,1659,8,0,0
+TXN100400,2026-11-26 08:22:00,2644.4,Cash Withdrawal,Nairobi,Bank Transfer,iOS,Purchase,3015,10,0,0
+TXN101168,2026-11-26 09:47:00,10203.11,Groceries,Thika,Debit Card,Android,Withdrawal,3917,6,0,0
+TXN101335,2026-11-26 14:02:00,468.46,Fuel,Nairobi,Mobile Money,Android,Bill Payment,3283,9,0,0
+TXN100819,2026-11-26 16:54:00,373.16,Clothing,Nakuru,Mobile Money,iOS,Purchase,3909,1,1,0
