@@ -60,7 +60,7 @@ st.caption("🚨 FRAUD INVESTIGATION UNIT | MONITORING SUSPICIOUS TRANSACTIONS")
 # 4. DATASET PATH
 # ==========================================
 
-DATA_PATH = r"C:\Users\USER\Downloads\transaction_fraud_sample.csv"
+DATA_PATH = "transaction_fraud_sample.csv"
 
 @st.cache_data
 def load_data():
