@@ -1,0 +1,10 @@
+# Dependencies for Transaction Fraud Detection System
+
+# Dashboard framework
+streamlit
+
+# Data processing and analysis
+pandas
+
+# Numerical computations
+numpy
